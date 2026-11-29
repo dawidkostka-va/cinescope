@@ -1,0 +1,30 @@
+@if (view(); as current) {
+  <main class="page">
+    <h1 data-testid="summary-title">Your tickets</h1>
+
+    <ul class="items" data-testid="summary-list">
+      @for (item of current.items; track item.ids.join()) {
+        <li class="item" data-testid="summary-item">
+          <span class="movie" data-testid="summary-item-title">{{ current.movie.title }}</span>
+          <span data-testid="summary-item-datetime">{{ current.screening.date }} {{ current.screening.time }}</span>
+          <span data-testid="summary-item-row">{{ item.row }}</span>
+          <span data-testid="summary-item-seat">{{ item.description }}</span>
+          <span data-testid="summary-item-price">{{ formatPrice(item.price) }}</span>
+          <button
+            matButton="outlined"
+            type="button"
+            data-testid="summary-item-remove-button"
+            (click)="remove(item)"
+          >Remove</button>
+        </li>
+      }
+    </ul>
+
+    <p class="total" data-testid="summary-total">{{ current.totalLine }}</p>
+
+    <div class="actions">
+      <button matButton="outlined" type="button" data-testid="back-button" (click)="back()">Back</button>
+      <button matButton="filled" type="button" data-testid="confirm-button" (click)="confirm()">Confirm</button>
+    </div>
+  </main>
+}

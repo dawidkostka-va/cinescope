@@ -1,0 +1,151 @@
+$seat-available: #2e7d32;
+$seat-selected: #f9a825;
+$seat-unavailable: #c62828;
+$seat-accessible: #1565c0;
+
+// Background colour of each state; shared by seats, couches and legend swatches.
+@mixin state-colours {
+  &[data-state='available'] {
+    background-color: $seat-available;
+  }
+
+  &[data-state='selected'] {
+    background-color: $seat-selected;
+  }
+
+  &[data-state='unavailable'] {
+    background-color: $seat-unavailable;
+  }
+
+  &[data-state='accessible'] {
+    background-color: $seat-accessible;
+  }
+}
+
+.page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+  text-align: center;
+
+  h1 {
+    margin: 0 0 4px;
+    font-size: 1.75rem;
+  }
+
+  .subtitle {
+    margin: 0 0 16px;
+    color: rgba(0, 0, 0, 0.6);
+  }
+
+  .seat-limit {
+    margin: 0 0 24px;
+  }
+}
+
+.screen {
+  width: 60%;
+  margin: 0 auto 24px;
+  padding: 6px 0;
+  border-radius: 4px;
+  background: #e0e0e0;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+}
+
+.seat-map {
+  --seat: 26px;
+  --gap: 4px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  gap: var(--gap);
+}
+
+.row-label {
+  flex: 0 0 24px;
+  font-size: 0.875rem;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+// Seats and couches are painted from their data-state; hover and focus do not change the colour.
+.seat,
+.couch {
+  height: var(--seat);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 6px 6px 3px 3px;
+  color: #fff;
+  font: inherit;
+  font-size: 11px;
+  line-height: var(--seat);
+  text-align: center;
+
+  @include state-colours;
+}
+
+.seat {
+  flex: 0 0 var(--seat);
+  width: var(--seat);
+}
+
+// A couch covers two adjacent columns, so it is two seats wide including the gap between them.
+.couch {
+  flex: 0 0 calc(var(--seat) * 2 + var(--gap));
+  width: calc(var(--seat) * 2 + var(--gap));
+}
+
+// Two seats wide.
+.aisle {
+  flex: 0 0 calc(var(--seat) * 2);
+}
+
+// Empty space where block 1 would be in rows 1 to 10: the same width as four seats.
+.entrance {
+  flex: 0 0 calc(var(--seat) * 4 + var(--gap) * 3);
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 24px 0;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  border-radius: 3px;
+
+  @include state-colours;
+}
+
+.selected-seats {
+  margin: 0 0 24px;
+
+  p {
+    margin: 0 0 4px;
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}

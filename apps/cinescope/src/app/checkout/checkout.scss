@@ -1,0 +1,38 @@
+.page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+
+  h1 {
+    margin: 0 0 16px;
+    font-size: 1.75rem;
+  }
+}
+
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+
+  mat-form-field {
+    width: 100%;
+  }
+}
+
+.error {
+  margin: 0 0 8px;
+  color: #c62828;
+  font-size: 0.875rem;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}
