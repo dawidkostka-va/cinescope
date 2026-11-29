@@ -1,0 +1,170 @@
+$seat: 28px;
+$gap: 4px;
+$label: 36px;
+$aisle: 68px;
+
+:host {
+  display: block;
+  padding: 16px 24px 32px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 4px;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.subtitle {
+  margin: 0 0 12px;
+  color: #555;
+}
+
+.auditorium {
+  display: inline-block;
+  text-align: center;
+}
+
+.limit {
+  margin: 0 0 12px;
+}
+
+.screen {
+  margin: 0 $label 16px;
+  padding: 6px 0;
+  background: #444;
+  color: #fff;
+  letter-spacing: 6px;
+  border-radius: 4px 4px 24px 24px;
+}
+
+.seat-map {
+  display: flex;
+  flex-direction: column;
+  gap: $gap;
+}
+
+.seat-row {
+  display: grid;
+  grid-template-columns:
+    $label repeat(4, $seat) $aisle repeat(16, $seat) $aisle repeat(4, $seat)
+    $label;
+  column-gap: $gap;
+  align-items: center;
+  height: $seat;
+}
+
+.row-label {
+  font-size: 13px;
+  color: #444;
+
+  &.left {
+    grid-column: 1;
+  }
+
+  &.right {
+    grid-column: 28;
+  }
+}
+
+.aisle-1 {
+  grid-column: 6;
+}
+
+.aisle-2 {
+  grid-column: 23;
+}
+
+.cell {
+  box-sizing: border-box;
+  height: $seat;
+  padding: 0;
+  border: none;
+  border-radius: 4px;
+  font:
+    500 12px Roboto,
+    sans-serif;
+  color: #fff;
+  cursor: pointer;
+  background-color: #2e7d32;
+  grid-row: 1;
+
+  &.couch {
+    border-radius: 8px;
+  }
+
+  &[data-state='available'] {
+    background-color: #2e7d32;
+  }
+
+  &[data-state='selected'] {
+    background-color: #f9a825;
+    color: #000;
+  }
+
+  &[data-state='unavailable'] {
+    background-color: #c62828;
+    cursor: not-allowed;
+  }
+
+  &[data-state='accessible'] {
+    background-color: #1565c0;
+  }
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+
+  &.available {
+    background-color: #2e7d32;
+  }
+
+  &.selected {
+    background-color: #f9a825;
+  }
+
+  &.unavailable {
+    background-color: #c62828;
+  }
+
+  &.accessible {
+    background-color: #1565c0;
+  }
+}
+
+.selected-seats {
+  margin: 20px auto 0;
+  min-width: 220px;
+  width: fit-content;
+  text-align: left;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 20px;
+}
+
+.seat-row > * {
+  grid-row: 1;
+}
+
+.aisle {
+  height: $seat;
+}
