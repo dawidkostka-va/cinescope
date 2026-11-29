@@ -1,0 +1,93 @@
+@if (data.hasValue()) {
+  <header class="header">
+    <h1 data-testid="seat-map-title">Choose your seats</h1>
+    <p class="subtitle" data-testid="seat-map-subtitle">Show Date: {{ showDate() }}</p>
+  </header>
+
+  <div class="auditorium">
+    <p class="seat-limit" data-testid="seat-limit-info">You can reserve up to 10 seats per reservation</p>
+    <div class="screen" data-testid="screen-indicator">SCREEN</div>
+
+    <div class="seat-map" data-testid="seat-map">
+      @for (row of rows(); track row.number) {
+        <div class="seat-row" data-testid="seat-row" [attr.data-row]="row.number">
+          <span
+            class="row-label label-left"
+            data-testid="row-label-left"
+            [attr.data-row]="row.number"
+            >{{ row.number }}</span
+          >
+          <span class="aisle aisle-left" data-testid="aisle" [attr.data-row]="row.number"></span>
+          <span class="aisle aisle-right" data-testid="aisle" [attr.data-row]="row.number"></span>
+
+          @for (seat of row.seats; track seat.column) {
+            <button
+              type="button"
+              class="seat"
+              data-testid="seat"
+              [attr.data-row]="seat.row"
+              [attr.data-column]="seat.column"
+              [attr.data-state]="seat.state"
+              [disabled]="seat.state === 'unavailable'"
+              [style.grid-column]="seat.gridColumn"
+              (click)="toggleSeat(seat)"
+            >{{ seat.column }}</button>
+          }
+
+          @for (couch of row.couches; track couch.start) {
+            <button
+              type="button"
+              class="couch"
+              data-testid="couch"
+              [attr.data-row]="couch.row"
+              [attr.data-column-start]="couch.start"
+              [attr.data-column-end]="couch.end"
+              [attr.data-state]="couch.state"
+              [disabled]="couch.state === 'unavailable'"
+              [style.grid-column]="couch.gridColumn"
+              (click)="toggleCouch(couch)"
+            >{{ couch.start }}-{{ couch.end }}</button>
+          }
+
+          <span
+            class="row-label label-right"
+            data-testid="row-label-right"
+            [attr.data-row]="row.number"
+            >{{ row.number }}</span
+          >
+        </div>
+      }
+    </div>
+
+    <div class="legend" data-testid="legend">
+      @for (item of legend; track item.state) {
+        <div class="legend-item" data-testid="legend-item" [attr.data-state]="item.state">
+          <span class="swatch"></span>{{ item.label }}
+        </div>
+      }
+    </div>
+  </div>
+
+  <section class="selected-seats" data-testid="selected-seats">
+    <p class="selected-count" data-testid="selected-seats-count">Selected seats: {{ selectedCount() }}</p>
+    @for (row of selectedRows(); track row.number) {
+      <p class="selected-row" data-testid="selected-seats-row" [attr.data-row]="row.number">Row {{ row.number }}: {{ row.seats }}</p>
+    }
+  </section>
+
+  <div class="actions">
+    <button
+      mat-stroked-button
+      type="button"
+      data-testid="cancel-button"
+      (click)="cancel()"
+    >Cancel</button>
+    <button
+      mat-flat-button
+      type="button"
+      data-testid="continue-button"
+      [disabled]="selectedCount() === 0"
+      (click)="goToSummary()"
+    >Continue</button>
+  </div>
+}

@@ -1,0 +1,22 @@
+:host {
+  display: block;
+  box-sizing: border-box;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px;
+  text-align: center;
+}
+
+.title {
+  margin: 0 0 16px;
+  font-size: 1.75rem;
+}
+
+.message {
+  margin: 0 0 24px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+}

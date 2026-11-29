@@ -1,0 +1,42 @@
+<h1 class="title" data-testid="summary-title">Your tickets</h1>
+
+@if (data.value(); as loaded) {
+  <ul class="ticket-list" data-testid="summary-list">
+    @for (ticket of tickets(); track ticket.ids[0]) {
+      <li class="ticket" data-testid="summary-item">
+        <div class="ticket-info">
+          <span class="ticket-movie" data-testid="summary-item-title">{{ loaded.movie.title }}</span>
+          <span class="ticket-datetime" data-testid="summary-item-datetime">{{ loaded.screening.date }} {{ loaded.screening.time }}</span>
+          <span class="ticket-place">
+            Row <span data-testid="summary-item-row">{{ ticket.row }}</span>,
+            seat <span data-testid="summary-item-seat">{{ ticket.description }}</span>
+          </span>
+        </div>
+        <span class="ticket-price" data-testid="summary-item-price">{{ formatPrice(ticket.price) }}</span>
+        <button
+          mat-button
+          type="button"
+          data-testid="summary-item-remove-button"
+          (click)="remove(ticket)"
+        >Remove</button>
+      </li>
+    }
+  </ul>
+
+  <p class="total" data-testid="summary-total">Total: {{ formatPrice(total()) }}</p>
+}
+
+<div class="actions">
+  <button
+    mat-stroked-button
+    type="button"
+    data-testid="back-button"
+    (click)="back()"
+  >Back</button>
+  <button
+    mat-flat-button
+    type="button"
+    data-testid="confirm-button"
+    (click)="confirm()"
+  >Confirm</button>
+</div>
