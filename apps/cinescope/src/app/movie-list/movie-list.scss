@@ -1,0 +1,62 @@
+.movie-list-page {
+  max-width: 960px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.day-picker {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+
+  .date-field {
+    margin-left: 8px;
+  }
+}
+
+.status {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  padding: 24px 0;
+
+  p {
+    margin: 0;
+  }
+}
+
+.movie-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.movie-card {
+  padding: 16px 20px;
+  border: 1px solid rgba(0, 0, 0, 0.12);
+  border-radius: 12px;
+
+  h2 {
+    margin: 0 0 4px;
+    font-size: 1.25rem;
+  }
+
+  .movie-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    margin: 0 0 12px;
+    color: rgba(0, 0, 0, 0.6);
+  }
+
+  .screenings {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}

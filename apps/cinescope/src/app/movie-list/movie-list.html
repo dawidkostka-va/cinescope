@@ -1,0 +1,72 @@
+<main class="movie-list-page">
+  <section class="day-picker" data-testid="day-picker">
+    @for (day of days; track day.iso) {
+      <button
+        data-testid="day-button"
+        [matButton]="day.iso === selectedDate() ? 'filled' : 'outlined'"
+        [attr.data-date]="day.iso"
+        [attr.data-selected]="day.iso === selectedDate()"
+        (click)="selectDay(day.iso)"
+      >{{ day.label }}</button>
+    }
+
+    <mat-form-field class="date-field" subscriptSizing="dynamic">
+      <mat-label>Other date</mat-label>
+      <input
+        matInput
+        data-testid="date-picker"
+        [matDatepicker]="picker"
+        [min]="today"
+        [formControl]="pickerControl"
+        (dateChange)="onDatePicked($event.value)"
+      />
+      <mat-datepicker-toggle matIconSuffix [for]="picker" />
+      <mat-datepicker #picker />
+    </mat-form-field>
+  </section>
+
+  @let current = state();
+
+  @switch (current.status) {
+    @case ('loading') {
+      <div class="status" data-testid="movies-loading">
+        <mat-progress-spinner mode="indeterminate" diameter="32" />
+        <span>Loading…</span>
+      </div>
+    }
+    @case ('error') {
+      <div class="status">
+        <p data-testid="movies-error">Failed to load movies</p>
+        <button matButton="outlined" data-testid="movies-retry-button" (click)="retry()">Retry</button>
+      </div>
+    }
+    @case ('loaded') {
+      @if (current.groups.length === 0) {
+        <p class="status" data-testid="movies-empty">No screenings on this day</p>
+      } @else {
+        <section class="movie-list" data-testid="movie-list">
+          @for (group of current.groups; track group.movie.id) {
+            <article class="movie-card" data-testid="movie-card" [attr.data-movie-id]="group.movie.id">
+              <h2 data-testid="movie-title">{{ group.movie.title }}</h2>
+              <p class="movie-meta">
+                <span data-testid="movie-genre">{{ group.movie.genre }}</span>
+                <span data-testid="movie-runtime">{{ group.movie.runtimeMinutes }} min</span>
+                <span data-testid="movie-format">{{ group.movie.format }}</span>
+              </p>
+              <div class="screenings">
+                @for (screening of group.screenings; track screening.id) {
+                  <button
+                    matButton="outlined"
+                    data-testid="screening-button"
+                    [attr.data-screening-id]="screening.id"
+                    (click)="openScreening(screening.id)"
+                  >{{ screening.time }}</button>
+                }
+              </div>
+            </article>
+          }
+        </section>
+      }
+    }
+  }
+</main>

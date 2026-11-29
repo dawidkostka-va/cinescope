@@ -1,0 +1,27 @@
+<main class="summary">
+  @let details = view();
+
+  @if (details !== null) {
+    <h1 data-testid="summary-title">Your tickets</h1>
+
+    <ul class="summary-list" data-testid="summary-list">
+      @for (ticket of details.tickets; track ticket.key) {
+        <li class="summary-item" data-testid="summary-item">
+          <span class="summary-item-title" data-testid="summary-item-title">{{ details.title }}</span>
+          <span data-testid="summary-item-datetime">{{ details.date }} {{ details.time }}</span>
+          <span data-testid="summary-item-row">{{ ticket.row }}</span>
+          <span data-testid="summary-item-seat">{{ ticket.seat }}</span>
+          <span data-testid="summary-item-price">{{ formatPrice(ticket.price) }}</span>
+          <button matButton="outlined" data-testid="summary-item-remove-button" (click)="onRemove(ticket)">Remove</button>
+        </li>
+      }
+    </ul>
+
+    <p data-testid="summary-total">Total: {{ formatPrice(details.total) }}</p>
+
+    <div class="actions">
+      <button matButton="outlined" data-testid="back-button" (click)="onBack()">Back</button>
+      <button matButton="filled" data-testid="confirm-button" (click)="onConfirm()">Confirm</button>
+    </div>
+  }
+</main>
