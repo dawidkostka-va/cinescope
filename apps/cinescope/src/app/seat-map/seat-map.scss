@@ -1,0 +1,150 @@
+$seat: 32px;
+$gap: 4px;
+$label: 28px;
+
+.page {
+  padding: 24px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 4px;
+}
+
+h2 {
+  margin: 0 0 16px;
+  font-weight: 400;
+}
+
+.loading {
+  text-align: center;
+  margin: 48px 0;
+}
+
+.hall {
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.limit {
+  text-align: center;
+  margin: 0 0 12px;
+}
+
+.screen {
+  background: #424242;
+  color: #fff;
+  letter-spacing: 6px;
+  padding: 6px 0;
+  margin-bottom: 16px;
+  border-radius: 4px 4px 24px 24px;
+}
+
+.map {
+  display: flex;
+  flex-direction: column;
+  gap: $gap;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  gap: $gap;
+}
+
+.row-label {
+  width: $label;
+  text-align: center;
+  font-weight: 500;
+}
+
+.entrance {
+  width: 4 * $seat + 4 * $gap - $gap;
+  height: $seat;
+}
+
+.aisle {
+  width: 2 * $seat + $gap;
+  height: $seat;
+}
+
+.seat,
+.couch {
+  height: $seat;
+  box-sizing: border-box;
+  border: 0;
+  padding: 0;
+  font-family: inherit;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 12px;
+  flex: none;
+  user-select: none;
+}
+
+.seat {
+  width: $seat;
+}
+
+.couch {
+  width: 2 * $seat + $gap;
+  border-radius: 10px;
+  font-size: 13px;
+}
+
+.available {
+  background-color: #2e7d32;
+  cursor: pointer;
+}
+
+.selected {
+  background-color: #f9a825;
+  color: #000;
+  cursor: pointer;
+}
+
+.unavailable {
+  background-color: #c62828;
+  cursor: not-allowed;
+}
+
+.accessible {
+  background-color: #1565c0;
+  cursor: pointer;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 20px 0;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.swatch {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+}
+
+.panel {
+  margin: 0 auto 20px;
+  width: fit-content;
+  min-width: 200px;
+  text-align: left;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}
