@@ -1,0 +1,22 @@
+.form {
+  display: flex;
+  flex-direction: column;
+  max-width: 420px;
+  gap: 8px;
+}
+
+.field mat-form-field {
+  width: 100%;
+}
+
+.error {
+  color: #b3261e;
+  font-size: 12px;
+  padding: 2px 16px 0;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+  margin-top: 16px;
+}

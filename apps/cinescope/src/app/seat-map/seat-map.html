@@ -1,0 +1,92 @@
+@if (screening()) {
+<h1 data-testid="seat-map-title">Choose your seats</h1>
+<p class="subtitle" data-testid="seat-map-subtitle">{{ subtitle() }}</p>
+
+<div class="auditorium">
+  <p class="limit" data-testid="seat-limit-info">You can reserve up to 10 seats per reservation</p>
+  <div class="screen" data-testid="screen-indicator">SCREEN</div>
+
+  <div class="rows" data-testid="seat-map">
+    @for (r of rows; track r.row) {
+    <div class="row" data-testid="seat-row" [attr.data-row]="r.row">
+      <span class="label" data-testid="row-label-left" [attr.data-row]="r.row">{{ r.row }}</span>
+      <div class="block block-side">
+        @if (r.left) {
+        <ng-container *ngTemplateOutlet="cells; context: { cells: r.left }" />
+        }
+      </div>
+      <div class="aisle" data-testid="aisle" [attr.data-row]="r.row"></div>
+      <div class="block block-middle">
+        <ng-container *ngTemplateOutlet="cells; context: { cells: r.middle }" />
+      </div>
+      <div class="aisle" data-testid="aisle" [attr.data-row]="r.row"></div>
+      <div class="block block-side">
+        <ng-container *ngTemplateOutlet="cells; context: { cells: r.right }" />
+      </div>
+      <span class="label" data-testid="row-label-right" [attr.data-row]="r.row">{{ r.row }}</span>
+    </div>
+    }
+  </div>
+
+  <div class="legend" data-testid="legend">
+    @for (item of legend; track item.state) {
+    <span class="legend-item" data-testid="legend-item" [attr.data-state]="item.state">
+      <span class="swatch" [class]="'swatch s-' + item.state"></span>{{ item.label }}
+    </span>
+    }
+  </div>
+</div>
+
+<div class="selection" data-testid="selected-seats">
+  <div data-testid="selected-seats-count">Selected seats: {{ selectedCount() }}</div>
+  @for (line of summaryRows(); track line.row) {
+  <div data-testid="selected-seats-row" [attr.data-row]="line.row">{{ line.text }}</div>
+  }
+</div>
+
+<div class="actions">
+  <button mat-stroked-button type="button" data-testid="cancel-button" (click)="cancel()">
+    Cancel
+  </button>
+  <button
+    mat-flat-button
+    type="button"
+    data-testid="continue-button"
+    [disabled]="selectedCount() === 0"
+    (click)="next()"
+  >
+    Continue
+  </button>
+</div>
+}
+
+<ng-template #cells let-cells="cells">
+  @for (cell of cells; track cell.colStart) { @if (cell.couch) {
+  <button
+    type="button"
+    class="seat couch"
+    data-testid="couch"
+    [attr.data-row]="cell.row"
+    [attr.data-column-start]="cell.colStart"
+    [attr.data-column-end]="cell.colEnd"
+    [attr.data-state]="state(cell)"
+    [attr.aria-disabled]="state(cell) === 'unavailable'"
+    (click)="toggle(cell)"
+  >
+    {{ cell.colStart }}-{{ cell.colEnd }}
+  </button>
+  } @else {
+  <button
+    type="button"
+    class="seat"
+    data-testid="seat"
+    [attr.data-row]="cell.row"
+    [attr.data-column]="cell.colStart"
+    [attr.data-state]="state(cell)"
+    [attr.aria-disabled]="state(cell) === 'unavailable'"
+    (click)="toggle(cell)"
+  >
+    {{ cell.colStart }}
+  </button>
+  } }
+</ng-template>

@@ -1,0 +1,148 @@
+$seat: 32px;
+$gap: 4px;
+$pitch: $seat + $gap;
+
+:host {
+  display: block;
+}
+
+h1 {
+  margin: 0 0 4px;
+}
+
+.subtitle {
+  margin: 0 0 16px;
+}
+
+.auditorium {
+  display: inline-block;
+}
+
+.limit {
+  text-align: center;
+  margin: 0 0 12px;
+}
+
+.screen {
+  background: #424242;
+  color: #fff;
+  text-align: center;
+  letter-spacing: 6px;
+  padding: 8px 0;
+  margin: 0 40px 16px;
+  border-radius: 4px;
+}
+
+.row {
+  display: flex;
+  align-items: center;
+  margin-bottom: $gap;
+}
+
+.label {
+  width: 32px;
+  text-align: center;
+  font-size: 13px;
+  color: #555;
+}
+
+.block {
+  display: flex;
+  gap: $gap;
+  flex: none;
+}
+
+.block-side {
+  width: 4 * $pitch - $gap;
+}
+
+.block-middle {
+  width: 16 * $pitch - $gap;
+}
+
+.aisle {
+  flex: none;
+  width: 2 * $pitch + $gap;
+}
+
+.seat {
+  box-sizing: border-box;
+  flex: none;
+  width: $seat;
+  height: $seat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  font-size: 12px;
+  color: #fff;
+  cursor: pointer;
+  user-select: none;
+  border: 0;
+  padding: 0;
+  margin: 0;
+  font-family: inherit;
+  background-color: #2e7d32;
+
+  &[data-state='selected'] {
+    background-color: #f9a825;
+    color: #212121;
+  }
+
+  &[data-state='unavailable'] {
+    background-color: #c62828;
+    cursor: not-allowed;
+  }
+
+  &[data-state='accessible'] {
+    background-color: #1565c0;
+  }
+}
+
+.couch {
+  width: 2 * $seat + $gap;
+  border-radius: 10px;
+  border: 2px solid rgba(0, 0, 0, 0.35);
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.swatch {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+  background-color: #2e7d32;
+
+  &.s-selected {
+    background-color: #f9a825;
+  }
+
+  &.s-unavailable {
+    background-color: #c62828;
+  }
+
+  &.s-accessible {
+    background-color: #1565c0;
+  }
+}
+
+.selection {
+  margin: 24px 0 16px;
+}
+
+.actions {
+  display: flex;
+  gap: 12px;
+}
