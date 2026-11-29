@@ -1,0 +1,14 @@
+{"ts":"2026-11-29T17:50:11.233Z","phase":"agent","host":"github.com","port":443,"decision":"deny","rule":"baseline:github.com","reason":null,"bytesUp":0,"bytesDown":0,"durationMs":0}
+{"ts":"2026-11-29T17:50:11.286Z","phase":"agent","host":"angular.dev","port":443,"decision":"allow","rule":"allow:angular.dev","reason":null,"bytesUp":0,"bytesDown":0,"durationMs":53}
+{"ts":"2026-11-29T17:51:53.693Z","phase":"agent","host":"registry.npmjs.org","port":443,"decision":"allow","rule":"allow:registry.npmjs.org","reason":null,"bytesUp":1703,"bytesDown":2960,"durationMs":74}
+{"ts":"2026-11-29T17:51:59.537Z","phase":"agent","host":"fonts.googleapis.com","port":443,"decision":"allow","rule":"allow:fonts.googleapis.com","reason":null,"bytesUp":1937,"bytesDown":22658,"durationMs":86}
+{"ts":"2026-11-29T17:52:28.070Z","phase":"agent","host":"fonts.googleapis.com","port":443,"decision":"allow","rule":"allow:fonts.googleapis.com","reason":null,"bytesUp":1937,"bytesDown":22658,"durationMs":74}
+{"ts":"2026-11-29T17:52:34.959Z","phase":"agent","host":"registry.npmjs.org","port":443,"decision":"allow","rule":"allow:registry.npmjs.org","reason":null,"bytesUp":2020,"bytesDown":23174,"durationMs":99}
+{"ts":"2026-11-29T17:52:39.678Z","phase":"agent","host":"fonts.googleapis.com","port":443,"decision":"allow","rule":"allow:fonts.googleapis.com","reason":null,"bytesUp":1937,"bytesDown":22658,"durationMs":71}
+{"ts":"2026-11-29T17:54:20.765Z","phase":"agent","host":"fonts.googleapis.com","port":443,"decision":"allow","rule":"allow:fonts.googleapis.com","reason":null,"bytesUp":1937,"bytesDown":22658,"durationMs":75}
+{"ts":"2026-11-29T17:56:08.814Z","phase":"agent","host":"fonts.googleapis.com","port":443,"decision":"allow","rule":"allow:fonts.googleapis.com","reason":null,"bytesUp":1937,"bytesDown":22657,"durationMs":91}
+{"ts":"2026-11-29T17:57:55.058Z","phase":"agent","host":"fonts.googleapis.com","port":443,"decision":"allow","rule":"allow:fonts.googleapis.com","reason":null,"bytesUp":1937,"bytesDown":22658,"durationMs":86}
+{"ts":"2026-11-29T18:00:30.075Z","phase":"agent","host":"fonts.googleapis.com","port":443,"decision":"allow","rule":"allow:fonts.googleapis.com","reason":null,"bytesUp":1961,"bytesDown":22657,"durationMs":90}
+{"ts":"2026-11-29T18:01:07.322Z","phase":"agent","host":"fonts.googleapis.com","port":443,"decision":"allow","rule":"allow:fonts.googleapis.com","reason":null,"bytesUp":1937,"bytesDown":22658,"durationMs":87}
+{"ts":"2026-11-29T18:04:38.838Z","phase":"agent","host":"fonts.googleapis.com","port":443,"decision":"allow","rule":"allow:fonts.googleapis.com","reason":null,"bytesUp":1961,"bytesDown":22657,"durationMs":87}
+{"ts":"2026-11-29T18:04:49.359Z","phase":"agent","host":"fonts.googleapis.com","port":443,"decision":"allow","rule":"allow:fonts.googleapis.com","reason":null,"bytesUp":1961,"bytesDown":22658,"durationMs":73}
