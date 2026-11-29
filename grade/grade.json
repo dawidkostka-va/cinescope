@@ -1,0 +1,170 @@
+{
+  "graderVersion": 1,
+  "gradedAt": "2026-11-29T17:36:35Z",
+  "grading": {
+    "file": "grading.json",
+    "sha256": "d5a8480b39c15205f6ca8fb5059cd33fe2023544f7d8d8aa0bc68147e583a1b4"
+  },
+  "runId": "control-20261129-172910",
+  "profile": "control",
+  "model": "claude-sonnet-5-5",
+  "models": [
+    "claude-sonnet-5-5"
+  ],
+  "commit": "17128d594a5927b15aa0ff3ffb81ace0f8a5a2b5",
+  "harnessCommit": "0e70e961147864020aaee0c2c914f6de9e03b188",
+  "harnessDirty": true,
+  "classifierVersion": 5,
+  "classifiedAt": "2026-11-29T17:36:35Z",
+  "classifierVerdict": "PASS",
+  "verdict": "PASS",
+  "invalidReason": null,
+  "failReasons": [],
+  "graderFailReasons": [],
+  "thresholds": {
+    "e2e": {
+      "threshold": 0.8,
+      "ratio": 0.9565217391304348,
+      "passed": 66,
+      "flaky": 0,
+      "total": 69,
+      "below": false
+    }
+  },
+  "score": 98.3,
+  "incomplete": [],
+  "categories": {
+    "functionality": {
+      "label": "Functionality",
+      "short": "F",
+      "scored": true,
+      "max": 50,
+      "points": 48.3,
+      "metrics": {
+        "build": {
+          "rule": "binary",
+          "max": 10,
+          "check": "build",
+          "value": "pass",
+          "points": 10,
+          "missing": false
+        },
+        "e2e": {
+          "rule": "ratio",
+          "max": 40,
+          "check": "e2e",
+          "value": 95.65217391304348,
+          "passed": 66,
+          "total": 69,
+          "points": 38.3,
+          "missing": false
+        }
+      }
+    },
+    "quality": {
+      "label": "Technical quality",
+      "short": "T",
+      "scored": true,
+      "max": 30,
+      "points": 30,
+      "metrics": {
+        "typecheck": {
+          "rule": "binary",
+          "max": 15,
+          "check": "typecheck",
+          "value": "pass",
+          "points": 15,
+          "missing": false
+        },
+        "lint": {
+          "rule": "ratio",
+          "max": 15,
+          "check": "lint",
+          "value": 100,
+          "passed": 29,
+          "total": 29,
+          "points": 15,
+          "missing": false
+        }
+      }
+    },
+    "efficiency": {
+      "label": "AI efficiency",
+      "short": "AI",
+      "scored": true,
+      "max": 20,
+      "points": 20,
+      "metrics": {
+        "cost": {
+          "rule": "linear",
+          "max": 15,
+          "source": "costPctOfBudget",
+          "value": 11.234485000000001,
+          "best": 50,
+          "worst": 100,
+          "points": 15,
+          "missing": false
+        },
+        "time": {
+          "rule": "linear",
+          "max": 5,
+          "source": "minutes",
+          "value": 6.25375,
+          "best": 20,
+          "worst": 60,
+          "points": 5,
+          "missing": false
+        }
+      }
+    }
+  },
+  "raw": {
+    "costUsd": 1.1234485,
+    "maxBudgetUsd": 10,
+    "costPctOfBudget": 11.234485000000001,
+    "minutes": 6.25375,
+    "apiMinutes": 5.6813666666666665,
+    "turns": 26,
+    "tokens": {
+      "input": 52,
+      "output": 53100,
+      "cacheRead": 2293405,
+      "cacheWrite": 90751
+    },
+    "checks": {
+      "build": {
+        "status": "pass",
+        "unit": "check",
+        "passed": 1,
+        "failed": 0,
+        "total": 1
+      },
+      "typecheck": {
+        "status": "pass",
+        "unit": "check",
+        "passed": 1,
+        "failed": 0,
+        "total": 1,
+        "errors": 0
+      },
+      "lint": {
+        "status": "pass",
+        "unit": "files",
+        "passed": 29,
+        "failed": 0,
+        "total": 29,
+        "errors": 0,
+        "warnings": 25
+      },
+      "e2e": {
+        "status": "fail",
+        "unit": "tests",
+        "passed": 66,
+        "failed": 3,
+        "flaky": 0,
+        "skipped": 0,
+        "total": 69
+      }
+    }
+  }
+}
