@@ -1,0 +1,8 @@
+{"ts":"2026-11-29T18:59:35.354Z","phase":"agent","host":"github.com","port":443,"decision":"deny","rule":"baseline:github.com","reason":null,"bytesUp":0,"bytesDown":0,"durationMs":1}
+{"ts":"2026-11-29T18:59:35.402Z","phase":"agent","host":"angular.dev","port":443,"decision":"allow","rule":"allow:angular.dev","reason":null,"bytesUp":0,"bytesDown":0,"durationMs":48}
+{"ts":"2026-11-29T19:02:25.694Z","phase":"agent","host":"registry.npmjs.org","port":443,"decision":"allow","rule":"allow:registry.npmjs.org","reason":null,"bytesUp":1703,"bytesDown":2959,"durationMs":87}
+{"ts":"2026-11-29T19:02:32.285Z","phase":"agent","host":"registry.npmjs.org","port":443,"decision":"allow","rule":"allow:registry.npmjs.org","reason":null,"bytesUp":1703,"bytesDown":2959,"durationMs":78}
+{"ts":"2026-11-29T19:02:41.653Z","phase":"agent","host":"fonts.googleapis.com","port":443,"decision":"allow","rule":"allow:fonts.googleapis.com","reason":null,"bytesUp":1961,"bytesDown":22658,"durationMs":89}
+{"ts":"2026-11-29T19:03:06.945Z","phase":"agent","host":"fonts.googleapis.com","port":443,"decision":"allow","rule":"allow:fonts.googleapis.com","reason":null,"bytesUp":1937,"bytesDown":22659,"durationMs":75}
+{"ts":"2026-11-29T19:03:10.141Z","phase":"agent","host":"registry.npmjs.org","port":443,"decision":"allow","rule":"allow:registry.npmjs.org","reason":null,"bytesUp":2020,"bytesDown":2960,"durationMs":88}
+{"ts":"2026-11-29T19:03:51.855Z","phase":"agent","host":"fonts.googleapis.com","port":443,"decision":"allow","rule":"allow:fonts.googleapis.com","reason":null,"bytesUp":1937,"bytesDown":22659,"durationMs":93}
