@@ -1,0 +1,137 @@
+$seat: 34px;
+
+.page {
+  padding: 24px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 4px;
+}
+
+.subtitle {
+  margin: 0 0 16px;
+}
+
+.auditorium {
+  width: max-content;
+  margin: 0 auto;
+}
+
+.limit {
+  margin: 0 0 12px;
+  text-align: center;
+}
+
+.screen {
+  background: #424242;
+  color: #fff;
+  letter-spacing: 6px;
+  padding: 8px 0;
+  margin-bottom: 16px;
+  border-radius: 4px;
+}
+
+.seat-map {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.seat-row {
+  display: grid;
+  grid-template-columns: 32px repeat(4, $seat) 80px repeat(16, $seat) 80px repeat(4, $seat) 32px;
+  column-gap: 3px;
+  grid-auto-rows: $seat;
+  align-items: center;
+}
+
+.row-label {
+  text-align: center;
+  font-weight: 500;
+  grid-row: 1;
+}
+
+.aisle {
+  grid-row: 1;
+  height: $seat;
+}
+
+.seat {
+  grid-row: 1;
+  height: $seat;
+  min-width: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  outline-offset: 2px;
+
+  &[data-state='unavailable'] {
+    cursor: not-allowed;
+  }
+}
+
+.couch {
+  border-radius: 10px;
+}
+
+.seat[data-state='available'],
+.swatch[data-state='available'] {
+  background-color: #2e7d32;
+}
+
+.seat[data-state='selected'],
+.swatch[data-state='selected'] {
+  background-color: #f9a825;
+}
+
+.seat[data-state='selected'] {
+  color: #000;
+}
+
+.seat[data-state='unavailable'],
+.swatch[data-state='unavailable'] {
+  background-color: #c62828;
+}
+
+.seat[data-state='accessible'],
+.swatch[data-state='accessible'] {
+  background-color: #1565c0;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.swatch {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+}
+
+.selected-seats {
+  margin: 24px auto 0;
+  width: max-content;
+  text-align: left;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}
