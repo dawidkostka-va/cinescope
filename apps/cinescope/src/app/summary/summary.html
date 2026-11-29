@@ -1,0 +1,27 @@
+@if (data(); as d) {
+  <div class="page">
+    <h1 data-testid="summary-title">Your tickets</h1>
+
+    <ul class="list" data-testid="summary-list">
+      @for (entry of items(); track entry.item.row + ':' + entry.item.column) {
+        <li class="item" data-testid="summary-item">
+          <span class="movie" data-testid="summary-item-title">{{ d.movie.title }}</span>
+          <span data-testid="summary-item-datetime">{{ d.screening.date }} {{ d.screening.time }}</span>
+          <span class="row">Row <span data-testid="summary-item-row">{{ entry.row }}</span></span>
+          <span class="seat">Seat <span data-testid="summary-item-seat">{{ entry.seat }}</span></span>
+          <span class="price" data-testid="summary-item-price">{{ entry.price }}</span>
+          <button matButton="outlined" type="button" data-testid="summary-item-remove-button" (click)="remove(entry.item)">
+            Remove
+          </button>
+        </li>
+      }
+    </ul>
+
+    <p class="total" data-testid="summary-total">Total: {{ total() }} PLN</p>
+
+    <div class="actions">
+      <button matButton="outlined" type="button" data-testid="back-button" (click)="back()">Back</button>
+      <button matButton="filled" type="button" data-testid="confirm-button" (click)="confirm()">Confirm</button>
+    </div>
+  </div>
+}

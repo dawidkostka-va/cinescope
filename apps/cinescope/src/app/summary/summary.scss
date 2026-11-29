@@ -1,0 +1,43 @@
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.item {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 1fr 1.5fr 1fr auto;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 16px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+}
+
+.movie {
+  font-weight: 500;
+}
+
+.price {
+  text-align: right;
+}
+
+.total {
+  margin: 24px 0;
+  font-size: 20px;
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+}

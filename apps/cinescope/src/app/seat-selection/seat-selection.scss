@@ -1,0 +1,128 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 16px 24px 32px;
+}
+
+.title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.subtitle {
+  margin: 4px 0 12px;
+  font-size: 18px;
+  font-weight: 400;
+}
+
+.auditorium {
+  width: fit-content;
+}
+
+.limit {
+  margin: 0 0 8px;
+  text-align: center;
+}
+
+.screen {
+  margin-bottom: 12px;
+  padding: 6px 0;
+  border-radius: 4px;
+  background: #cfd8dc;
+  text-align: center;
+  letter-spacing: 6px;
+  font-weight: 500;
+}
+
+.seat-map {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.row-label {
+  width: 32px;
+  text-align: center;
+  font-size: 13px;
+  color: #555;
+}
+
+.block {
+  display: flex;
+  gap: 4px;
+  flex: none;
+}
+
+.aisle {
+  width: 72px;
+  height: 28px;
+  flex: none;
+}
+
+.seat {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  padding: 0;
+  border: 0;
+  font-family: inherit;
+  width: 32px;
+  height: 28px;
+  border-radius: 4px;
+  color: #fff;
+  font-size: 12px;
+  user-select: none;
+}
+
+.seat.couch {
+  width: 68px;
+  border-radius: 10px;
+}
+
+.seat[data-state='selected'] {
+  color: #000;
+}
+
+.seat:not([data-state='unavailable']) {
+  cursor: pointer;
+}
+
+.legend {
+  display: flex;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.swatch {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+}
+
+.selected-seats {
+  margin-top: 16px;
+  min-width: 240px;
+  line-height: 1.6;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  margin-top: 16px;
+}
