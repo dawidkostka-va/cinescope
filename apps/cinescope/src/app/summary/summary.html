@@ -1,0 +1,40 @@
+@if (show(); as screening) {
+<h1 data-testid="summary-title">Your tickets</h1>
+
+<ul class="list" data-testid="summary-list">
+  @for (ticket of tickets(); track ticket.ids[0]) {
+  <li class="item" data-testid="summary-item">
+    <span class="field wide">
+      <span class="caption">Movie</span>
+      <strong data-testid="summary-item-title">{{ movie()?.title }}</strong>
+    </span>
+    <span class="field">
+      <span class="caption">Date</span>
+      <span data-testid="summary-item-datetime">{{ screening.date }} {{ screening.time }}</span>
+    </span>
+    <span class="field narrow">
+      <span class="caption">Row</span>
+      <span data-testid="summary-item-row">{{ ticket.row }}</span>
+    </span>
+    <span class="field">
+      <span class="caption">Seat</span>
+      <span data-testid="summary-item-seat">{{ description(ticket) }}</span>
+    </span>
+    <span class="field">
+      <span class="caption">Price</span>
+      <span data-testid="summary-item-price">{{ formatPrice(ticket.price) }}</span>
+    </span>
+    <button mat-stroked-button data-testid="summary-item-remove-button" (click)="remove(ticket)">
+      Remove
+    </button>
+  </li>
+  }
+</ul>
+
+<p class="total" data-testid="summary-total">Total: {{ total() }} PLN</p>
+
+<div class="actions">
+  <button mat-stroked-button data-testid="back-button" (click)="goTo('seats')">Back</button>
+  <button mat-flat-button data-testid="confirm-button" (click)="goTo('checkout')">Confirm</button>
+</div>
+}

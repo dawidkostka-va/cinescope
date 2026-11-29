@@ -1,0 +1,26 @@
+:host {
+  display: block;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.form {
+  display: flex;
+  flex-direction: column;
+}
+
+.terms {
+  margin-bottom: 16px;
+}
+
+.terms-error {
+  display: block;
+  font-size: 12px;
+  margin-left: 16px;
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+}
