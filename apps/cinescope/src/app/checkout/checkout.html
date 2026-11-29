@@ -1,0 +1,48 @@
+<div class="page">
+  <h1 data-testid="checkout-title">Your details</h1>
+  <div class="form">
+    <mat-form-field subscriptSizing="dynamic">
+      <mat-label data-testid="first-name-label">First name *</mat-label>
+      <input matInput data-testid="first-name-input" [formControl]="form.controls.firstName" />
+      <mat-error data-testid="first-name-error">{{ message(form.controls.firstName) }}</mat-error>
+    </mat-form-field>
+
+    <mat-form-field subscriptSizing="dynamic">
+      <mat-label data-testid="last-name-label">Last name *</mat-label>
+      <input matInput data-testid="last-name-input" [formControl]="form.controls.lastName" />
+      <mat-error data-testid="last-name-error">{{ message(form.controls.lastName) }}</mat-error>
+    </mat-form-field>
+
+    <mat-form-field subscriptSizing="dynamic">
+      <mat-label data-testid="email-label">Email *</mat-label>
+      <input matInput data-testid="email-input" [formControl]="form.controls.email" />
+      <mat-error data-testid="email-error">{{ message(form.controls.email) }}</mat-error>
+    </mat-form-field>
+
+    <mat-form-field subscriptSizing="dynamic">
+      <mat-label data-testid="confirm-email-label">Confirm email *</mat-label>
+      <input matInput data-testid="confirm-email-input" [formControl]="form.controls.confirmEmail" />
+      <mat-error data-testid="confirm-email-error">{{ message(form.controls.confirmEmail) }}</mat-error>
+    </mat-form-field>
+
+    <mat-form-field subscriptSizing="dynamic">
+      <mat-label data-testid="phone-label">Phone number</mat-label>
+      <input matInput data-testid="phone-input" [formControl]="form.controls.phone" />
+      <mat-error data-testid="phone-error">{{ message(form.controls.phone) }}</mat-error>
+    </mat-form-field>
+
+    <div>
+      <mat-checkbox data-testid="terms-checkbox" [formControl]="form.controls.terms" (change)="termsLeft.set(true)">
+        <span data-testid="terms-label">I accept the terms and conditions *</span>
+      </mat-checkbox>
+      @if (termsLeft() && form.controls.terms.invalid) {
+        <div class="terms-error" data-testid="terms-error">{{ message(form.controls.terms) }}</div>
+      }
+    </div>
+  </div>
+
+  <div class="actions">
+    <button matButton="outlined" type="button" data-testid="checkout-back-button" (click)="back()">Back</button>
+    <button matButton="filled" type="button" data-testid="pay-button" [disabled]="paying()" (click)="pay()">{{ paying() ? 'Processing…' : 'Pay ' + total() + ' PLN' }}</button>
+  </div>
+</div>
