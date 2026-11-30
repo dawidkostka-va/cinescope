@@ -1,0 +1,26 @@
+.page {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.message {
+  margin: 0;
+  font-size: 16px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+}

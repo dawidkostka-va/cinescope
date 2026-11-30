@@ -1,0 +1,203 @@
+$available: #2e7d32;
+$selected: #f9a825;
+$unavailable: #c62828;
+$accessible: #1565c0;
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.title {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 500;
+}
+
+.subtitle,
+.seat-limit {
+  margin: 0;
+  text-align: center;
+  color: var(--mat-sys-on-surface-variant);
+}
+
+.auditorium {
+  --seat: 32px;
+  --gap: 4px;
+  --aisle: calc(2 * var(--seat));
+  --label: 32px;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  max-width: 100%;
+  overflow-x: auto;
+  padding: 8px 0;
+}
+
+.screen {
+  width: 100%;
+  padding: 6px 0;
+  border-radius: 4px;
+  background-color: var(--mat-sys-surface-container-highest);
+  text-align: center;
+  font-size: 13px;
+  letter-spacing: 0.3em;
+  color: var(--mat-sys-on-surface-variant);
+}
+
+.seat-map {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+// Tracks: label | columns 1-4 | aisle | columns 5-20 | aisle | columns 21-24 | label.
+// In rows 1-10 the first block is replaced by the entrance, which spans the same four tracks.
+.seat-row {
+  display: grid;
+  grid-template-columns:
+    var(--label)
+    repeat(4, var(--seat))
+    var(--aisle)
+    repeat(16, var(--seat))
+    var(--aisle)
+    repeat(4, var(--seat))
+    var(--label);
+  column-gap: var(--gap);
+  align-items: center;
+}
+
+.row-label {
+  text-align: center;
+  font-size: 13px;
+  color: var(--mat-sys-on-surface-variant);
+}
+
+.entrance {
+  grid-column: span 4;
+}
+
+.aisle {
+  height: var(--seat);
+}
+
+.seat,
+.couch {
+  height: var(--seat);
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: none;
+  color: #ffffff;
+  font: inherit;
+  font-size: 11px;
+  line-height: 1;
+  cursor: pointer;
+}
+
+.seat {
+  border-radius: 6px 6px 3px 3px;
+}
+
+// A couch covers two columns and is drawn as one wide, rounded element.
+.couch {
+  grid-column: span 2;
+  border-radius: 14px 14px 4px 4px;
+  box-shadow: inset 0 -4px 0 rgb(0 0 0 / 25%);
+  font-weight: 500;
+}
+
+// The colour depends on the state only; hovering or focusing does not change it.
+.seat[data-state='available'],
+.couch[data-state='available'] {
+  background-color: $available;
+}
+
+.seat[data-state='accessible'] {
+  background-color: $accessible;
+}
+
+.seat[data-state='selected'],
+.couch[data-state='selected'] {
+  background-color: $selected;
+  color: rgb(0 0 0 / 87%);
+}
+
+.seat[data-state='unavailable'],
+.couch[data-state='unavailable'] {
+  background-color: $unavailable;
+  cursor: not-allowed;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.legend-item[data-state='available'] .swatch {
+  background-color: $available;
+}
+
+.legend-item[data-state='selected'] .swatch {
+  background-color: $selected;
+}
+
+.legend-item[data-state='unavailable'] .swatch {
+  background-color: $unavailable;
+}
+
+.legend-item[data-state='accessible'] .swatch {
+  background-color: $accessible;
+}
+
+.selected-seats {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  min-height: 72px;
+  margin: 0;
+
+  p {
+    margin: 0;
+  }
+}
+
+.selected-count {
+  font-weight: 500;
+}
+
+.selected-row {
+  color: var(--mat-sys-on-surface-variant);
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+  justify-content: center;
+}
