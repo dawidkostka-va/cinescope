@@ -1,0 +1,83 @@
+@if (page(); as data) {
+  <main class="page">
+    <h1 data-testid="seat-map-title">Choose your seats</h1>
+    <p class="subtitle" data-testid="seat-map-subtitle">Show Date: {{ showDate(data.screening) }}</p>
+    <p class="seat-limit" data-testid="seat-limit-info">You can reserve up to 10 seats per reservation</p>
+
+    <div class="auditorium">
+      <div class="screen" data-testid="screen-indicator">SCREEN</div>
+      <div class="seat-map" data-testid="seat-map">
+        @for (row of data.rows; track row.number) {
+          <div class="seat-row" data-testid="seat-row" [attr.data-row]="row.number">
+            <span class="row-label" data-testid="row-label-left" [attr.data-row]="row.number">{{ row.number }}</span>
+            @for (cell of row.cells; track $index) {
+              @switch (cell.kind) {
+                @case ('seat') {
+                  <button
+                    type="button"
+                    class="seat"
+                    data-testid="seat"
+                    [attr.data-row]="cell.row"
+                    [attr.data-column]="cell.column"
+                    [attr.data-state]="displayState(cell)"
+                    [disabled]="displayState(cell) === 'unavailable'"
+                    (click)="select(cell)"
+                  >{{ cell.column }}</button>
+                }
+                @case ('couch') {
+                  <button
+                    type="button"
+                    class="couch"
+                    data-testid="couch"
+                    [attr.data-row]="cell.row"
+                    [attr.data-column-start]="cell.columnStart"
+                    [attr.data-column-end]="cell.columnEnd"
+                    [attr.data-state]="displayState(cell)"
+                    [disabled]="displayState(cell) === 'unavailable'"
+                    (click)="select(cell)"
+                  >{{ cell.columnStart }}-{{ cell.columnEnd }}</button>
+                }
+                @case ('aisle') {
+                  <div class="aisle" data-testid="aisle" [attr.data-row]="cell.row"></div>
+                }
+                @case ('entrance') {
+                  <div class="entrance" aria-hidden="true"></div>
+                }
+              }
+            }
+            <span class="row-label" data-testid="row-label-right" [attr.data-row]="row.number">{{ row.number }}</span>
+          </div>
+        }
+      </div>
+    </div>
+
+    <div class="legend" data-testid="legend">
+      @for (item of legendItems; track item.state) {
+        <div class="legend-item" data-testid="legend-item" [attr.data-state]="item.state"><span class="swatch"></span>{{ item.label }}</div>
+      }
+    </div>
+
+    <section class="selected-seats" data-testid="selected-seats">
+      <p data-testid="selected-seats-count">Selected seats: {{ selectedCount() }}</p>
+      @for (line of selectedRows(); track line.row) {
+        <p data-testid="selected-seats-row" [attr.data-row]="line.row">{{ line.text }}</p>
+      }
+    </section>
+
+    <div class="actions">
+      <button
+        mat-stroked-button
+        type="button"
+        data-testid="cancel-button"
+        (click)="cancelBooking()"
+      >Cancel</button>
+      <button
+        mat-flat-button
+        type="button"
+        data-testid="continue-button"
+        [disabled]="selectedCount() === 0"
+        (click)="continueToSummary()"
+      >Continue</button>
+    </div>
+  </main>
+}

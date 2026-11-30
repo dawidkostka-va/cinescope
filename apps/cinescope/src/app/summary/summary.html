@@ -1,0 +1,32 @@
+@if (page(); as data) {
+  <main class="page">
+    <h1 data-testid="summary-title">Your tickets</h1>
+
+    <ul class="items" data-testid="summary-list">
+      @for (item of items(); track item.key) {
+        <li class="item" data-testid="summary-item">
+          <div class="item-details">
+            <span class="item-title" data-testid="summary-item-title">{{ data.movie.title }}</span>
+            <span data-testid="summary-item-datetime">{{ data.screening.date }} {{ data.screening.time }}</span>
+            <span data-testid="summary-item-row">{{ item.row }}</span>
+            <span data-testid="summary-item-seat">{{ item.seat }}</span>
+            <span data-testid="summary-item-price">{{ formatPrice(item.price) }}</span>
+          </div>
+          <button
+            mat-stroked-button
+            type="button"
+            data-testid="summary-item-remove-button"
+            (click)="remove(item)"
+          >Remove</button>
+        </li>
+      }
+    </ul>
+
+    <p class="total" data-testid="summary-total">Total: {{ formatPrice(total()) }}</p>
+
+    <div class="actions">
+      <button mat-stroked-button type="button" data-testid="back-button" (click)="back()">Back</button>
+      <button mat-flat-button type="button" data-testid="confirm-button" (click)="confirm()">Confirm</button>
+    </div>
+  </main>
+}

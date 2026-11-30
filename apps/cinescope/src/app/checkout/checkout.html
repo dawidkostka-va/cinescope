@@ -1,0 +1,104 @@
+@if (page(); as data) {
+  <main class="page">
+    <h1 data-testid="checkout-title">Your details</h1>
+
+    <form class="form" (submit)="$event.preventDefault()">
+      <div class="field">
+        <mat-form-field subscriptSizing="dynamic">
+          <mat-label data-testid="first-name-label">First name *</mat-label>
+          <input
+            matInput
+            data-testid="first-name-input"
+            [value]="values().firstName"
+            (input)="setText('firstName', $event)"
+            (blur)="markLeft('firstName')"
+          />
+        </mat-form-field>
+        @if (visibleError('firstName'); as message) {
+          <p class="error" data-testid="first-name-error">{{ message }}</p>
+        }
+      </div>
+
+      <div class="field">
+        <mat-form-field subscriptSizing="dynamic">
+          <mat-label data-testid="last-name-label">Last name *</mat-label>
+          <input
+            matInput
+            data-testid="last-name-input"
+            [value]="values().lastName"
+            (input)="setText('lastName', $event)"
+            (blur)="markLeft('lastName')"
+          />
+        </mat-form-field>
+        @if (visibleError('lastName'); as message) {
+          <p class="error" data-testid="last-name-error">{{ message }}</p>
+        }
+      </div>
+
+      <div class="field">
+        <mat-form-field subscriptSizing="dynamic">
+          <mat-label data-testid="email-label">Email *</mat-label>
+          <input
+            matInput
+            data-testid="email-input"
+            [value]="values().email"
+            (input)="setText('email', $event)"
+            (blur)="markLeft('email')"
+          />
+        </mat-form-field>
+        @if (visibleError('email'); as message) {
+          <p class="error" data-testid="email-error">{{ message }}</p>
+        }
+      </div>
+
+      <div class="field">
+        <mat-form-field subscriptSizing="dynamic">
+          <mat-label data-testid="confirm-email-label">Confirm email *</mat-label>
+          <input
+            matInput
+            data-testid="confirm-email-input"
+            [value]="values().confirmEmail"
+            (input)="setText('confirmEmail', $event)"
+            (blur)="markLeft('confirmEmail')"
+          />
+        </mat-form-field>
+        @if (visibleError('confirmEmail'); as message) {
+          <p class="error" data-testid="confirm-email-error">{{ message }}</p>
+        }
+      </div>
+
+      <div class="field">
+        <mat-form-field subscriptSizing="dynamic">
+          <mat-label data-testid="phone-label">Phone number</mat-label>
+          <input
+            matInput
+            type="tel"
+            data-testid="phone-input"
+            [value]="values().phone"
+            (input)="setText('phone', $event)"
+            (blur)="markLeft('phone')"
+          />
+        </mat-form-field>
+        @if (visibleError('phone'); as message) {
+          <p class="error" data-testid="phone-error">{{ message }}</p>
+        }
+      </div>
+
+      <div class="field">
+        <mat-checkbox
+          data-testid="terms-checkbox"
+          [checked]="values().terms"
+          (change)="setTerms($event.checked)"
+        ><span data-testid="terms-label">I accept the terms and conditions *</span></mat-checkbox>
+        @if (visibleError('terms'); as message) {
+          <p class="error" data-testid="terms-error">{{ message }}</p>
+        }
+      </div>
+    </form>
+
+    <div class="actions">
+      <button mat-stroked-button type="button" data-testid="checkout-back-button" (click)="back()">Back</button>
+      <button mat-flat-button type="button" data-testid="pay-button" [disabled]="paying()" (click)="pay()">@if (paying()) {Processing…} @else {Pay {{ formatPrice(total()) }}}</button>
+    </div>
+  </main>
+}
