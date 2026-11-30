@@ -1,0 +1,231 @@
+{
+  "classifierVersion": 5,
+  "classifiedAt": "2026-11-30T11:49:24Z",
+  "runId": "treatment-20261130-113547",
+  "profile": "treatment",
+  "model": "claude-sonnet-5-5",
+  "commit": "17128d594a5927b15aa0ff3ffb81ace0f8a5a2b5",
+  "harnessCommit": "0e70e961147864020aaee0c2c914f6de9e03b188",
+  "harnessDirty": true,
+  "networkPolicySha256": "4dbea1a63b7b851b72f9c2bc623ad084d3db17660825def9adc9cc70517643e0",
+  "verdict": "PASS",
+  "invalidReason": null,
+  "failReasons": [],
+  "session": {
+    "endedBy": "completed",
+    "subtype": "success",
+    "terminalReason": "completed",
+    "apiErrorStatus": null,
+    "numTurns": 20,
+    "durationMs": 757644,
+    "apiDurationMs": 705695,
+    "containerExitCode": 0,
+    "validationExitCode": 0,
+    "startedAt": "2026-11-30T11:35:50Z",
+    "endedAt": "2026-11-30T11:49:23Z"
+  },
+  "cost": {
+    "maxBudgetUsd": 10,
+    "totalUsd": 0.38808215500000004,
+    "reported": {
+      "totalUsd": 9.253126249999998
+    },
+    "budget": {
+      "enforcedBy": "gateway",
+      "spentUsd": 0.38808215500000004,
+      "exceeded": false,
+      "exceededAt": null,
+      "pricedRequests": 91,
+      "blockedRequests": 0,
+      "warnings": []
+    },
+    "tokens": {
+      "input": 182,
+      "output": 165724,
+      "cacheRead": 4682670,
+      "cacheWrite": 432729
+    },
+    "byModel": {
+      "claude-sonnet-5-5": {
+        "inputTokens": 40,
+        "outputTokens": 6985,
+        "cacheReadTokens": 805757,
+        "cacheWriteTokens": 16860,
+        "costUsd": 0.2179457
+      },
+      "claude-haiku-5-5": {
+        "inputTokens": 142,
+        "outputTokens": 158739,
+        "cacheReadTokens": 3876913,
+        "cacheWriteTokens": 415869,
+        "costUsd": 0.17013645499999994
+      }
+    }
+  },
+  "context": {
+    "model": "claude-sonnet-5-5",
+    "toolCount": 21,
+    "chars": {
+      "system": 14378,
+      "tools": 67546,
+      "skills": 8138
+    },
+    "tokens": {
+      "system": 4521,
+      "tools": 24444,
+      "skills": 2895
+    },
+    "tokenSource": "count_tokens",
+    "apiRequests": 91,
+    "mainAgentRequests": 20,
+    "subagentRequests": 64,
+    "firstContextTokens": 32496,
+    "peakContextTokens": 49356,
+    "lastContextTokens": 49356
+  },
+  "changes": {
+    "baseCommit": "17128d594a5927b15aa0ff3ffb81ace0f8a5a2b5",
+    "filesChanged": 33,
+    "linesAdded": 1786,
+    "linesRemoved": 77
+  },
+  "capture": {
+    "transcripts": {
+      "main": 1,
+      "subagent": 7
+    },
+    "apiResponses": {
+      "total": 98,
+      "matched": 98,
+      "incomplete": 0
+    },
+    "debugLog": true,
+    "environment": true,
+    "claudeVersion": "2.1.278 (Claude Code)",
+    "push": null,
+    "secretScan": {
+      "scannedAt": "2026-11-30T11:49:23Z",
+      "capture": []
+    }
+  },
+  "isolation": {
+    "agent": {
+      "passed": true,
+      "failed": []
+    },
+    "validation": {
+      "passed": true,
+      "failed": []
+    }
+  },
+  "egress": {
+    "allowed": 157,
+    "denied": 0,
+    "deniedHosts": {},
+    "githubAttempts": 0
+  },
+  "gateway": {
+    "rejected": 0,
+    "rejectReasons": {},
+    "foreignClientRequests": 0
+  },
+  "contamination": {
+    "checked": true,
+    "matched": false,
+    "matchKinds": [],
+    "titlesKept": 0
+  },
+  "scores": {
+    "build": {
+      "passed": 1,
+      "failed": 0,
+      "total": 1,
+      "unit": "check"
+    },
+    "typecheck": {
+      "passed": 1,
+      "failed": 0,
+      "total": 1,
+      "unit": "check"
+    },
+    "lint": {
+      "passed": 27,
+      "failed": 0,
+      "total": 27,
+      "unit": "files"
+    },
+    "e2e": {
+      "passed": 69,
+      "failed": 0,
+      "total": 69,
+      "unit": "tests"
+    }
+  },
+  "checks": {
+    "build": {
+      "command": "pnpm exec nx run-many -t build",
+      "required": true,
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 3788,
+      "timeoutMinutes": 15,
+      "score": {
+        "unit": "check",
+        "passed": 1,
+        "failed": 0,
+        "total": 1,
+        "failures": []
+      }
+    },
+    "typecheck": {
+      "command": "pnpm exec tsc --noEmit --pretty false -p apps/cinescope/tsconfig.app.json",
+      "required": true,
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 644,
+      "timeoutMinutes": 15,
+      "score": {
+        "unit": "check",
+        "passed": 1,
+        "failed": 0,
+        "total": 1,
+        "errors": 0,
+        "failures": []
+      }
+    },
+    "lint": {
+      "command": "pnpm exec eslint --flag v10_config_lookup_from_file --no-error-on-unmatched-pattern --format json --output-file \"$VALIDATION_REPORT\" apps libs",
+      "required": true,
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 807,
+      "timeoutMinutes": 15,
+      "score": {
+        "unit": "files",
+        "passed": 27,
+        "failed": 0,
+        "total": 27,
+        "errors": 0,
+        "warnings": 0,
+        "failures": []
+      }
+    },
+    "e2e": {
+      "command": "pnpm --dir apps/e2e exec playwright test",
+      "required": false,
+      "status": "pass",
+      "exitCode": 0,
+      "durationMs": 43774,
+      "timeoutMinutes": 15,
+      "score": {
+        "unit": "tests",
+        "passed": 69,
+        "failed": 0,
+        "flaky": 0,
+        "skipped": 0,
+        "total": 69,
+        "failures": []
+      }
+    }
+  }
+}

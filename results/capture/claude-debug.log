@@ -1,0 +1,1687 @@
+2026-11-30T11:35:54.544Z [DEBUG] MDM settings load completed in 0ms
+2026-11-30T11:35:54.561Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /etc/claude-code/managed-settings.json
+2026-11-30T11:35:54.562Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /workspace/project/.claude/settings.json
+2026-11-30T11:35:54.562Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /workspace/project/.claude/settings.local.json
+2026-11-30T11:35:54.562Z [DEBUG] CA certs: Config fallback - globalEnv keys: , settingsEnv keys: none
+2026-11-30T11:35:54.564Z [DEBUG] [init] configureGlobalMTLS starting
+2026-11-30T11:35:54.564Z [DEBUG] [init] configureGlobalMTLS complete
+2026-11-30T11:35:54.564Z [DEBUG] [init] configureGlobalAgents starting
+2026-11-30T11:35:54.564Z [DEBUG] CA certs: stores=bundled,system, extraCertsPath=undefined
+2026-11-30T11:35:54.564Z [DEBUG] CA certs: Loaded 121 bundled root certificates
+2026-11-30T11:35:54.571Z [DEBUG] CA certs: Dropped 2 expired certificate(s) from system store
+2026-11-30T11:35:54.571Z [DEBUG] CA certs: Loaded 148 system CA certificates
+2026-11-30T11:35:54.571Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-11-30T11:35:54.572Z [DEBUG] [init] configureGlobalAgents complete
+2026-11-30T11:35:54.574Z [DEBUG] Git remote URL: null
+2026-11-30T11:35:54.574Z [DEBUG] No git remote URL found
+2026-11-30T11:35:54.574Z [DEBUG] Error log sink initialized
+2026-11-30T11:35:54.576Z [ERROR] Failed to save config with lock: Error: ENOENT: no such file or directory, lstat '/capture/claude-config/.claude.json'
+2026-11-30T11:35:54.577Z [DEBUG] Setting permissions for new file: 600
+2026-11-30T11:35:54.577Z [DEBUG] Writing to temp file: /capture/claude-config/.claude.json.tmp.47.400b2252f6ad
+2026-11-30T11:35:54.642Z [DEBUG] Temp file written successfully, size: 84 bytes
+2026-11-30T11:35:54.642Z [DEBUG] Renaming /capture/claude-config/.claude.json.tmp.47.400b2252f6ad to /capture/claude-config/.claude.json
+2026-11-30T11:35:54.642Z [DEBUG] File /capture/claude-config/.claude.json written atomically
+2026-11-30T11:35:54.644Z [DEBUG] Preserving file permissions: 100600
+2026-11-30T11:35:54.644Z [DEBUG] Writing to temp file: /capture/claude-config/.claude.json.tmp.47.718fb8fbbeef
+2026-11-30T11:35:54.644Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:35:54.645Z [DEBUG] Temp file written successfully, size: 167 bytes
+2026-11-30T11:35:54.645Z [DEBUG] Renaming /capture/claude-config/.claude.json.tmp.47.718fb8fbbeef to /capture/claude-config/.claude.json
+2026-11-30T11:35:54.645Z [DEBUG] File /capture/claude-config/.claude.json written atomically
+2026-11-30T11:35:54.646Z [DEBUG] Preserving file permissions: 100600
+2026-11-30T11:35:54.646Z [DEBUG] Writing to temp file: /capture/claude-config/.claude.json.tmp.47.f4f1c3c770f8
+2026-11-30T11:35:54.646Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:35:54.647Z [DEBUG] Temp file written successfully, size: 203 bytes
+2026-11-30T11:35:54.647Z [DEBUG] Renaming /capture/claude-config/.claude.json.tmp.47.f4f1c3c770f8 to /capture/claude-config/.claude.json
+2026-11-30T11:35:54.647Z [DEBUG] File /capture/claude-config/.claude.json written atomically
+2026-11-30T11:35:54.647Z [DEBUG] Preserving file permissions: 100600
+2026-11-30T11:35:54.647Z [DEBUG] Writing to temp file: /capture/claude-config/.claude.json.tmp.47.4176b1ba6aaf
+2026-11-30T11:35:54.648Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:35:54.648Z [DEBUG] Temp file written successfully, size: 242 bytes
+2026-11-30T11:35:54.648Z [DEBUG] Renaming /capture/claude-config/.claude.json.tmp.47.4176b1ba6aaf to /capture/claude-config/.claude.json
+2026-11-30T11:35:54.648Z [DEBUG] File /capture/claude-config/.claude.json written atomically
+2026-11-30T11:35:54.649Z [DEBUG] Preserving file permissions: 100600
+2026-11-30T11:35:54.649Z [DEBUG] Writing to temp file: /capture/claude-config/.claude.json.tmp.47.2f64c1052512
+2026-11-30T11:35:54.649Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:35:54.650Z [DEBUG] Temp file written successfully, size: 269 bytes
+2026-11-30T11:35:54.650Z [DEBUG] Renaming /capture/claude-config/.claude.json.tmp.47.2f64c1052512 to /capture/claude-config/.claude.json
+2026-11-30T11:35:54.650Z [DEBUG] File /capture/claude-config/.claude.json written atomically
+2026-11-30T11:35:54.651Z [DEBUG] Preserving file permissions: 100600
+2026-11-30T11:35:54.651Z [DEBUG] Writing to temp file: /capture/claude-config/.claude.json.tmp.47.1f3d1477dd8c
+2026-11-30T11:35:54.651Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:35:54.652Z [DEBUG] Temp file written successfully, size: 317 bytes
+2026-11-30T11:35:54.652Z [DEBUG] Renaming /capture/claude-config/.claude.json.tmp.47.1f3d1477dd8c to /capture/claude-config/.claude.json
+2026-11-30T11:35:54.652Z [DEBUG] File /capture/claude-config/.claude.json written atomically
+2026-11-30T11:35:54.652Z [DEBUG] Preserving file permissions: 100600
+2026-11-30T11:35:54.652Z [DEBUG] Writing to temp file: /capture/claude-config/.claude.json.tmp.47.2e55f39990d4
+2026-11-30T11:35:54.653Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:35:54.653Z [DEBUG] Temp file written successfully, size: 343 bytes
+2026-11-30T11:35:54.653Z [DEBUG] Renaming /capture/claude-config/.claude.json.tmp.47.2e55f39990d4 to /capture/claude-config/.claude.json
+2026-11-30T11:35:54.654Z [DEBUG] File /capture/claude-config/.claude.json written atomically
+2026-11-30T11:35:54.659Z [DEBUG] [Claude in Chrome] Disabled: OAuth token has no scope accepted by /api/oauth/validate (needs user:profile, user:office, or user:ccr_inference; env-var and setup-token sessions default to user:inference only)
+2026-11-30T11:35:54.663Z [DEBUG] [ToolSearch:optimistic] disabled: ANTHROPIC_BASE_URL=http://egress:8787 is not a first-party Anthropic host. Set ENABLE_TOOL_SEARCH=true (or auto / auto:N) if your proxy forwards tool_reference blocks.
+2026-11-30T11:35:54.664Z [DEBUG] [STARTUP] Loading MCP configs...
+2026-11-30T11:35:54.667Z [DEBUG] [STARTUP] Running setup()...
+2026-11-30T11:35:54.671Z [DEBUG] installed_plugins.json doesn't exist, returning empty V2 object
+2026-11-30T11:35:54.671Z [DEBUG] [claudeai-mcp] Missing user:mcp_servers scope (scopes=user:inference)
+2026-11-30T11:35:54.671Z [DEBUG] Loading skills from: managed=/etc/claude-code/.claude/skills, user=/capture/claude-config/skills, project=[]
+2026-11-30T11:35:54.672Z [DEBUG] Failed to stat directory /etc/claude-code/.claude/agents: ENOENT: no such file or directory, stat '/etc/claude-code/.claude/agents'
+2026-11-30T11:35:54.672Z [DEBUG] Failed to stat directory /capture/claude-config/agents: ENOENT: no such file or directory, stat '/capture/claude-config/agents'
+2026-11-30T11:35:54.672Z [DEBUG] Failed to stat directory /etc/claude-code/.claude/commands: ENOENT: no such file or directory, stat '/etc/claude-code/.claude/commands'
+2026-11-30T11:35:54.672Z [DEBUG] Failed to stat directory /capture/claude-config/commands: ENOENT: no such file or directory, stat '/capture/claude-config/commands'
+2026-11-30T11:35:54.672Z [DEBUG] Loaded 0 unique skills (0 unconditional, 0 conditional, managed: 0, user: 0, project: 0, additional: 0, legacy commands: 0)
+2026-11-30T11:35:54.673Z [DEBUG] Found 0 plugins (0 enabled, 0 disabled)
+2026-11-30T11:35:54.673Z [DEBUG] getPluginSkills: Processing 0 enabled plugins
+2026-11-30T11:35:54.673Z [DEBUG] Total plugin workflows loaded: 0
+2026-11-30T11:35:54.673Z [DEBUG] Total plugin commands loaded: 0
+2026-11-30T11:35:54.673Z [DEBUG] Total plugin agents loaded: 0
+2026-11-30T11:35:54.673Z [DEBUG] Total plugin skills loaded: 0 (0 duplicate/user-owned entries skipped)
+2026-11-30T11:35:54.675Z [DEBUG] Git remote URL: null
+2026-11-30T11:35:54.675Z [DEBUG] No git remote URL found
+2026-11-30T11:35:54.677Z [INFO] [uds-messaging] Listening: /tmp/cc-socks/47.sock
+2026-11-30T11:35:54.677Z [INFO] [uds-messaging] Inject messages (auth line optional here): { echo '{"type":"auth","token":"[REDACTED]"$CLAUDE_CODE_MESSAGING_TOKEN"'"}'; echo '{"type":"user","message":{"role":"user","content":"hello"}}'; } | socat - UNIX-CONNECT:/tmp/cc-socks/47.sock
+2026-11-30T11:35:54.678Z [INFO] [uds-messaging] Connect when the data is ready (e.g. out=$(cmd); printf '%s\n' "$out" | nc -N -U "$CLAUDE_CODE_MESSAGING_SOCKET" — or the socat form above): a connection that sends no complete line within 30000 ms is closed
+2026-11-30T11:35:54.679Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /etc/claude-code/managed-settings.json
+2026-11-30T11:35:54.680Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /workspace/project/.claude/settings.json
+2026-11-30T11:35:54.680Z [DEBUG] Broken symlink or missing file encountered for settings.json at path: /workspace/project/.claude/settings.local.json
+2026-11-30T11:35:54.681Z [DEBUG] Error log sink initialized
+2026-11-30T11:35:54.682Z [DEBUG] installed plugins' hooks modules not loaded: rollout flag (tengu_plugin_hooks_modules) is off, from the default (GrowthBook is off for this session: a third-party provider, or telemetry opted out); built-in plugins load regardless
+2026-11-30T11:35:54.682Z [DEBUG] sec-default@builtin not seated: installed plugins' hooks modules are off in this process
+2026-11-30T11:35:54.682Z [DEBUG] Registered 0 hooks from 0 plugins
+2026-11-30T11:35:54.683Z [DEBUG] [STARTUP] setup() completed in 16ms
+2026-11-30T11:35:54.683Z [DEBUG] Cleared mTLS configuration cache
+2026-11-30T11:35:54.683Z [DEBUG] Cleared proxy agent cache
+2026-11-30T11:35:54.683Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-11-30T11:35:54.690Z [DEBUG] [STARTUP] Loading commands and agents...
+2026-11-30T11:35:54.693Z [DEBUG] getSkills returning: 0 skill dir commands, 0 plugin skills, 40 bundled skills, 0 builtin plugin skills
+2026-11-30T11:35:54.696Z [DEBUG] [STARTUP] Commands and agents loaded in 6ms
+2026-11-30T11:35:54.699Z [WARN] [autocompact] "claude-sonnet-5-5" isn't described by this version's model catalog; update Claude Code, or map it with behavesAs on a modelPicker row (or modelOverrides, if it is a provider id of a model this version knows). Until then auto-compact keeps this session within 200k tokens (the context window it assumes); if the model accepts more, append [1m] to the model name for 1M; CLAUDE_CODE_DISABLE_UNKNOWN_MODEL_WINDOW_ENFORCEMENT=1 restores the previous wait-for-the-API behavior.
+2026-11-30T11:35:54.699Z [DEBUG] [LSP MANAGER] initializeLspServerManager() called
+2026-11-30T11:35:54.699Z [DEBUG] [LSP MANAGER] Created manager instance, state=pending
+2026-11-30T11:35:54.699Z [DEBUG] [LSP MANAGER] Starting async initialization (generation 1)
+2026-11-30T11:35:54.699Z [DEBUG] Starting background startup prefetches
+2026-11-30T11:35:54.699Z [DEBUG] [Bootstrap] Skipped: Nonessential traffic disabled
+2026-11-30T11:35:54.700Z [DEBUG] [STARTUP] MCP configs resolved in 9ms (awaited at +36ms)
+2026-11-30T11:35:54.701Z [DEBUG] Total LSP servers loaded: 0
+2026-11-30T11:35:54.702Z [DEBUG] Cleared mTLS configuration cache
+2026-11-30T11:35:54.702Z [DEBUG] Cleared proxy agent cache
+2026-11-30T11:35:54.702Z [DEBUG] mTLS: Creating HTTPS agent with custom certificates
+2026-11-30T11:35:54.704Z [DEBUG] [LSP SERVER MANAGER] getAllLspServers returned 0 server(s)
+2026-11-30T11:35:54.704Z [DEBUG] LSP manager initialized with 0 servers
+2026-11-30T11:35:54.704Z [DEBUG] Initialized versioned plugins system with 0 plugins
+2026-11-30T11:35:54.705Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:35:54.706Z [DEBUG] [MCP] --mcp-config servers running fully async (nonblocking)
+2026-11-30T11:35:54.706Z [DEBUG] [MCP] claude.ai connectors running fully async (nonblocking)
+2026-11-30T11:35:54.706Z [DEBUG] LSP server manager initialized successfully
+2026-11-30T11:35:54.706Z [DEBUG] LSP notification handlers registered successfully for all 0 server(s)
+2026-11-30T11:35:54.711Z [DEBUG] [auto-mode] verifyAutoModeGateAccess: enabledState=enabled disabledBySettings=false model=claude-sonnet-5-5 modelSupported=true disableFastModeBreakerFires=false carouselAvailable=true canEnterAuto=true
+2026-11-30T11:35:54.712Z [DEBUG] [servedCatalog] off (essential_traffic)
+2026-11-30T11:35:54.720Z [DEBUG] [Perfetto] initializePerfettoTracing called, env value: undefined
+2026-11-30T11:35:54.720Z [DEBUG] [3P telemetry] isTelemetryEnabled=false (CLAUDE_CODE_ENABLE_TELEMETRY=undefined)
+2026-11-30T11:35:54.723Z [DEBUG] Plugin autoupdate: command-source refresh disabled by tengu_plugin_command_source_refresh (still excluding command-sourced plugins from the regular pass)
+2026-11-30T11:35:54.725Z [DEBUG] Plugin autoupdate: skipped (auto-updater disabled)
+2026-11-30T11:35:54.733Z [DEBUG] [ScheduledTasks] scheduler start() — enabled=false, hasTasks=false
+2026-11-30T11:35:54.734Z [DEBUG] session.start: raised (surface none, not interactive)
+2026-11-30T11:35:54.741Z [DEBUG] installPluginsForHeadless: starting
+2026-11-30T11:35:54.741Z [DEBUG] installPluginsForHeadless: no marketplaces declared
+2026-11-30T11:35:54.742Z [DEBUG] Failed to stat directory /etc/claude-code/.claude/output-styles: ENOENT: no such file or directory, stat '/etc/claude-code/.claude/output-styles'
+2026-11-30T11:35:54.742Z [DEBUG] Failed to stat directory /capture/claude-config/output-styles: ENOENT: no such file or directory, stat '/capture/claude-config/output-styles'
+2026-11-30T11:35:54.742Z [DEBUG] Total plugin output styles loaded: 0
+2026-11-30T11:35:54.743Z [DEBUG] act_dont_rederive_arm_active source=growthbook
+2026-11-30T11:35:54.747Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:35:54.747Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:35:54.748Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:35:54.748Z [DEBUG] Sending 13 skills via attachment (initial)
+2026-11-30T11:35:54.748Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:35:54.750Z [WARN] [3P telemetry] Event dropped (no event logger initialized): user_prompt
+2026-11-30T11:35:54.752Z [DEBUG] [sessionRegistry] sweep declined by isRegistrySweepPermitted() — dead records are left in place (neither counted nor deleted)
+2026-11-30T11:35:54.755Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:35:54.755Z [DEBUG] [session-notices] advertise=false mode=bypassPermissions flag=false(disabled) pollChannel=false remote=false remoteEnv=false nonInteractive=true
+2026-11-30T11:35:54.756Z [DEBUG] [engine] turn 1 start
+2026-11-30T11:35:54.759Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:35:54.760Z [DEBUG] Ripgrep first use test: PASSED (mode=embedded, path=/usr/local/lib/node_modules/@anthropic-ai/claude-code/bin/claude.exe)
+2026-11-30T11:35:54.761Z [DEBUG] "rg error (signal=undefined, code=2, stderr: rg: /capture/claude-config/plugins/cache: IO error for operation on /capture/claude-config/plugins/cache: No such file or directory (os error 2)\n), 0 results"
+2026-11-30T11:35:54.761Z [DEBUG] Watching /workspace/project for /workspace/project/.claude to appear
+2026-11-30T11:35:54.761Z [DEBUG] Watching for changes in setting files /capture/claude-config/settings.json...
+2026-11-30T11:35:54.761Z [DEBUG] Preserving file permissions: 100600
+2026-11-30T11:35:54.762Z [DEBUG] Writing to temp file: /capture/claude-config/.claude.json.tmp.47.6f3b1e5c5d10
+2026-11-30T11:35:54.763Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:35:54.779Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:35:54.779Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:35:54.780Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:35:54.783Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:35:54.783Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:35:54.784Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:35:54.785Z [DEBUG] Temp file written successfully, size: 423 bytes
+2026-11-30T11:35:54.785Z [DEBUG] Renaming /capture/claude-config/.claude.json.tmp.47.6f3b1e5c5d10 to /capture/claude-config/.claude.json
+2026-11-30T11:35:54.785Z [DEBUG] File /capture/claude-config/.claude.json written atomically
+2026-11-30T11:35:55.089Z [DEBUG] [fs.watch probe] verdict: delivers
+2026-11-30T11:35:55.990Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:35:55.990Z [DEBUG] [API:timing] first byte after 1208ms
+2026-11-30T11:35:56.997Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01LviULTYeq4LF1mj7uzw2GL permissionDecisionMs=4
+2026-11-30T11:35:57.006Z [DEBUG] Preserving file permissions: 100600
+2026-11-30T11:35:57.006Z [DEBUG] Writing to temp file: /capture/claude-config/.claude.json.tmp.47.6f73abdc2192
+2026-11-30T11:35:57.007Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:35:57.011Z [DEBUG] Creating shell snapshot for bash (/bin/bash)
+2026-11-30T11:35:57.012Z [DEBUG] Looking for shell config file: /tmp/agent-home/.bashrc
+2026-11-30T11:35:57.013Z [DEBUG] Shell config file not found: /tmp/agent-home/.bashrc, creating snapshot with Claude Code defaults only
+2026-11-30T11:35:57.013Z [DEBUG] Snapshots directory: /capture/claude-config/shell-snapshots
+2026-11-30T11:35:57.013Z [DEBUG] Creating snapshot at: /capture/claude-config/shell-snapshots/snapshot-bash-1796038557013-ps95hf.sh
+2026-11-30T11:35:57.013Z [DEBUG] Execution timeout: 10000ms
+2026-11-30T11:35:57.014Z [DEBUG] Spawn-env probe captured 46 keys
+2026-11-30T11:35:57.017Z [DEBUG] Shell snapshot created successfully (3485 bytes)
+2026-11-30T11:35:57.018Z [DEBUG] No session environment scripts found
+2026-11-30T11:35:57.018Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:35:57.029Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01LviULTYeq4LF1mj7uzw2GL outcome=ok durationMs=31
+2026-11-30T11:35:57.032Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:35:57.032Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:35:57.032Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:35:57.032Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:35:57.033Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:35:57.036Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:35:57.037Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:35:57.037Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:35:57.038Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:35:57.038Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:35:57.039Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:35:57.149Z [DEBUG] Temp file written successfully, size: 465 bytes
+2026-11-30T11:35:57.149Z [DEBUG] Renaming /capture/claude-config/.claude.json.tmp.47.6f73abdc2192 to /capture/claude-config/.claude.json
+2026-11-30T11:35:57.149Z [DEBUG] File /capture/claude-config/.claude.json written atomically
+2026-11-30T11:35:57.859Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:35:57.859Z [DEBUG] [API:timing] first byte after 821ms
+2026-11-30T11:35:58.331Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01X7bMiSZEJKEuGR9saWutzR permissionDecisionMs=3
+2026-11-30T11:35:58.333Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:35:58.341Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01X7bMiSZEJKEuGR9saWutzR outcome=ok durationMs=10
+2026-11-30T11:35:58.344Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:35:58.344Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:35:58.344Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:35:58.344Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:35:58.345Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:35:58.347Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:35:58.347Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:35:58.347Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:35:58.349Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:35:58.349Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:35:58.350Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:35:59.339Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:35:59.340Z [DEBUG] [API:timing] first byte after 991ms
+2026-11-30T11:36:02.448Z [INFO] [Stall] tool_dispatch_start tool=Agent toolUseId=toolu_01HXH4LEcG55c5kpE4hhELuz permissionDecisionMs=1
+2026-11-30T11:36:02.458Z [DEBUG] Sending 13 skills via attachment (initial)
+2026-11-30T11:36:02.463Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:36:02.480Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:36:02.480Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:02.481Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:02.483Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:02.491Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:36:02.491Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:36:03.010Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:36:03.010Z [DEBUG] [API:timing] first byte after 528ms
+2026-11-30T11:36:03.724Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01HvDFxMkCAkMwa34y3aj18k permissionDecisionMs=21
+2026-11-30T11:36:03.728Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:36:03.741Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01HvDFxMkCAkMwa34y3aj18k outcome=ok durationMs=17
+2026-11-30T11:36:03.744Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:36:03.746Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:36:03.746Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:03.747Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:03.747Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:03.747Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:36:03.748Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:36:04.550Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:36:04.550Z [DEBUG] [API:timing] first byte after 803ms
+2026-11-30T11:36:04.682Z [INFO] [Stall] tool_dispatch_start tool=Read toolUseId=toolu_01RwSxLEaBA48zCoFceePNmq permissionDecisionMs=12
+2026-11-30T11:36:04.695Z [DEBUG] [API REQUEST] /v1/messages/count_tokens source=count_tokens
+2026-11-30T11:36:04.891Z [INFO] [Stall] tool_dispatch_end tool=Read toolUseId=toolu_01RwSxLEaBA48zCoFceePNmq outcome=ok durationMs=208
+2026-11-30T11:36:04.902Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:36:04.908Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:36:04.909Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:04.910Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:04.912Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:04.912Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:36:04.913Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:36:05.432Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:36:05.432Z [DEBUG] [API:timing] first byte after 521ms
+2026-11-30T11:36:06.814Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_013eVvzXsNZr1VMP3K7sCe1p permissionDecisionMs=6
+2026-11-30T11:36:06.823Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:36:06.838Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_013eVvzXsNZr1VMP3K7sCe1p outcome=ok durationMs=24
+2026-11-30T11:36:06.842Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:36:06.844Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:36:06.844Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:06.845Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:06.845Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:06.846Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:36:06.846Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:36:07.370Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:36:07.371Z [DEBUG] [API:timing] first byte after 525ms
+2026-11-30T11:36:56.148Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_011kDysCVcKST9AAexqq8a8M permissionDecisionMs=51
+2026-11-30T11:36:56.171Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:36:56.353Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_011kDysCVcKST9AAexqq8a8M outcome=ok durationMs=205
+2026-11-30T11:36:56.360Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:36:56.378Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:36:56.381Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:56.396Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:56.403Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:56.403Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:36:56.417Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:36:57.203Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:36:57.203Z [DEBUG] [API:timing] first byte after 801ms
+2026-11-30T11:36:58.221Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01UgMsGSuXb79PwUWwTFMJaK permissionDecisionMs=17
+2026-11-30T11:36:58.225Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:36:58.252Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01UgMsGSuXb79PwUWwTFMJaK outcome=ok durationMs=31
+2026-11-30T11:36:58.255Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:36:58.257Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:36:58.257Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:58.258Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:58.259Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:58.259Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:36:58.260Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:36:58.761Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:36:58.761Z [DEBUG] [API:timing] first byte after 503ms
+2026-11-30T11:36:59.937Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01QdfwMkCcvRbm2TuCsgnF4s permissionDecisionMs=24
+2026-11-30T11:36:59.941Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:36:59.971Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01QdfwMkCcvRbm2TuCsgnF4s outcome=ok durationMs=34
+2026-11-30T11:36:59.973Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:36:59.975Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:36:59.975Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:59.975Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:59.976Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:36:59.976Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:36:59.977Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:37:00.773Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:00.773Z [DEBUG] [API:timing] first byte after 797ms
+2026-11-30T11:37:01.546Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01GwEJc48yXGo3wJf7c8JCz6 permissionDecisionMs=25
+2026-11-30T11:37:01.549Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:37:01.565Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01GwEJc48yXGo3wJf7c8JCz6 outcome=ok durationMs=19
+2026-11-30T11:37:01.567Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:37:01.570Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:37:01.570Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:01.570Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:01.572Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:01.572Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:37:01.572Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:37:02.125Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:02.125Z [DEBUG] [API:timing] first byte after 553ms
+2026-11-30T11:37:02.778Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01AcWhNbqzMsaPgG2zuBPpEn permissionDecisionMs=24
+2026-11-30T11:37:02.784Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:37:02.796Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01AcWhNbqzMsaPgG2zuBPpEn outcome=ok durationMs=18
+2026-11-30T11:37:02.799Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:37:02.801Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:37:02.801Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:02.802Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:02.802Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:02.803Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:37:02.803Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:37:03.322Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:03.322Z [DEBUG] [API:timing] first byte after 519ms
+2026-11-30T11:37:08.378Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01CRTLRJFcRCmtM2VUGXVXcN permissionDecisionMs=5
+2026-11-30T11:37:08.385Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:37:08.399Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01CRTLRJFcRCmtM2VUGXVXcN outcome=ok durationMs=22
+2026-11-30T11:37:08.402Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:37:08.404Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:37:08.405Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:08.405Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:08.406Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:08.406Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:37:08.407Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:37:08.918Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:08.918Z [DEBUG] [API:timing] first byte after 513ms
+2026-11-30T11:37:18.285Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01RznmSsieHHmXYJ8d2kBQUQ permissionDecisionMs=5
+2026-11-30T11:37:18.289Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:37:19.037Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01RznmSsieHHmXYJ8d2kBQUQ outcome=ok durationMs=752
+2026-11-30T11:37:19.039Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:37:19.041Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:37:19.041Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:19.041Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:19.042Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:19.042Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:37:19.042Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:37:19.549Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:19.549Z [DEBUG] [API:timing] first byte after 508ms
+2026-11-30T11:37:22.762Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01Cmfw73zk1EiUWigLB5wK7z permissionDecisionMs=9
+2026-11-30T11:37:22.769Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:37:27.015Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01Cmfw73zk1EiUWigLB5wK7z outcome=ok durationMs=4253
+2026-11-30T11:37:27.017Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:37:27.019Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:37:27.019Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:27.019Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:27.020Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:27.020Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:37:27.021Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:37:27.518Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:27.518Z [DEBUG] [API:timing] first byte after 498ms
+2026-11-30T11:37:31.351Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01NQQafnxkbSVm2XVgmuWews permissionDecisionMs=24
+2026-11-30T11:37:31.354Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:37:32.401Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01NQQafnxkbSVm2XVgmuWews outcome=ok durationMs=1050
+2026-11-30T11:37:32.403Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:37:32.405Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:37:32.406Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:32.406Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:32.406Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:32.407Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:37:32.407Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:37:32.921Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:32.921Z [DEBUG] [API:timing] first byte after 515ms
+2026-11-30T11:37:34.317Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01RFGEHGe2u3a1vbEognWabx permissionDecisionMs=3
+2026-11-30T11:37:34.326Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:37:34.326Z [DEBUG] Writing to temp file: /proc/self/fd/16/movie-list.ts.tmp.47.1c761cefbcba
+2026-11-30T11:37:34.326Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:37:34.329Z [DEBUG] Temp file written successfully, size: 3883 bytes
+2026-11-30T11:37:34.329Z [DEBUG] Renaming /proc/self/fd/16/movie-list.ts.tmp.47.1c761cefbcba to /proc/self/fd/16/movie-list.ts
+2026-11-30T11:37:34.330Z [DEBUG] File /proc/self/fd/16/movie-list.ts written atomically
+2026-11-30T11:37:34.331Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01RFGEHGe2u3a1vbEognWabx outcome=ok durationMs=14
+2026-11-30T11:37:35.123Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01XwpM2qzurdCUpEHdChaRfK permissionDecisionMs=20
+2026-11-30T11:37:35.126Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:37:38.651Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01XwpM2qzurdCUpEHdChaRfK outcome=ok durationMs=3528
+2026-11-30T11:37:38.653Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:37:38.655Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:37:38.655Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:38.655Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:38.656Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:38.656Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:37:38.656Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:37:39.226Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:39.226Z [DEBUG] [API:timing] first byte after 570ms
+2026-11-30T11:37:41.735Z [INFO] [Stall] agent_completion agentId=a099f8f152b20e46b agentType=general-purpose exitPath=completed durationMs=99282 turns=14 finalStopReason=end_turn lastChunkAgeMs=16 lastToolUseId=toolu_01XwpM2qzurdCUpEHdChaRfK lastToolResultSeen=toolu_01XwpM2qzurdCUpEHdChaRfK
+2026-11-30T11:37:41.806Z [INFO] [Stall] tool_dispatch_end tool=Agent toolUseId=toolu_01HXH4LEcG55c5kpE4hhELuz outcome=ok durationMs=99359
+2026-11-30T11:37:41.809Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:37:41.809Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:37:41.809Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:37:41.809Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:37:41.810Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:37:41.812Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:37:41.812Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:41.813Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:41.814Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:41.814Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:37:41.814Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:37:42.641Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:42.641Z [DEBUG] [API:timing] first byte after 827ms
+2026-11-30T11:37:43.537Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01RB4prRDz4o8U6HZj2vKFp8 permissionDecisionMs=20
+2026-11-30T11:37:43.542Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:37:43.982Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01RB4prRDz4o8U6HZj2vKFp8 outcome=ok durationMs=446
+2026-11-30T11:37:43.983Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:37:43.983Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:37:43.983Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:37:43.984Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:37:43.984Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:37:43.985Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:37:43.985Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:43.986Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:43.986Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:43.986Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:37:43.987Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:37:44.630Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:44.630Z [DEBUG] [API:timing] first byte after 644ms
+2026-11-30T11:37:45.905Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01JcMngF1rMQThUd8q3kaAR6 permissionDecisionMs=13
+2026-11-30T11:37:45.909Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:37:46.344Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01JcMngF1rMQThUd8q3kaAR6 outcome=ok durationMs=440
+2026-11-30T11:37:46.346Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:37:46.346Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:37:46.346Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:37:46.346Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:37:46.346Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:37:46.348Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:37:46.348Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:46.348Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:46.348Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:46.349Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:37:46.349Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:37:46.943Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:46.944Z [DEBUG] [API:timing] first byte after 595ms
+2026-11-30T11:37:48.684Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_014bKef47DigbK5bbtepTW3U permissionDecisionMs=11
+2026-11-30T11:37:48.691Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:37:48.882Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_014bKef47DigbK5bbtepTW3U outcome=ok durationMs=198
+2026-11-30T11:37:48.883Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:37:48.883Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:37:48.883Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:37:48.883Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:37:48.884Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:37:48.885Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:37:48.886Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:48.886Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:48.886Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:48.887Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:37:48.887Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:37:49.568Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:49.568Z [DEBUG] [API:timing] first byte after 681ms
+2026-11-30T11:37:51.218Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01DZwAotRuHhYdX4HXmZDtTY permissionDecisionMs=8
+2026-11-30T11:37:51.228Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:37:51.774Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01DZwAotRuHhYdX4HXmZDtTY outcome=ok durationMs=556
+2026-11-30T11:37:51.777Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:37:51.777Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:37:51.777Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:37:51.777Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:37:51.778Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:37:51.783Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:37:51.783Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:51.784Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:51.784Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:51.785Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:37:51.785Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:37:52.306Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:52.307Z [DEBUG] [API:timing] first byte after 522ms
+2026-11-30T11:37:56.469Z [INFO] [Stall] tool_dispatch_start tool=Agent toolUseId=toolu_0166ZSFEPMV51mXcKs8xxujr permissionDecisionMs=1
+2026-11-30T11:37:56.479Z [DEBUG] Sending 13 skills via attachment (initial)
+2026-11-30T11:37:56.482Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:37:56.491Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:37:56.491Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:56.492Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:56.492Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:56.492Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:37:56.493Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:37:57.061Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:57.061Z [DEBUG] [API:timing] first byte after 569ms
+2026-11-30T11:37:57.611Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01TcykgCEv738nseWCBzeWzu permissionDecisionMs=16
+2026-11-30T11:37:57.616Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:37:57.622Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01TcykgCEv738nseWCBzeWzu outcome=ok durationMs=11
+2026-11-30T11:37:57.627Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:37:57.629Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:37:57.629Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:57.630Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:57.630Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:57.630Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:37:57.631Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:37:58.294Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:58.294Z [DEBUG] [API:timing] first byte after 664ms
+2026-11-30T11:37:58.434Z [INFO] [Stall] tool_dispatch_start tool=Read toolUseId=toolu_0181XBQSAUBaAXxm6V63yWaY permissionDecisionMs=3
+2026-11-30T11:37:58.440Z [DEBUG] [API REQUEST] /v1/messages/count_tokens source=count_tokens
+2026-11-30T11:37:58.670Z [INFO] [Stall] tool_dispatch_end tool=Read toolUseId=toolu_0181XBQSAUBaAXxm6V63yWaY outcome=ok durationMs=235
+2026-11-30T11:37:58.936Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01KhxLVYQjt7vEMXSWWZpFUJ permissionDecisionMs=2
+2026-11-30T11:37:58.942Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:37:58.953Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01KhxLVYQjt7vEMXSWWZpFUJ outcome=ok durationMs=17
+2026-11-30T11:37:58.955Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:37:58.957Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:37:58.957Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:58.958Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:58.958Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:37:58.958Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:37:58.959Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:37:59.698Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:37:59.698Z [DEBUG] [API:timing] first byte after 740ms
+2026-11-30T11:39:22.225Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01Tv5txgHhFtckZXuGnDTCRc permissionDecisionMs=17
+2026-11-30T11:39:22.234Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:39:22.250Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01Tv5txgHhFtckZXuGnDTCRc outcome=ok durationMs=25
+2026-11-30T11:39:22.254Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:39:22.258Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:39:22.258Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:22.260Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:22.261Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:22.261Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:39:22.262Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:39:22.961Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:39:22.961Z [DEBUG] [API:timing] first byte after 700ms
+2026-11-30T11:39:24.902Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01RjPvvceY6XhYbgySvf5ESM permissionDecisionMs=3
+2026-11-30T11:39:24.908Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:39:24.908Z [DEBUG] Writing to temp file: /proc/self/fd/15/cinema-api.ts.tmp.47.5e124f612810
+2026-11-30T11:39:24.909Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:39:24.914Z [DEBUG] Temp file written successfully, size: 683 bytes
+2026-11-30T11:39:24.915Z [DEBUG] Renaming /proc/self/fd/15/cinema-api.ts.tmp.47.5e124f612810 to /proc/self/fd/15/cinema-api.ts
+2026-11-30T11:39:24.915Z [DEBUG] File /proc/self/fd/15/cinema-api.ts written atomically
+2026-11-30T11:39:24.916Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01RjPvvceY6XhYbgySvf5ESM outcome=ok durationMs=14
+2026-11-30T11:39:26.032Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01PHfBN6vTDoDeHgfLkZtLn5 permissionDecisionMs=4
+2026-11-30T11:39:26.037Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:39:26.037Z [DEBUG] Writing to temp file: /proc/self/fd/15/dates.ts.tmp.47.7dcee55b8162
+2026-11-30T11:39:26.038Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:39:26.040Z [DEBUG] Temp file written successfully, size: 1561 bytes
+2026-11-30T11:39:26.040Z [DEBUG] Renaming /proc/self/fd/15/dates.ts.tmp.47.7dcee55b8162 to /proc/self/fd/15/dates.ts
+2026-11-30T11:39:26.041Z [DEBUG] File /proc/self/fd/15/dates.ts written atomically
+2026-11-30T11:39:26.041Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01PHfBN6vTDoDeHgfLkZtLn5 outcome=ok durationMs=9
+2026-11-30T11:39:30.092Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01PD99WyjgmacnY4JvssG1eh permissionDecisionMs=1
+2026-11-30T11:39:30.094Z [DEBUG] Writing to temp file: /proc/self/fd/16/auditorium.ts.tmp.47.ed17627a4457
+2026-11-30T11:39:30.097Z [DEBUG] Temp file written successfully, size: 2826 bytes
+2026-11-30T11:39:30.097Z [DEBUG] Renaming /proc/self/fd/16/auditorium.ts.tmp.47.ed17627a4457 to /proc/self/fd/16/auditorium.ts
+2026-11-30T11:39:30.097Z [DEBUG] File /proc/self/fd/16/auditorium.ts written atomically
+2026-11-30T11:39:30.097Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01PD99WyjgmacnY4JvssG1eh outcome=ok durationMs=5
+2026-11-30T11:39:32.199Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_013dvgrPyREW6mqqQZVaA8G7 permissionDecisionMs=2
+2026-11-30T11:39:32.200Z [DEBUG] Writing to temp file: /proc/self/fd/15/seat-selection.ts.tmp.47.6e4b8dccc66e
+2026-11-30T11:39:32.203Z [DEBUG] Temp file written successfully, size: 1671 bytes
+2026-11-30T11:39:32.203Z [DEBUG] Renaming /proc/self/fd/15/seat-selection.ts.tmp.47.6e4b8dccc66e to /proc/self/fd/15/seat-selection.ts
+2026-11-30T11:39:32.203Z [DEBUG] File /proc/self/fd/15/seat-selection.ts written atomically
+2026-11-30T11:39:32.204Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_013dvgrPyREW6mqqQZVaA8G7 outcome=ok durationMs=5
+2026-11-30T11:39:34.473Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_0128nCRbUgkNGAktaxQThrPB permissionDecisionMs=2
+2026-11-30T11:39:34.474Z [DEBUG] Writing to temp file: /proc/self/fd/15/seat-selection.html.tmp.47.afaf33602da3
+2026-11-30T11:39:34.477Z [DEBUG] Temp file written successfully, size: 2067 bytes
+2026-11-30T11:39:34.477Z [DEBUG] Renaming /proc/self/fd/15/seat-selection.html.tmp.47.afaf33602da3 to /proc/self/fd/15/seat-selection.html
+2026-11-30T11:39:34.477Z [DEBUG] File /proc/self/fd/15/seat-selection.html written atomically
+2026-11-30T11:39:34.478Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_0128nCRbUgkNGAktaxQThrPB outcome=ok durationMs=4
+2026-11-30T11:39:37.095Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01HTjBTaVYaMf8d9AQaKpEk7 permissionDecisionMs=3
+2026-11-30T11:39:37.097Z [DEBUG] Writing to temp file: /proc/self/fd/15/seat-selection.scss.tmp.47.9d422bb8b02c
+2026-11-30T11:39:37.099Z [DEBUG] Temp file written successfully, size: 1629 bytes
+2026-11-30T11:39:37.099Z [DEBUG] Renaming /proc/self/fd/15/seat-selection.scss.tmp.47.9d422bb8b02c to /proc/self/fd/15/seat-selection.scss
+2026-11-30T11:39:37.099Z [DEBUG] File /proc/self/fd/15/seat-selection.scss written atomically
+2026-11-30T11:39:37.100Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01HTjBTaVYaMf8d9AQaKpEk7 outcome=ok durationMs=5
+2026-11-30T11:39:37.104Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:39:37.107Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:39:37.108Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:37.109Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:37.110Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:37.110Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:39:37.111Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:39:37.643Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:39:37.643Z [DEBUG] [API:timing] first byte after 534ms
+2026-11-30T11:39:39.039Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01RPJDwaDqKqhpRUgP26fUUz permissionDecisionMs=5
+2026-11-30T11:39:39.045Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:39:39.045Z [DEBUG] Writing to temp file: /proc/self/fd/15/app.routes.ts.tmp.47.2a57b5803070
+2026-11-30T11:39:39.046Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:39:39.049Z [DEBUG] Temp file written successfully, size: 567 bytes
+2026-11-30T11:39:39.049Z [DEBUG] Renaming /proc/self/fd/15/app.routes.ts.tmp.47.2a57b5803070 to /proc/self/fd/15/app.routes.ts
+2026-11-30T11:39:39.049Z [DEBUG] File /proc/self/fd/15/app.routes.ts written atomically
+2026-11-30T11:39:39.050Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01RPJDwaDqKqhpRUgP26fUUz outcome=ok durationMs=11
+2026-11-30T11:39:39.805Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01UFvbgiqikWS5x2nivU6KEx permissionDecisionMs=24
+2026-11-30T11:39:39.809Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:39:42.768Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01UFvbgiqikWS5x2nivU6KEx outcome=ok durationMs=2963
+2026-11-30T11:39:42.770Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:39:42.772Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:39:42.772Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:42.772Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:42.773Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:42.773Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:39:42.773Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:39:43.298Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:39:43.298Z [DEBUG] [API:timing] first byte after 525ms
+2026-11-30T11:39:46.649Z [INFO] [Stall] agent_completion agentId=a6e6b414acfa59b88 agentType=general-purpose exitPath=completed durationMs=110175 turns=6 finalStopReason=end_turn lastChunkAgeMs=10 lastToolUseId=toolu_01UFvbgiqikWS5x2nivU6KEx lastToolResultSeen=toolu_01UFvbgiqikWS5x2nivU6KEx
+2026-11-30T11:39:46.655Z [INFO] [Stall] tool_dispatch_end tool=Agent toolUseId=toolu_0166ZSFEPMV51mXcKs8xxujr outcome=ok durationMs=110186
+2026-11-30T11:39:46.662Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:39:46.662Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:39:46.662Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:39:46.663Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:39:46.664Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:39:46.670Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:39:46.670Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:46.671Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:46.672Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:46.672Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:39:46.673Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:39:47.576Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:39:47.577Z [DEBUG] [API:timing] first byte after 905ms
+2026-11-30T11:39:48.247Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_019sWV7vNgEDtc6k9BconT11 permissionDecisionMs=12
+2026-11-30T11:39:48.254Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:39:50.626Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_019sWV7vNgEDtc6k9BconT11 outcome=ok durationMs=2379
+2026-11-30T11:39:50.628Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:39:50.628Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:39:50.628Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:39:50.628Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:39:50.628Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:39:50.630Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:39:50.630Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:50.630Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:50.630Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:50.631Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:39:50.631Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:39:51.770Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:39:51.770Z [DEBUG] [API:timing] first byte after 1139ms
+2026-11-30T11:39:54.157Z [INFO] [Stall] tool_dispatch_start tool=Agent toolUseId=toolu_01LPH7NcBrRWTAJvV75FTwoM permissionDecisionMs=1
+2026-11-30T11:39:54.167Z [DEBUG] Sending 13 skills via attachment (initial)
+2026-11-30T11:39:54.170Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:39:54.180Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:39:54.180Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:54.180Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:54.181Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:54.181Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:39:54.182Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:39:54.741Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:39:54.741Z [DEBUG] [API:timing] first byte after 560ms
+2026-11-30T11:39:55.444Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_0129CMEHxoxQ7eUBKaFRUeaU permissionDecisionMs=12
+2026-11-30T11:39:55.450Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:39:55.464Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_0129CMEHxoxQ7eUBKaFRUeaU outcome=ok durationMs=21
+2026-11-30T11:39:55.530Z [INFO] [Stall] tool_dispatch_start tool=Read toolUseId=toolu_01TD4kpe6G9GFPvye2N7iTRE permissionDecisionMs=1
+2026-11-30T11:39:55.534Z [DEBUG] [API REQUEST] /v1/messages/count_tokens source=count_tokens
+2026-11-30T11:39:55.727Z [INFO] [Stall] tool_dispatch_end tool=Read toolUseId=toolu_01TD4kpe6G9GFPvye2N7iTRE outcome=ok durationMs=197
+2026-11-30T11:39:55.741Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:39:55.747Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:39:55.747Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:55.748Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:55.748Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:55.749Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:39:55.749Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:39:56.355Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:39:56.355Z [DEBUG] [API:timing] first byte after 607ms
+2026-11-30T11:39:56.932Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01G4izzBzwX61NZfimba3xKa permissionDecisionMs=5
+2026-11-30T11:39:56.939Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:39:56.961Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01G4izzBzwX61NZfimba3xKa outcome=ok durationMs=29
+2026-11-30T11:39:57.376Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01CiNhTga7TZoRjbBy3dC3WH permissionDecisionMs=1
+2026-11-30T11:39:57.378Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:39:57.385Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01CiNhTga7TZoRjbBy3dC3WH outcome=ok durationMs=10
+2026-11-30T11:39:57.388Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:39:57.389Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:39:57.389Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:57.390Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:57.390Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:39:57.391Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:39:57.391Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:39:57.923Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:39:57.923Z [DEBUG] [API:timing] first byte after 533ms
+2026-11-30T11:40:17.897Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_011fPABMtMqL1SaYvx9q2y9s permissionDecisionMs=21
+2026-11-30T11:40:17.903Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:40:17.917Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_011fPABMtMqL1SaYvx9q2y9s outcome=ok durationMs=20
+2026-11-30T11:40:17.920Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:40:17.921Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:40:17.921Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:40:17.922Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:40:17.922Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:40:17.922Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:40:17.923Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:40:18.598Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:40:18.598Z [DEBUG] [API:timing] first byte after 676ms
+2026-11-30T11:40:55.595Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_013A15fyonZ8EyeWyJAnRgo8 permissionDecisionMs=3
+2026-11-30T11:40:55.602Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:40:55.602Z [DEBUG] Writing to temp file: /proc/self/fd/15/auditorium.ts.tmp.47.d23dad1be27c
+2026-11-30T11:40:55.602Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:40:55.605Z [DEBUG] Temp file written successfully, size: 3373 bytes
+2026-11-30T11:40:55.605Z [DEBUG] Renaming /proc/self/fd/15/auditorium.ts.tmp.47.d23dad1be27c to /proc/self/fd/15/auditorium.ts
+2026-11-30T11:40:55.605Z [DEBUG] File /proc/self/fd/15/auditorium.ts written atomically
+2026-11-30T11:40:55.607Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_013A15fyonZ8EyeWyJAnRgo8 outcome=ok durationMs=11
+2026-11-30T11:40:55.610Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:40:55.613Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:40:55.613Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:40:55.614Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:40:55.614Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:40:55.614Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:40:55.615Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:40:56.224Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:40:56.224Z [DEBUG] [API:timing] first byte after 609ms
+2026-11-30T11:40:57.751Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01QHma5ckVimuZ9rMFoYGJgC permissionDecisionMs=2
+2026-11-30T11:40:57.753Z [DEBUG] Writing to temp file: /proc/self/fd/16/toast.ts.tmp.47.d35f3ab73b1c
+2026-11-30T11:40:57.758Z [DEBUG] Temp file written successfully, size: 781 bytes
+2026-11-30T11:40:57.758Z [DEBUG] Renaming /proc/self/fd/16/toast.ts.tmp.47.d35f3ab73b1c to /proc/self/fd/16/toast.ts
+2026-11-30T11:40:57.758Z [DEBUG] File /proc/self/fd/16/toast.ts written atomically
+2026-11-30T11:40:57.759Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01QHma5ckVimuZ9rMFoYGJgC outcome=ok durationMs=8
+2026-11-30T11:40:57.763Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:40:57.765Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:40:57.765Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:40:57.766Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:40:57.767Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:40:57.767Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:40:57.767Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:40:58.279Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:40:58.279Z [DEBUG] [API:timing] first byte after 513ms
+2026-11-30T11:41:03.552Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01TMVL2mGo1MZvGZbsLretvZ permissionDecisionMs=1
+2026-11-30T11:41:03.554Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:41:03.554Z [DEBUG] Writing to temp file: /proc/self/fd/15/seat-selection.ts.tmp.47.52dab218782c
+2026-11-30T11:41:03.554Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:41:03.557Z [DEBUG] Temp file written successfully, size: 4211 bytes
+2026-11-30T11:41:03.557Z [DEBUG] Renaming /proc/self/fd/15/seat-selection.ts.tmp.47.52dab218782c to /proc/self/fd/15/seat-selection.ts
+2026-11-30T11:41:03.557Z [DEBUG] File /proc/self/fd/15/seat-selection.ts written atomically
+2026-11-30T11:41:03.558Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01TMVL2mGo1MZvGZbsLretvZ outcome=ok durationMs=6
+2026-11-30T11:41:03.561Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:41:03.563Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:41:03.563Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:03.563Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:03.564Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:03.564Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:41:03.564Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:41:04.081Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:41:04.081Z [DEBUG] [API:timing] first byte after 518ms
+2026-11-30T11:41:07.593Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_012zAxC1Dshv6KLLS9rRkzeQ permissionDecisionMs=1
+2026-11-30T11:41:07.596Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:41:07.596Z [DEBUG] Writing to temp file: /proc/self/fd/15/seat-selection.html.tmp.47.aa08cec9eb4f
+2026-11-30T11:41:07.597Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:41:07.599Z [DEBUG] Temp file written successfully, size: 3045 bytes
+2026-11-30T11:41:07.599Z [DEBUG] Renaming /proc/self/fd/15/seat-selection.html.tmp.47.aa08cec9eb4f to /proc/self/fd/15/seat-selection.html
+2026-11-30T11:41:07.599Z [DEBUG] File /proc/self/fd/15/seat-selection.html written atomically
+2026-11-30T11:41:07.600Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_012zAxC1Dshv6KLLS9rRkzeQ outcome=ok durationMs=7
+2026-11-30T11:41:07.603Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:41:07.605Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:41:07.605Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:07.606Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:07.606Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:07.607Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:41:07.607Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:41:08.126Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:41:08.127Z [DEBUG] [API:timing] first byte after 520ms
+2026-11-30T11:41:10.572Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01G6j2GA6yjoJUyQyX5P9QhJ permissionDecisionMs=2
+2026-11-30T11:41:10.576Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:41:10.576Z [DEBUG] Writing to temp file: /proc/self/fd/15/seat-selection.scss.tmp.47.dbd4b1979b5a
+2026-11-30T11:41:10.576Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:41:10.578Z [DEBUG] Temp file written successfully, size: 2709 bytes
+2026-11-30T11:41:10.578Z [DEBUG] Renaming /proc/self/fd/15/seat-selection.scss.tmp.47.dbd4b1979b5a to /proc/self/fd/15/seat-selection.scss
+2026-11-30T11:41:10.579Z [DEBUG] File /proc/self/fd/15/seat-selection.scss written atomically
+2026-11-30T11:41:10.579Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01G6j2GA6yjoJUyQyX5P9QhJ outcome=ok durationMs=7
+2026-11-30T11:41:10.583Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:41:10.585Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:41:10.585Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:10.586Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:10.587Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:10.587Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:41:10.588Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:41:11.146Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:41:11.146Z [DEBUG] [API:timing] first byte after 559ms
+2026-11-30T11:41:11.529Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01PPzWv9fr2rhqQWuqye7aXs permissionDecisionMs=9
+2026-11-30T11:41:11.537Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:41:14.437Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01PPzWv9fr2rhqQWuqye7aXs outcome=ok durationMs=2908
+2026-11-30T11:41:14.439Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:41:14.440Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:41:14.440Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:14.440Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:14.441Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:14.441Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:41:14.441Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:41:14.961Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:41:14.961Z [DEBUG] [API:timing] first byte after 520ms
+2026-11-30T11:41:17.439Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01QSFvi8VQjkqGettW9eg7SU permissionDecisionMs=4
+2026-11-30T11:41:17.453Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:41:17.453Z [DEBUG] Writing to temp file: /proc/self/fd/15/03-seat-selection.md.tmp.47.978367e51f52
+2026-11-30T11:41:17.454Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:41:17.456Z [DEBUG] Temp file written successfully, size: 1812 bytes
+2026-11-30T11:41:17.456Z [DEBUG] Renaming /proc/self/fd/15/03-seat-selection.md.tmp.47.978367e51f52 to /proc/self/fd/15/03-seat-selection.md
+2026-11-30T11:41:17.456Z [DEBUG] File /proc/self/fd/15/03-seat-selection.md written atomically
+2026-11-30T11:41:17.457Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01QSFvi8VQjkqGettW9eg7SU outcome=ok durationMs=19
+2026-11-30T11:41:17.461Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:41:17.463Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:41:17.464Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:17.464Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:17.465Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:17.465Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:41:17.466Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:41:17.958Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:41:17.959Z [DEBUG] [API:timing] first byte after 494ms
+2026-11-30T11:41:20.166Z [INFO] [Stall] agent_completion agentId=a65c95c2228e8a142 agentType=general-purpose exitPath=completed durationMs=86003 turns=11 finalStopReason=end_turn lastChunkAgeMs=6 lastToolUseId=toolu_01QSFvi8VQjkqGettW9eg7SU lastToolResultSeen=toolu_01QSFvi8VQjkqGettW9eg7SU
+2026-11-30T11:41:20.172Z [INFO] [Stall] tool_dispatch_end tool=Agent toolUseId=toolu_01LPH7NcBrRWTAJvV75FTwoM outcome=ok durationMs=86015
+2026-11-30T11:41:20.178Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:41:20.178Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:41:20.178Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:41:20.178Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:41:20.181Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:41:20.186Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:41:20.186Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:20.187Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:20.188Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:20.189Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:41:20.190Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:41:21.341Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:41:21.341Z [DEBUG] [API:timing] first byte after 1153ms
+2026-11-30T11:41:22.012Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_014CTN4SVd3qhtgo4rzYq8ps permissionDecisionMs=12
+2026-11-30T11:41:22.021Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:41:24.585Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_014CTN4SVd3qhtgo4rzYq8ps outcome=ok durationMs=2574
+2026-11-30T11:41:24.587Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:41:24.587Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:41:24.587Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:41:24.587Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:41:24.587Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:41:24.589Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:41:24.589Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:24.589Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:24.589Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:24.589Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:41:24.590Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:41:25.408Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:41:25.409Z [DEBUG] [API:timing] first byte after 819ms
+2026-11-30T11:41:28.124Z [INFO] [Stall] tool_dispatch_start tool=Agent toolUseId=toolu_01Erzs4Jw45ezYCubQ9tsKSo permissionDecisionMs=0
+2026-11-30T11:41:28.136Z [DEBUG] Sending 13 skills via attachment (initial)
+2026-11-30T11:41:28.139Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:41:28.150Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:41:28.150Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:28.151Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:28.151Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:28.151Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:41:28.152Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:41:28.650Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:41:28.650Z [DEBUG] [API:timing] first byte after 499ms
+2026-11-30T11:41:29.291Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01GPQTZw3fSP8ihzDr5bFKjy permissionDecisionMs=12
+2026-11-30T11:41:29.297Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:41:29.308Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01GPQTZw3fSP8ihzDr5bFKjy outcome=ok durationMs=18
+2026-11-30T11:41:29.378Z [INFO] [Stall] tool_dispatch_start tool=Read toolUseId=toolu_01CwYA9UuoTDdE1XXwZpEtDk permissionDecisionMs=2
+2026-11-30T11:41:29.383Z [DEBUG] [API REQUEST] /v1/messages/count_tokens source=count_tokens
+2026-11-30T11:41:29.573Z [INFO] [Stall] tool_dispatch_end tool=Read toolUseId=toolu_01CwYA9UuoTDdE1XXwZpEtDk outcome=ok durationMs=195
+2026-11-30T11:41:29.586Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:41:29.594Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:41:29.594Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:29.596Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:29.599Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:29.599Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:41:29.600Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:41:30.128Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:41:30.128Z [DEBUG] [API:timing] first byte after 529ms
+2026-11-30T11:41:30.821Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_019z1cHp7D3BTpqhm15xkVdY permissionDecisionMs=4
+2026-11-30T11:41:30.825Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:41:30.844Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_019z1cHp7D3BTpqhm15xkVdY outcome=ok durationMs=22
+2026-11-30T11:41:31.510Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01E7puBLMiz3io6vnC777V2N permissionDecisionMs=12
+2026-11-30T11:41:31.514Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:41:31.523Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01E7puBLMiz3io6vnC777V2N outcome=ok durationMs=13
+2026-11-30T11:41:31.526Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:41:31.528Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:41:31.528Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:31.528Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:31.529Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:41:31.529Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:41:31.529Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:41:32.062Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:41:32.062Z [DEBUG] [API:timing] first byte after 534ms
+2026-11-30T11:42:13.978Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01T6N56LfcvYnqCMbKFUqDEy permissionDecisionMs=23
+2026-11-30T11:42:13.983Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:42:13.994Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01T6N56LfcvYnqCMbKFUqDEy outcome=ok durationMs=16
+2026-11-30T11:42:13.997Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:42:13.999Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:42:13.999Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:13.999Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:14.000Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:14.000Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:42:14.000Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:42:14.529Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:42:14.529Z [DEBUG] [API:timing] first byte after 530ms
+2026-11-30T11:42:16.937Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01MTGUpjdwiPh5jZkkQ1HwK9 permissionDecisionMs=4
+2026-11-30T11:42:16.939Z [DEBUG] Writing to temp file: /proc/self/fd/15/booking.ts.tmp.47.6687da19c932
+2026-11-30T11:42:16.943Z [DEBUG] Temp file written successfully, size: 1373 bytes
+2026-11-30T11:42:16.943Z [DEBUG] Renaming /proc/self/fd/15/booking.ts.tmp.47.6687da19c932 to /proc/self/fd/15/booking.ts
+2026-11-30T11:42:16.943Z [DEBUG] File /proc/self/fd/15/booking.ts written atomically
+2026-11-30T11:42:16.944Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01MTGUpjdwiPh5jZkkQ1HwK9 outcome=ok durationMs=8
+2026-11-30T11:42:18.180Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01Y4bhpQgTZhsckHp9SGCSki permissionDecisionMs=3
+2026-11-30T11:42:18.182Z [DEBUG] Writing to temp file: /proc/self/fd/15/screening-page.ts.tmp.47.4bdad99dba91
+2026-11-30T11:42:18.185Z [DEBUG] Temp file written successfully, size: 838 bytes
+2026-11-30T11:42:18.185Z [DEBUG] Renaming /proc/self/fd/15/screening-page.ts.tmp.47.4bdad99dba91 to /proc/self/fd/15/screening-page.ts
+2026-11-30T11:42:18.186Z [DEBUG] File /proc/self/fd/15/screening-page.ts written atomically
+2026-11-30T11:42:18.186Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01Y4bhpQgTZhsckHp9SGCSki outcome=ok durationMs=6
+2026-11-30T11:42:19.170Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01WEU2c1udwh4XLAZMLwE8Fj permissionDecisionMs=4
+2026-11-30T11:42:19.172Z [DEBUG] Writing to temp file: /proc/self/fd/15/pricing.ts.tmp.47.c2748da74ec4
+2026-11-30T11:42:19.177Z [DEBUG] Temp file written successfully, size: 570 bytes
+2026-11-30T11:42:19.177Z [DEBUG] Renaming /proc/self/fd/15/pricing.ts.tmp.47.c2748da74ec4 to /proc/self/fd/15/pricing.ts
+2026-11-30T11:42:19.178Z [DEBUG] File /proc/self/fd/15/pricing.ts written atomically
+2026-11-30T11:42:19.178Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01WEU2c1udwh4XLAZMLwE8Fj outcome=ok durationMs=8
+2026-11-30T11:42:19.183Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:42:19.186Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:42:19.186Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:19.187Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:19.188Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:19.188Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:42:19.189Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:42:19.977Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:42:19.977Z [DEBUG] [API:timing] first byte after 789ms
+2026-11-30T11:42:21.305Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01WuvrQ6Bz6F3xzfjgPJuTHc permissionDecisionMs=3
+2026-11-30T11:42:21.316Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:42:21.316Z [DEBUG] Writing to temp file: /proc/self/fd/15/auditorium.ts.tmp.47.16593d2562c6
+2026-11-30T11:42:21.316Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:42:21.320Z [DEBUG] Temp file written successfully, size: 3678 bytes
+2026-11-30T11:42:21.320Z [DEBUG] Renaming /proc/self/fd/15/auditorium.ts.tmp.47.16593d2562c6 to /proc/self/fd/15/auditorium.ts
+2026-11-30T11:42:21.321Z [DEBUG] File /proc/self/fd/15/auditorium.ts written atomically
+2026-11-30T11:42:21.321Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01WuvrQ6Bz6F3xzfjgPJuTHc outcome=ok durationMs=16
+2026-11-30T11:42:27.376Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01V8GsRvypcQdqDSShTWcz5u permissionDecisionMs=1
+2026-11-30T11:42:27.379Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:42:27.379Z [DEBUG] Writing to temp file: /proc/self/fd/15/seat-selection.ts.tmp.47.7407956c010c
+2026-11-30T11:42:27.379Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:42:27.382Z [DEBUG] Temp file written successfully, size: 5098 bytes
+2026-11-30T11:42:27.382Z [DEBUG] Renaming /proc/self/fd/15/seat-selection.ts.tmp.47.7407956c010c to /proc/self/fd/15/seat-selection.ts
+2026-11-30T11:42:27.383Z [DEBUG] File /proc/self/fd/15/seat-selection.ts written atomically
+2026-11-30T11:42:27.385Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01V8GsRvypcQdqDSShTWcz5u outcome=ok durationMs=10
+2026-11-30T11:42:28.143Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01Ep32NbbhzsBcaoL9fFxrWn permissionDecisionMs=2
+2026-11-30T11:42:28.149Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:42:28.149Z [DEBUG] Writing to temp file: /proc/self/fd/15/seat-selection.html.tmp.47.02a7e9c8eb85
+2026-11-30T11:42:28.149Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:42:28.153Z [DEBUG] Temp file written successfully, size: 3148 bytes
+2026-11-30T11:42:28.153Z [DEBUG] Renaming /proc/self/fd/15/seat-selection.html.tmp.47.02a7e9c8eb85 to /proc/self/fd/15/seat-selection.html
+2026-11-30T11:42:28.154Z [DEBUG] File /proc/self/fd/15/seat-selection.html written atomically
+2026-11-30T11:42:28.154Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01Ep32NbbhzsBcaoL9fFxrWn outcome=ok durationMs=11
+2026-11-30T11:42:28.159Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:42:28.161Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:42:28.162Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:28.162Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:28.163Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:28.164Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:42:28.164Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:42:28.758Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:42:28.758Z [DEBUG] [API:timing] first byte after 595ms
+2026-11-30T11:42:33.723Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_014D21idALaszsB6LaZdakpc permissionDecisionMs=2
+2026-11-30T11:42:33.724Z [DEBUG] Writing to temp file: /proc/self/fd/16/summary.ts.tmp.47.aff4e8f6d97b
+2026-11-30T11:42:33.726Z [DEBUG] Temp file written successfully, size: 3545 bytes
+2026-11-30T11:42:33.726Z [DEBUG] Renaming /proc/self/fd/16/summary.ts.tmp.47.aff4e8f6d97b to /proc/self/fd/16/summary.ts
+2026-11-30T11:42:33.726Z [DEBUG] File /proc/self/fd/16/summary.ts written atomically
+2026-11-30T11:42:33.726Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_014D21idALaszsB6LaZdakpc outcome=ok durationMs=3
+2026-11-30T11:42:35.332Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01FikEF9KRvAh9xNXcN6qmuY permissionDecisionMs=2
+2026-11-30T11:42:35.333Z [DEBUG] Writing to temp file: /proc/self/fd/15/summary.html.tmp.47.0a151aa27fbe
+2026-11-30T11:42:35.336Z [DEBUG] Temp file written successfully, size: 1359 bytes
+2026-11-30T11:42:35.336Z [DEBUG] Renaming /proc/self/fd/15/summary.html.tmp.47.0a151aa27fbe to /proc/self/fd/15/summary.html
+2026-11-30T11:42:35.336Z [DEBUG] File /proc/self/fd/15/summary.html written atomically
+2026-11-30T11:42:35.337Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01FikEF9KRvAh9xNXcN6qmuY outcome=ok durationMs=5
+2026-11-30T11:42:35.340Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:42:35.342Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:42:35.342Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:35.343Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:35.344Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:35.344Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:42:35.344Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:42:35.865Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:42:35.865Z [DEBUG] [API:timing] first byte after 521ms
+2026-11-30T11:42:39.327Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01BAuzPDj1yd9ztC3nGrCiPJ permissionDecisionMs=4
+2026-11-30T11:42:39.330Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:42:39.330Z [DEBUG] Writing to temp file: /proc/self/fd/15/summary.html.tmp.47.2c9e290aef8f
+2026-11-30T11:42:39.330Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:42:39.334Z [DEBUG] Temp file written successfully, size: 1324 bytes
+2026-11-30T11:42:39.334Z [DEBUG] Renaming /proc/self/fd/15/summary.html.tmp.47.2c9e290aef8f to /proc/self/fd/15/summary.html
+2026-11-30T11:42:39.334Z [DEBUG] File /proc/self/fd/15/summary.html written atomically
+2026-11-30T11:42:39.337Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01BAuzPDj1yd9ztC3nGrCiPJ outcome=ok durationMs=9
+2026-11-30T11:42:40.709Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01YZ187t5LEcg5JV4XkFeHjZ permissionDecisionMs=4
+2026-11-30T11:42:40.714Z [DEBUG] Writing to temp file: /proc/self/fd/15/summary.scss.tmp.47.6390bef7f65a
+2026-11-30T11:42:40.728Z [DEBUG] Temp file written successfully, size: 818 bytes
+2026-11-30T11:42:40.728Z [DEBUG] Renaming /proc/self/fd/15/summary.scss.tmp.47.6390bef7f65a to /proc/self/fd/15/summary.scss
+2026-11-30T11:42:40.728Z [DEBUG] File /proc/self/fd/15/summary.scss written atomically
+2026-11-30T11:42:40.729Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01YZ187t5LEcg5JV4XkFeHjZ outcome=ok durationMs=20
+2026-11-30T11:42:41.702Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_012LCvNeSoD1aJYhGJre53QV permissionDecisionMs=3
+2026-11-30T11:42:41.708Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:42:41.708Z [DEBUG] Writing to temp file: /proc/self/fd/15/app.routes.ts.tmp.47.4a76a2b9c8fe
+2026-11-30T11:42:41.708Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:42:41.711Z [DEBUG] Temp file written successfully, size: 738 bytes
+2026-11-30T11:42:41.711Z [DEBUG] Renaming /proc/self/fd/15/app.routes.ts.tmp.47.4a76a2b9c8fe to /proc/self/fd/15/app.routes.ts
+2026-11-30T11:42:41.711Z [DEBUG] File /proc/self/fd/15/app.routes.ts written atomically
+2026-11-30T11:42:41.712Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_012LCvNeSoD1aJYhGJre53QV outcome=ok durationMs=10
+2026-11-30T11:42:41.721Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:42:41.723Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:42:41.723Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:41.724Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:41.725Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:41.725Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:42:41.726Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:42:42.282Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:42:42.282Z [DEBUG] [API:timing] first byte after 558ms
+2026-11-30T11:42:44.363Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01DhWBdhXfCpsgzrweJENg7a permissionDecisionMs=15
+2026-11-30T11:42:44.370Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:42:47.069Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01DhWBdhXfCpsgzrweJENg7a outcome=ok durationMs=2706
+2026-11-30T11:42:47.071Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:42:47.072Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:42:47.073Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:47.073Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:47.073Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:47.073Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:42:47.074Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:42:47.563Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:42:47.563Z [DEBUG] [API:timing] first byte after 490ms
+2026-11-30T11:42:51.406Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_015VATX92gVTFP9X4hYcMngY permissionDecisionMs=2
+2026-11-30T11:42:51.412Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:42:51.413Z [DEBUG] Writing to temp file: /proc/self/fd/15/04-booking-summary.md.tmp.47.39175675b27a
+2026-11-30T11:42:51.414Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:42:51.417Z [DEBUG] Temp file written successfully, size: 1913 bytes
+2026-11-30T11:42:51.417Z [DEBUG] Renaming /proc/self/fd/15/04-booking-summary.md.tmp.47.39175675b27a to /proc/self/fd/15/04-booking-summary.md
+2026-11-30T11:42:51.417Z [DEBUG] File /proc/self/fd/15/04-booking-summary.md written atomically
+2026-11-30T11:42:51.418Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_015VATX92gVTFP9X4hYcMngY outcome=ok durationMs=12
+2026-11-30T11:42:51.423Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:42:51.425Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:42:51.425Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:51.426Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:51.427Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:51.427Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:42:51.428Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:42:52.161Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:42:52.161Z [DEBUG] [API:timing] first byte after 734ms
+2026-11-30T11:42:54.271Z [INFO] [Stall] agent_completion agentId=a979e1a6c5bb614ce agentType=general-purpose exitPath=completed durationMs=86140 turns=10 finalStopReason=end_turn lastChunkAgeMs=4 lastToolUseId=toolu_015VATX92gVTFP9X4hYcMngY lastToolResultSeen=toolu_015VATX92gVTFP9X4hYcMngY
+2026-11-30T11:42:54.276Z [INFO] [Stall] tool_dispatch_end tool=Agent toolUseId=toolu_01Erzs4Jw45ezYCubQ9tsKSo outcome=ok durationMs=86152
+2026-11-30T11:42:54.281Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:42:54.281Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:42:54.281Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:42:54.281Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:42:54.284Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:42:54.290Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:42:54.290Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:54.291Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:54.292Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:54.292Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:42:54.293Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:42:55.032Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:42:55.032Z [DEBUG] [API:timing] first byte after 740ms
+2026-11-30T11:42:55.710Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01SAYoSZUvaW6tmHYvQvhiWV permissionDecisionMs=11
+2026-11-30T11:42:55.717Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:42:58.281Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01SAYoSZUvaW6tmHYvQvhiWV outcome=ok durationMs=2571
+2026-11-30T11:42:58.283Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:42:58.283Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:42:58.283Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:42:58.283Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:42:58.283Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:42:58.285Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:42:58.285Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:58.285Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:58.285Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:42:58.286Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:42:58.286Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:42:59.286Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:42:59.286Z [DEBUG] [API:timing] first byte after 1000ms
+2026-11-30T11:43:01.730Z [INFO] [Stall] tool_dispatch_start tool=Agent toolUseId=toolu_01Mbmjf1mK3ZUoavgvqxjDip permissionDecisionMs=0
+2026-11-30T11:43:01.739Z [DEBUG] Sending 13 skills via attachment (initial)
+2026-11-30T11:43:01.744Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:43:01.756Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:43:01.756Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:43:01.757Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:43:01.758Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:43:01.758Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:43:01.758Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:43:02.318Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:43:02.318Z [DEBUG] [API:timing] first byte after 560ms
+2026-11-30T11:43:02.945Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01WcHohHiKdQE1j7gKWaNdTY permissionDecisionMs=12
+2026-11-30T11:43:02.949Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:43:02.960Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01WcHohHiKdQE1j7gKWaNdTY outcome=ok durationMs=15
+2026-11-30T11:43:03.025Z [INFO] [Stall] tool_dispatch_start tool=Read toolUseId=toolu_01SMdaDyRZGejux8wW93rseb permissionDecisionMs=2
+2026-11-30T11:43:03.030Z [DEBUG] [API REQUEST] /v1/messages/count_tokens source=count_tokens
+2026-11-30T11:43:03.246Z [INFO] [Stall] tool_dispatch_end tool=Read toolUseId=toolu_01SMdaDyRZGejux8wW93rseb outcome=ok durationMs=221
+2026-11-30T11:43:03.258Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:43:03.266Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:43:03.267Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:43:03.268Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:43:03.270Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:43:03.271Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:43:03.272Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:43:03.926Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:43:03.926Z [DEBUG] [API:timing] first byte after 656ms
+2026-11-30T11:43:04.494Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_019qLRWeECUzswq8q3G5iKyV permissionDecisionMs=6
+2026-11-30T11:43:04.503Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:43:04.519Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_019qLRWeECUzswq8q3G5iKyV outcome=ok durationMs=26
+2026-11-30T11:43:04.522Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:43:04.524Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:43:04.524Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:43:04.524Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:43:04.525Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:43:04.525Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:43:04.525Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:43:05.136Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:43:05.137Z [DEBUG] [API:timing] first byte after 612ms
+2026-11-30T11:43:05.790Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01BVSe2MpmFxBnCU6Dp5girw permissionDecisionMs=3
+2026-11-30T11:43:05.794Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:43:05.810Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01BVSe2MpmFxBnCU6Dp5girw outcome=ok durationMs=21
+2026-11-30T11:43:06.473Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01UTYcLUdFWhrAYY8NcjxSzC permissionDecisionMs=28
+2026-11-30T11:43:06.475Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:43:06.486Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01UTYcLUdFWhrAYY8NcjxSzC outcome=ok durationMs=12
+2026-11-30T11:43:06.488Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:43:06.490Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:43:06.490Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:43:06.490Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:43:06.491Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:43:06.491Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:43:06.492Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:43:07.247Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:43:07.247Z [DEBUG] [API:timing] first byte after 756ms
+2026-11-30T11:43:59.820Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_017wg9KSLo8aAiyy5iyfgwVc permissionDecisionMs=20
+2026-11-30T11:43:59.825Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:43:59.842Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_017wg9KSLo8aAiyy5iyfgwVc outcome=ok durationMs=23
+2026-11-30T11:43:59.845Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:43:59.847Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:43:59.847Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:43:59.848Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:43:59.848Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:43:59.848Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:43:59.849Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:44:00.427Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:44:00.427Z [DEBUG] [API:timing] first byte after 579ms
+2026-11-30T11:44:28.413Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01Vu9CkSEWE9cZx3xh3EFi6C permissionDecisionMs=3
+2026-11-30T11:44:28.416Z [DEBUG] Writing to temp file: /proc/self/fd/16/checkout-form.ts.tmp.47.d1075849799e
+2026-11-30T11:44:28.421Z [DEBUG] Temp file written successfully, size: 2274 bytes
+2026-11-30T11:44:28.421Z [DEBUG] Renaming /proc/self/fd/16/checkout-form.ts.tmp.47.d1075849799e to /proc/self/fd/16/checkout-form.ts
+2026-11-30T11:44:28.421Z [DEBUG] File /proc/self/fd/16/checkout-form.ts written atomically
+2026-11-30T11:44:28.422Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01Vu9CkSEWE9cZx3xh3EFi6C outcome=ok durationMs=9
+2026-11-30T11:44:28.518Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:44:28.522Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:44:28.522Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:44:28.522Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:44:28.523Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:44:28.524Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:44:28.525Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:44:29.079Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:44:29.080Z [DEBUG] [API:timing] first byte after 556ms
+2026-11-30T11:44:31.807Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01EhKS5TitAvmUpv1rKbQPhV permissionDecisionMs=1
+2026-11-30T11:44:31.811Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:44:31.811Z [DEBUG] Writing to temp file: /proc/self/fd/15/booking.ts.tmp.47.3537ab524e21
+2026-11-30T11:44:31.811Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:44:31.815Z [DEBUG] Temp file written successfully, size: 1874 bytes
+2026-11-30T11:44:31.815Z [DEBUG] Renaming /proc/self/fd/15/booking.ts.tmp.47.3537ab524e21 to /proc/self/fd/15/booking.ts
+2026-11-30T11:44:31.815Z [DEBUG] File /proc/self/fd/15/booking.ts written atomically
+2026-11-30T11:44:31.816Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01EhKS5TitAvmUpv1rKbQPhV outcome=ok durationMs=9
+2026-11-30T11:44:32.651Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01XEMxr44NgDbfhCWMd1wPno permissionDecisionMs=2
+2026-11-30T11:44:32.654Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:44:32.654Z [DEBUG] Writing to temp file: /proc/self/fd/15/models.ts.tmp.47.aa0bb838321c
+2026-11-30T11:44:32.654Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:44:32.657Z [DEBUG] Temp file written successfully, size: 535 bytes
+2026-11-30T11:44:32.657Z [DEBUG] Renaming /proc/self/fd/15/models.ts.tmp.47.aa0bb838321c to /proc/self/fd/15/models.ts
+2026-11-30T11:44:32.657Z [DEBUG] File /proc/self/fd/15/models.ts written atomically
+2026-11-30T11:44:32.657Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01XEMxr44NgDbfhCWMd1wPno outcome=ok durationMs=6
+2026-11-30T11:44:33.050Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_0179WA5uTLrqPf3tLEt8JGGj permissionDecisionMs=2
+2026-11-30T11:44:33.057Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:44:33.057Z [DEBUG] Writing to temp file: /proc/self/fd/15/cinema-api.ts.tmp.47.7e5b0c0510f3
+2026-11-30T11:44:33.059Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:44:33.062Z [DEBUG] Temp file written successfully, size: 712 bytes
+2026-11-30T11:44:33.063Z [DEBUG] Renaming /proc/self/fd/15/cinema-api.ts.tmp.47.7e5b0c0510f3 to /proc/self/fd/15/cinema-api.ts
+2026-11-30T11:44:33.063Z [DEBUG] File /proc/self/fd/15/cinema-api.ts written atomically
+2026-11-30T11:44:33.064Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_0179WA5uTLrqPf3tLEt8JGGj outcome=ok durationMs=14
+2026-11-30T11:44:33.068Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:44:33.071Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:44:33.071Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:44:33.072Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:44:33.072Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:44:33.072Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:44:33.073Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:44:33.684Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:44:33.685Z [DEBUG] [API:timing] first byte after 612ms
+2026-11-30T11:44:34.454Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01K1xys7LStqoQKEwUEf95HL permissionDecisionMs=1
+2026-11-30T11:44:34.455Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:44:34.455Z [DEBUG] Writing to temp file: /proc/self/fd/15/cinema-api.ts.tmp.47.ee27745ca142
+2026-11-30T11:44:34.456Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:44:34.457Z [DEBUG] Temp file written successfully, size: 853 bytes
+2026-11-30T11:44:34.458Z [DEBUG] Renaming /proc/self/fd/15/cinema-api.ts.tmp.47.ee27745ca142 to /proc/self/fd/15/cinema-api.ts
+2026-11-30T11:44:34.458Z [DEBUG] File /proc/self/fd/15/cinema-api.ts written atomically
+2026-11-30T11:44:34.458Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01K1xys7LStqoQKEwUEf95HL outcome=ok durationMs=4
+2026-11-30T11:44:35.301Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_019ookWDEHEf2CFUYUz7fUoh permissionDecisionMs=2
+2026-11-30T11:44:35.306Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:44:35.306Z [DEBUG] Writing to temp file: /proc/self/fd/15/seat-selection.ts.tmp.47.6be525fcaaf5
+2026-11-30T11:44:35.306Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:44:35.309Z [DEBUG] Temp file written successfully, size: 5035 bytes
+2026-11-30T11:44:35.309Z [DEBUG] Renaming /proc/self/fd/15/seat-selection.ts.tmp.47.6be525fcaaf5 to /proc/self/fd/15/seat-selection.ts
+2026-11-30T11:44:35.309Z [DEBUG] File /proc/self/fd/15/seat-selection.ts written atomically
+2026-11-30T11:44:35.310Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_019ookWDEHEf2CFUYUz7fUoh outcome=ok durationMs=9
+2026-11-30T11:44:35.702Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01MXh1yc6iKE4Kx1MK5PP8hm permissionDecisionMs=2
+2026-11-30T11:44:35.712Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:44:35.712Z [DEBUG] Writing to temp file: /proc/self/fd/15/summary.ts.tmp.47.9b1a785718c3
+2026-11-30T11:44:35.713Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:44:35.716Z [DEBUG] Temp file written successfully, size: 3514 bytes
+2026-11-30T11:44:35.716Z [DEBUG] Renaming /proc/self/fd/15/summary.ts.tmp.47.9b1a785718c3 to /proc/self/fd/15/summary.ts
+2026-11-30T11:44:35.716Z [DEBUG] File /proc/self/fd/15/summary.ts written atomically
+2026-11-30T11:44:35.717Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01MXh1yc6iKE4Kx1MK5PP8hm outcome=ok durationMs=15
+2026-11-30T11:44:35.722Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:44:35.725Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:44:35.725Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:44:35.726Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:44:35.726Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:44:35.727Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:44:35.727Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:44:36.243Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:44:36.243Z [DEBUG] [API:timing] first byte after 517ms
+2026-11-30T11:44:42.595Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01GeqpRKwUyqAEKghpK392sG permissionDecisionMs=2
+2026-11-30T11:44:42.596Z [DEBUG] Writing to temp file: /proc/self/fd/15/checkout.ts.tmp.47.14ad53126627
+2026-11-30T11:44:42.598Z [DEBUG] Temp file written successfully, size: 5138 bytes
+2026-11-30T11:44:42.598Z [DEBUG] Renaming /proc/self/fd/15/checkout.ts.tmp.47.14ad53126627 to /proc/self/fd/15/checkout.ts
+2026-11-30T11:44:42.598Z [DEBUG] File /proc/self/fd/15/checkout.ts written atomically
+2026-11-30T11:44:42.599Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01GeqpRKwUyqAEKghpK392sG outcome=ok durationMs=4
+2026-11-30T11:44:46.543Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01G5QgdF1V81MAriSM7D2Uwj permissionDecisionMs=1
+2026-11-30T11:44:46.544Z [DEBUG] Writing to temp file: /proc/self/fd/15/checkout.html.tmp.47.a6a26194a552
+2026-11-30T11:44:46.546Z [DEBUG] Temp file written successfully, size: 3770 bytes
+2026-11-30T11:44:46.546Z [DEBUG] Renaming /proc/self/fd/15/checkout.html.tmp.47.a6a26194a552 to /proc/self/fd/15/checkout.html
+2026-11-30T11:44:46.546Z [DEBUG] File /proc/self/fd/15/checkout.html written atomically
+2026-11-30T11:44:46.547Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01G5QgdF1V81MAriSM7D2Uwj outcome=ok durationMs=4
+2026-11-30T11:44:47.479Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01PAb66pJxrSyak6HJGgKo54 permissionDecisionMs=3
+2026-11-30T11:44:47.481Z [DEBUG] Writing to temp file: /proc/self/fd/15/checkout.scss.tmp.47.c5d80b7e81d1
+2026-11-30T11:44:47.485Z [DEBUG] Temp file written successfully, size: 495 bytes
+2026-11-30T11:44:47.485Z [DEBUG] Renaming /proc/self/fd/15/checkout.scss.tmp.47.c5d80b7e81d1 to /proc/self/fd/15/checkout.scss
+2026-11-30T11:44:47.486Z [DEBUG] File /proc/self/fd/15/checkout.scss written atomically
+2026-11-30T11:44:47.487Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01PAb66pJxrSyak6HJGgKo54 outcome=ok durationMs=8
+2026-11-30T11:44:48.123Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01JCs78wg4mjauWX1T6dmUzS permissionDecisionMs=2
+2026-11-30T11:44:48.129Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:44:48.129Z [DEBUG] Writing to temp file: /proc/self/fd/15/app.routes.ts.tmp.47.fa2a859a42a5
+2026-11-30T11:44:48.130Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:44:48.133Z [DEBUG] Temp file written successfully, size: 786 bytes
+2026-11-30T11:44:48.134Z [DEBUG] Renaming /proc/self/fd/15/app.routes.ts.tmp.47.fa2a859a42a5 to /proc/self/fd/15/app.routes.ts
+2026-11-30T11:44:48.135Z [DEBUG] File /proc/self/fd/15/app.routes.ts written atomically
+2026-11-30T11:44:48.136Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01JCs78wg4mjauWX1T6dmUzS outcome=ok durationMs=13
+2026-11-30T11:44:48.681Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01KS2jcFULGzhPMA8uLHnArv permissionDecisionMs=3
+2026-11-30T11:44:48.686Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:44:48.686Z [DEBUG] Writing to temp file: /proc/self/fd/15/app.routes.ts.tmp.47.034839ab4fc0
+2026-11-30T11:44:48.687Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:44:48.691Z [DEBUG] Temp file written successfully, size: 783 bytes
+2026-11-30T11:44:48.692Z [DEBUG] Renaming /proc/self/fd/15/app.routes.ts.tmp.47.034839ab4fc0 to /proc/self/fd/15/app.routes.ts
+2026-11-30T11:44:48.692Z [DEBUG] File /proc/self/fd/15/app.routes.ts written atomically
+2026-11-30T11:44:48.693Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01KS2jcFULGzhPMA8uLHnArv outcome=ok durationMs=12
+2026-11-30T11:44:48.698Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:44:48.701Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:44:48.701Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:44:48.702Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:44:48.703Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:44:48.703Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:44:48.704Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:44:49.206Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:44:49.206Z [DEBUG] [API:timing] first byte after 503ms
+2026-11-30T11:44:51.511Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01NrjBtTzMkk655xVKqE7Xih permissionDecisionMs=11
+2026-11-30T11:44:51.517Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:44:54.530Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01NrjBtTzMkk655xVKqE7Xih outcome=ok durationMs=3019
+2026-11-30T11:44:54.532Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:44:54.534Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:44:54.534Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:44:54.534Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:44:54.534Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:44:54.535Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:44:54.535Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:44:55.036Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:44:55.036Z [DEBUG] [API:timing] first byte after 501ms
+2026-11-30T11:45:00.181Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01T3ELxNgJj696mu9Q269d8B permissionDecisionMs=3
+2026-11-30T11:45:00.185Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:45:00.185Z [DEBUG] Writing to temp file: /proc/self/fd/15/05-checkout.md.tmp.47.5f3d4496ab6d
+2026-11-30T11:45:00.185Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:45:00.188Z [DEBUG] Temp file written successfully, size: 2016 bytes
+2026-11-30T11:45:00.188Z [DEBUG] Renaming /proc/self/fd/15/05-checkout.md.tmp.47.5f3d4496ab6d to /proc/self/fd/15/05-checkout.md
+2026-11-30T11:45:00.188Z [DEBUG] File /proc/self/fd/15/05-checkout.md written atomically
+2026-11-30T11:45:00.189Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01T3ELxNgJj696mu9Q269d8B outcome=ok durationMs=8
+2026-11-30T11:45:00.193Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:45:00.195Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:45:00.195Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:00.196Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:00.197Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:00.197Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:45:00.198Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:45:00.920Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:45:00.921Z [DEBUG] [API:timing] first byte after 724ms
+2026-11-30T11:45:02.755Z [INFO] [Stall] agent_completion agentId=a9e00967bc5ad018d agentType=general-purpose exitPath=completed durationMs=121021 turns=11 finalStopReason=end_turn lastChunkAgeMs=7 lastToolUseId=toolu_01T3ELxNgJj696mu9Q269d8B lastToolResultSeen=toolu_01T3ELxNgJj696mu9Q269d8B
+2026-11-30T11:45:02.760Z [INFO] [Stall] tool_dispatch_end tool=Agent toolUseId=toolu_01Mbmjf1mK3ZUoavgvqxjDip outcome=ok durationMs=121029
+2026-11-30T11:45:02.768Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:45:02.768Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:45:02.768Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:45:02.769Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:45:02.770Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:45:02.774Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:45:02.774Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:02.776Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:02.777Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:02.777Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:45:02.778Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:45:03.568Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:45:03.568Z [DEBUG] [API:timing] first byte after 791ms
+2026-11-30T11:45:04.201Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01NtRQS3iCq6fzFJdEMRJLki permissionDecisionMs=10
+2026-11-30T11:45:04.210Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:45:06.923Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01NtRQS3iCq6fzFJdEMRJLki outcome=ok durationMs=2722
+2026-11-30T11:45:06.925Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:45:06.925Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:45:06.925Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:45:06.925Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:45:06.926Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:45:06.927Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:45:06.927Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:06.927Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:06.928Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:06.928Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:45:06.928Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:45:07.911Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:45:07.911Z [DEBUG] [API:timing] first byte after 983ms
+2026-11-30T11:45:10.547Z [INFO] [Stall] tool_dispatch_start tool=Agent toolUseId=toolu_01Wfaw3WrTmtcPoVtfE8LmFw permissionDecisionMs=0
+2026-11-30T11:45:10.551Z [DEBUG] Sending 13 skills via attachment (initial)
+2026-11-30T11:45:10.553Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:45:10.561Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:45:10.561Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:10.562Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:10.562Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:10.562Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:45:10.563Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:45:11.072Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:45:11.072Z [DEBUG] [API:timing] first byte after 510ms
+2026-11-30T11:45:11.749Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01EexinGv5jy5aSoJBgf3q66 permissionDecisionMs=9
+2026-11-30T11:45:11.753Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:45:11.764Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01EexinGv5jy5aSoJBgf3q66 outcome=ok durationMs=16
+2026-11-30T11:45:11.856Z [INFO] [Stall] tool_dispatch_start tool=Read toolUseId=toolu_01PYV3MFyE1ex3VgXum7aFyP permissionDecisionMs=2
+2026-11-30T11:45:11.860Z [DEBUG] [API REQUEST] /v1/messages/count_tokens source=count_tokens
+2026-11-30T11:45:12.059Z [INFO] [Stall] tool_dispatch_end tool=Read toolUseId=toolu_01PYV3MFyE1ex3VgXum7aFyP outcome=ok durationMs=203
+2026-11-30T11:45:12.069Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:45:12.075Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:45:12.075Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:12.076Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:12.080Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:12.081Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:45:12.082Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:45:12.680Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:45:12.680Z [DEBUG] [API:timing] first byte after 601ms
+2026-11-30T11:45:13.327Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_016gSeiYVTwm72cknfJHo6se permissionDecisionMs=16
+2026-11-30T11:45:13.333Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:45:13.343Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_016gSeiYVTwm72cknfJHo6se outcome=ok durationMs=16
+2026-11-30T11:45:13.347Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:45:13.349Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:45:13.349Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:13.349Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:13.350Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:13.350Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:45:13.350Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:45:13.932Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:45:13.933Z [DEBUG] [API:timing] first byte after 583ms
+2026-11-30T11:45:14.546Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_015c8QrUFR5zrPWnq4i7uwqt permissionDecisionMs=8
+2026-11-30T11:45:14.548Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:45:14.555Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_015c8QrUFR5zrPWnq4i7uwqt outcome=ok durationMs=9
+2026-11-30T11:45:14.558Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:45:14.559Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:45:14.559Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:14.559Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:14.560Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:14.560Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:45:14.560Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:45:15.071Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:45:15.071Z [DEBUG] [API:timing] first byte after 511ms
+2026-11-30T11:45:31.151Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_016UnJVvCM4b2k8Ab8yi9H4q permissionDecisionMs=22
+2026-11-30T11:45:31.155Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:45:31.166Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_016UnJVvCM4b2k8Ab8yi9H4q outcome=ok durationMs=16
+2026-11-30T11:45:31.169Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:45:31.171Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:45:31.171Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:31.171Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:31.172Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:31.172Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:45:31.173Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:45:31.753Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:45:31.754Z [DEBUG] [API:timing] first byte after 582ms
+2026-11-30T11:45:34.499Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_019nUSvHkgyX32UmpZpWdqBm permissionDecisionMs=1
+2026-11-30T11:45:34.503Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:45:34.503Z [DEBUG] Writing to temp file: /proc/self/fd/15/booking.ts.tmp.47.49940455873b
+2026-11-30T11:45:34.504Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:45:34.507Z [DEBUG] Temp file written successfully, size: 2259 bytes
+2026-11-30T11:45:34.507Z [DEBUG] Renaming /proc/self/fd/15/booking.ts.tmp.47.49940455873b to /proc/self/fd/15/booking.ts
+2026-11-30T11:45:34.507Z [DEBUG] File /proc/self/fd/15/booking.ts written atomically
+2026-11-30T11:45:34.507Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_019nUSvHkgyX32UmpZpWdqBm outcome=ok durationMs=8
+2026-11-30T11:45:34.968Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01VnQyPZKWUefeyCQExo5XCR permissionDecisionMs=17
+2026-11-30T11:45:34.972Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:45:34.983Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01VnQyPZKWUefeyCQExo5XCR outcome=ok durationMs=15
+2026-11-30T11:45:34.987Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:45:34.989Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:45:34.989Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:34.989Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:34.990Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:34.990Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:45:34.991Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:45:35.500Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:45:35.500Z [DEBUG] [API:timing] first byte after 510ms
+2026-11-30T11:45:36.755Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01SWV4XtbV2WkyHNWNsLChE4 permissionDecisionMs=2
+2026-11-30T11:45:36.759Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:45:36.759Z [DEBUG] Writing to temp file: /proc/self/fd/15/seat-selection.ts.tmp.47.6fbb11a2bc0e
+2026-11-30T11:45:36.759Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:45:36.762Z [DEBUG] Temp file written successfully, size: 5103 bytes
+2026-11-30T11:45:36.762Z [DEBUG] Renaming /proc/self/fd/15/seat-selection.ts.tmp.47.6fbb11a2bc0e to /proc/self/fd/15/seat-selection.ts
+2026-11-30T11:45:36.762Z [DEBUG] File /proc/self/fd/15/seat-selection.ts written atomically
+2026-11-30T11:45:36.762Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01SWV4XtbV2WkyHNWNsLChE4 outcome=ok durationMs=7
+2026-11-30T11:45:37.230Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_014fbYsNNEJdzVnySfSvFDY2 permissionDecisionMs=5
+2026-11-30T11:45:37.233Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:45:37.243Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_014fbYsNNEJdzVnySfSvFDY2 outcome=ok durationMs=13
+2026-11-30T11:45:37.246Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:45:37.247Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:45:37.247Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:37.248Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:37.248Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:37.248Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:45:37.249Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:45:37.894Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:45:37.894Z [DEBUG] [API:timing] first byte after 646ms
+2026-11-30T11:45:42.254Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_012xQcMpdKSjvyxV3EhKBtfb permissionDecisionMs=2
+2026-11-30T11:45:42.255Z [DEBUG] Writing to temp file: /proc/self/fd/16/confirmation.ts.tmp.47.cf29dd2e1805
+2026-11-30T11:45:42.257Z [DEBUG] Temp file written successfully, size: 798 bytes
+2026-11-30T11:45:42.257Z [DEBUG] Renaming /proc/self/fd/16/confirmation.ts.tmp.47.cf29dd2e1805 to /proc/self/fd/16/confirmation.ts
+2026-11-30T11:45:42.257Z [DEBUG] File /proc/self/fd/16/confirmation.ts written atomically
+2026-11-30T11:45:42.258Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_012xQcMpdKSjvyxV3EhKBtfb outcome=ok durationMs=4
+2026-11-30T11:45:42.932Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01SwX73uovgQZGrYTaH4KWSJ permissionDecisionMs=3
+2026-11-30T11:45:42.933Z [DEBUG] Writing to temp file: /proc/self/fd/15/confirmation.html.tmp.47.e4f13053673a
+2026-11-30T11:45:42.937Z [DEBUG] Temp file written successfully, size: 388 bytes
+2026-11-30T11:45:42.937Z [DEBUG] Renaming /proc/self/fd/15/confirmation.html.tmp.47.e4f13053673a to /proc/self/fd/15/confirmation.html
+2026-11-30T11:45:42.937Z [DEBUG] File /proc/self/fd/15/confirmation.html written atomically
+2026-11-30T11:45:42.938Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01SwX73uovgQZGrYTaH4KWSJ outcome=ok durationMs=6
+2026-11-30T11:45:43.571Z [INFO] [Stall] tool_dispatch_start tool=Write toolUseId=toolu_01RZMkoZtq4tjAERFTmvBfK4 permissionDecisionMs=8
+2026-11-30T11:45:43.574Z [DEBUG] Writing to temp file: /proc/self/fd/15/confirmation.scss.tmp.47.68a73f1132d0
+2026-11-30T11:45:43.577Z [DEBUG] Temp file written successfully, size: 287 bytes
+2026-11-30T11:45:43.577Z [DEBUG] Renaming /proc/self/fd/15/confirmation.scss.tmp.47.68a73f1132d0 to /proc/self/fd/15/confirmation.scss
+2026-11-30T11:45:43.577Z [DEBUG] File /proc/self/fd/15/confirmation.scss written atomically
+2026-11-30T11:45:43.578Z [INFO] [Stall] tool_dispatch_end tool=Write toolUseId=toolu_01RZMkoZtq4tjAERFTmvBfK4 outcome=ok durationMs=7
+2026-11-30T11:45:45.413Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01S4q662mBCCGZ71Py3i2Tsp permissionDecisionMs=1
+2026-11-30T11:45:45.416Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:45:45.416Z [DEBUG] Writing to temp file: /proc/self/fd/15/app.routes.ts.tmp.47.c1db7df3de99
+2026-11-30T11:45:45.417Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:45:45.420Z [DEBUG] Temp file written successfully, size: 838 bytes
+2026-11-30T11:45:45.420Z [DEBUG] Renaming /proc/self/fd/15/app.routes.ts.tmp.47.c1db7df3de99 to /proc/self/fd/15/app.routes.ts
+2026-11-30T11:45:45.420Z [DEBUG] File /proc/self/fd/15/app.routes.ts written atomically
+2026-11-30T11:45:45.420Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01S4q662mBCCGZ71Py3i2Tsp outcome=ok durationMs=7
+2026-11-30T11:45:45.423Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:45:45.425Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:45:45.425Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:45.426Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:45.426Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:45.426Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:45:45.427Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:45:45.952Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:45:45.952Z [DEBUG] [API:timing] first byte after 526ms
+2026-11-30T11:45:47.676Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01RUhFxBkBKiGMzmdzdNKkPZ permissionDecisionMs=26
+2026-11-30T11:45:47.680Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:45:50.424Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01RUhFxBkBKiGMzmdzdNKkPZ outcome=ok durationMs=2748
+2026-11-30T11:45:50.426Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:45:50.428Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.124; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:45:50.428Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:50.428Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:50.428Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:50.428Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:45:50.429Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:45:51.045Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:45:51.045Z [DEBUG] [API:timing] first byte after 617ms
+2026-11-30T11:45:53.781Z [INFO] [Stall] agent_completion agentId=a34f65bf223487ca5 agentType=general-purpose exitPath=completed durationMs=43232 turns=9 finalStopReason=end_turn lastChunkAgeMs=4 lastToolUseId=toolu_01RUhFxBkBKiGMzmdzdNKkPZ lastToolResultSeen=toolu_01RUhFxBkBKiGMzmdzdNKkPZ
+2026-11-30T11:45:53.785Z [INFO] [Stall] tool_dispatch_end tool=Agent toolUseId=toolu_01Wfaw3WrTmtcPoVtfE8LmFw outcome=ok durationMs=43238
+2026-11-30T11:45:53.791Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:45:53.791Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:45:53.791Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:45:53.792Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:45:53.795Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:45:53.801Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:45:53.801Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:53.802Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:53.803Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:53.803Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:45:53.804Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:45:54.742Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:45:54.743Z [DEBUG] [API:timing] first byte after 940ms
+2026-11-30T11:45:55.596Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01M73zsvaJqF7HLxnQbHVwLs permissionDecisionMs=13
+2026-11-30T11:45:55.600Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:45:58.205Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01M73zsvaJqF7HLxnQbHVwLs outcome=ok durationMs=2610
+2026-11-30T11:45:58.206Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:45:58.206Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:45:58.206Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:45:58.206Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:45:58.207Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:45:58.208Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:45:58.208Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:58.209Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:58.209Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:45:58.209Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:45:58.209Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:46:00.265Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:46:00.265Z [DEBUG] [API:timing] first byte after 2056ms
+2026-11-30T11:46:03.776Z [INFO] [Stall] tool_dispatch_start tool=Agent toolUseId=toolu_019jRVaL5h1ete28GY7UcaRh permissionDecisionMs=1
+2026-11-30T11:46:03.784Z [DEBUG] Sending 13 skills via attachment (initial)
+2026-11-30T11:46:03.785Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:46:03.792Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.00e; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:46:03.792Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:46:03.793Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:46:03.794Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:46:03.794Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:46:03.794Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:46:04.342Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:46:04.342Z [DEBUG] [API:timing] first byte after 548ms
+2026-11-30T11:46:04.800Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_015W8NqH1EYzQxNNN6MKHWhj permissionDecisionMs=6
+2026-11-30T11:46:04.808Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:46:04.821Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_015W8NqH1EYzQxNNN6MKHWhj outcome=ok durationMs=22
+2026-11-30T11:46:04.994Z [INFO] [Stall] tool_dispatch_start tool=Read toolUseId=toolu_01LDBH77YQULCigwRT88gjMi permissionDecisionMs=9
+2026-11-30T11:46:05.003Z [INFO] [Stall] tool_dispatch_end tool=Read toolUseId=toolu_01LDBH77YQULCigwRT88gjMi outcome=ok durationMs=9
+2026-11-30T11:46:05.116Z [INFO] [Stall] tool_dispatch_start tool=Read toolUseId=toolu_012XQmr6EJkSAaTtWnLxdHSP permissionDecisionMs=4
+2026-11-30T11:46:05.126Z [DEBUG] [API REQUEST] /v1/messages/count_tokens source=count_tokens
+2026-11-30T11:46:05.339Z [INFO] [Stall] tool_dispatch_end tool=Read toolUseId=toolu_012XQmr6EJkSAaTtWnLxdHSP outcome=ok durationMs=223
+2026-11-30T11:46:05.353Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:46:05.355Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.00e; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:46:05.355Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:46:05.355Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:46:05.355Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:46:05.356Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:46:05.356Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:46:05.866Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:46:05.866Z [DEBUG] [API:timing] first byte after 511ms
+2026-11-30T11:46:06.348Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01AZfipMxHivrBJoqxWRPYZK permissionDecisionMs=17
+2026-11-30T11:46:06.353Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:46:06.370Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01AZfipMxHivrBJoqxWRPYZK outcome=ok durationMs=23
+2026-11-30T11:46:06.372Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:46:06.374Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.00e; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:46:06.374Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:46:06.374Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:46:06.375Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:46:06.375Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:46:06.376Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:46:06.911Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:46:06.912Z [DEBUG] [API:timing] first byte after 536ms
+2026-11-30T11:46:07.712Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_015z4ud7NaciK6uQaK9f5GZY permissionDecisionMs=3
+2026-11-30T11:46:07.715Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:46:07.733Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_015z4ud7NaciK6uQaK9f5GZY outcome=ok durationMs=21
+2026-11-30T11:46:08.223Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_016CG39GEiwaMWD5tKWfDGUk permissionDecisionMs=3
+2026-11-30T11:46:08.228Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:46:08.247Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_016CG39GEiwaMWD5tKWfDGUk outcome=ok durationMs=24
+2026-11-30T11:46:08.733Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01MxADGAjnoVjCsPTbUCoGuj permissionDecisionMs=2
+2026-11-30T11:46:08.740Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:46:08.756Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01MxADGAjnoVjCsPTbUCoGuj outcome=ok durationMs=24
+2026-11-30T11:46:08.759Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:46:08.762Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.00e; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:46:08.762Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:46:08.762Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:46:08.763Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:46:08.763Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:46:08.765Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:46:09.394Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:46:09.394Z [DEBUG] [API:timing] first byte after 631ms
+2026-11-30T11:46:49.129Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01J72Tk1NAfXn2e6h49yDZ29 permissionDecisionMs=5
+2026-11-30T11:46:49.136Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:46:49.154Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01J72Tk1NAfXn2e6h49yDZ29 outcome=ok durationMs=25
+2026-11-30T11:46:49.158Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:46:49.161Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.00e; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:46:49.161Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:46:49.162Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:46:49.163Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:46:49.163Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:46:49.164Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:46:49.665Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:46:49.665Z [DEBUG] [API:timing] first byte after 502ms
+2026-11-30T11:47:45.310Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_0139QCDFS1kReiNptbUaCwn4 permissionDecisionMs=4
+2026-11-30T11:47:45.318Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:47:45.318Z [DEBUG] Writing to temp file: /proc/self/fd/15/checkout.html.tmp.47.11b4672d2599
+2026-11-30T11:47:45.319Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:47:45.323Z [DEBUG] Temp file written successfully, size: 3745 bytes
+2026-11-30T11:47:45.323Z [DEBUG] Renaming /proc/self/fd/15/checkout.html.tmp.47.11b4672d2599 to /proc/self/fd/15/checkout.html
+2026-11-30T11:47:45.324Z [DEBUG] File /proc/self/fd/15/checkout.html written atomically
+2026-11-30T11:47:45.324Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_0139QCDFS1kReiNptbUaCwn4 outcome=ok durationMs=15
+2026-11-30T11:47:45.735Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01WaZ8yAV5fX4jZGEMGdpenF permissionDecisionMs=3
+2026-11-30T11:47:45.739Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:47:45.739Z [DEBUG] Writing to temp file: /proc/self/fd/15/checkout.html.tmp.47.ca5cab18347b
+2026-11-30T11:47:45.740Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:47:45.744Z [DEBUG] Temp file written successfully, size: 3720 bytes
+2026-11-30T11:47:45.744Z [DEBUG] Renaming /proc/self/fd/15/checkout.html.tmp.47.ca5cab18347b to /proc/self/fd/15/checkout.html
+2026-11-30T11:47:45.744Z [DEBUG] File /proc/self/fd/15/checkout.html written atomically
+2026-11-30T11:47:45.745Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01WaZ8yAV5fX4jZGEMGdpenF outcome=ok durationMs=10
+2026-11-30T11:47:46.057Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01SXSedSs3cZNQyJNBi71au1 permissionDecisionMs=9
+2026-11-30T11:47:46.065Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:47:48.943Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01SXSedSs3cZNQyJNBi71au1 outcome=ok durationMs=2886
+2026-11-30T11:47:48.945Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:47:48.947Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.00e; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:47:48.947Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:47:48.947Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:47:48.948Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:47:48.948Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:47:48.948Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:47:49.475Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:47:49.475Z [DEBUG] [API:timing] first byte after 528ms
+2026-11-30T11:47:50.318Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01XUpi6D2xJ1yrZm9mKRy2tr permissionDecisionMs=8
+2026-11-30T11:47:50.327Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:47:51.470Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01XUpi6D2xJ1yrZm9mKRy2tr outcome=ok durationMs=1152
+2026-11-30T11:47:51.472Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:47:51.473Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.00e; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:47:51.473Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:47:51.473Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:47:51.474Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:47:51.474Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:47:51.474Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:47:51.956Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:47:51.956Z [DEBUG] [API:timing] first byte after 482ms
+2026-11-30T11:48:04.457Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01UjdmWYXMfbaA3ExZgauv8D permissionDecisionMs=3
+2026-11-30T11:48:04.461Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:48:04.462Z [DEBUG] Writing to temp file: /proc/self/fd/15/seat-selection.html.tmp.47.32742ff5c6fe
+2026-11-30T11:48:04.462Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:48:04.464Z [DEBUG] Temp file written successfully, size: 3258 bytes
+2026-11-30T11:48:04.464Z [DEBUG] Renaming /proc/self/fd/15/seat-selection.html.tmp.47.32742ff5c6fe to /proc/self/fd/15/seat-selection.html
+2026-11-30T11:48:04.465Z [DEBUG] File /proc/self/fd/15/seat-selection.html written atomically
+2026-11-30T11:48:04.465Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01UjdmWYXMfbaA3ExZgauv8D outcome=ok durationMs=9
+2026-11-30T11:48:05.745Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01QUCiKh7uj9CPkAnq87wRoG permissionDecisionMs=3
+2026-11-30T11:48:05.749Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:48:05.749Z [DEBUG] Writing to temp file: /proc/self/fd/15/seat-selection.html.tmp.47.ca4e54991e18
+2026-11-30T11:48:05.750Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:48:05.753Z [DEBUG] Temp file written successfully, size: 3368 bytes
+2026-11-30T11:48:05.753Z [DEBUG] Renaming /proc/self/fd/15/seat-selection.html.tmp.47.ca4e54991e18 to /proc/self/fd/15/seat-selection.html
+2026-11-30T11:48:05.754Z [DEBUG] File /proc/self/fd/15/seat-selection.html written atomically
+2026-11-30T11:48:05.754Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01QUCiKh7uj9CPkAnq87wRoG outcome=ok durationMs=9
+2026-11-30T11:48:06.499Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01LGSS8bwcFb3ATaZHGWPhit permissionDecisionMs=3
+2026-11-30T11:48:06.504Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:48:06.504Z [DEBUG] Writing to temp file: /proc/self/fd/15/seat-selection.scss.tmp.47.b99be9e627e8
+2026-11-30T11:48:06.504Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:48:06.507Z [DEBUG] Temp file written successfully, size: 2760 bytes
+2026-11-30T11:48:06.507Z [DEBUG] Renaming /proc/self/fd/15/seat-selection.scss.tmp.47.b99be9e627e8 to /proc/self/fd/15/seat-selection.scss
+2026-11-30T11:48:06.507Z [DEBUG] File /proc/self/fd/15/seat-selection.scss written atomically
+2026-11-30T11:48:06.507Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01LGSS8bwcFb3ATaZHGWPhit outcome=ok durationMs=8
+2026-11-30T11:48:07.025Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01L8mjgBPnn5NxVbidFWcohW permissionDecisionMs=3
+2026-11-30T11:48:07.031Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:48:07.031Z [DEBUG] Writing to temp file: /proc/self/fd/15/summary.ts.tmp.47.400a99221ccb
+2026-11-30T11:48:07.032Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:48:07.035Z [DEBUG] Temp file written successfully, size: 3509 bytes
+2026-11-30T11:48:07.035Z [DEBUG] Renaming /proc/self/fd/15/summary.ts.tmp.47.400a99221ccb to /proc/self/fd/15/summary.ts
+2026-11-30T11:48:07.035Z [DEBUG] File /proc/self/fd/15/summary.ts written atomically
+2026-11-30T11:48:07.035Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01L8mjgBPnn5NxVbidFWcohW outcome=ok durationMs=11
+2026-11-30T11:48:08.440Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_014f5z3pG8LNijAz3wUEf6Ab permissionDecisionMs=3
+2026-11-30T11:48:08.445Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:48:08.445Z [DEBUG] Writing to temp file: /proc/self/fd/15/auditorium.ts.tmp.47.2d03cdf78753
+2026-11-30T11:48:08.446Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:48:08.449Z [DEBUG] Temp file written successfully, size: 3933 bytes
+2026-11-30T11:48:08.449Z [DEBUG] Renaming /proc/self/fd/15/auditorium.ts.tmp.47.2d03cdf78753 to /proc/self/fd/15/auditorium.ts
+2026-11-30T11:48:08.450Z [DEBUG] File /proc/self/fd/15/auditorium.ts written atomically
+2026-11-30T11:48:08.450Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_014f5z3pG8LNijAz3wUEf6Ab outcome=ok durationMs=10
+2026-11-30T11:48:08.454Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:48:08.456Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.00e; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:48:08.457Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:08.457Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:08.458Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:08.458Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:48:08.459Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:48:09.049Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:48:09.049Z [DEBUG] [API:timing] first byte after 591ms
+2026-11-30T11:48:11.099Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_011XPQWgwvM9ytvK9atUgzy6 permissionDecisionMs=17
+2026-11-30T11:48:11.105Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:48:14.933Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_011XPQWgwvM9ytvK9atUgzy6 outcome=ok durationMs=3834
+2026-11-30T11:48:14.935Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:48:14.936Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.00e; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:48:14.936Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:14.936Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:14.937Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:14.937Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:48:14.937Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:48:15.463Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:48:15.463Z [DEBUG] [API:timing] first byte after 526ms
+2026-11-30T11:48:20.152Z [INFO] [Stall] tool_dispatch_start tool=Edit toolUseId=toolu_01NEqyLQLW9Q2vjH4ipqQqqd permissionDecisionMs=5
+2026-11-30T11:48:20.156Z [DEBUG] Preserving file permissions: 100644
+2026-11-30T11:48:20.156Z [DEBUG] Writing to temp file: /proc/self/fd/15/07-final-pass.md.tmp.47.35c57c4ec510
+2026-11-30T11:48:20.157Z [DEBUG] Applied original permissions to temp file
+2026-11-30T11:48:20.160Z [DEBUG] Temp file written successfully, size: 396 bytes
+2026-11-30T11:48:20.160Z [DEBUG] Renaming /proc/self/fd/15/07-final-pass.md.tmp.47.35c57c4ec510 to /proc/self/fd/15/07-final-pass.md
+2026-11-30T11:48:20.160Z [DEBUG] File /proc/self/fd/15/07-final-pass.md written atomically
+2026-11-30T11:48:20.161Z [INFO] [Stall] tool_dispatch_end tool=Edit toolUseId=toolu_01NEqyLQLW9Q2vjH4ipqQqqd outcome=ok durationMs=9
+2026-11-30T11:48:20.420Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01BFRAUU4ibDyuNnxBaoSDHE permissionDecisionMs=3
+2026-11-30T11:48:20.427Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:48:20.437Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01BFRAUU4ibDyuNnxBaoSDHE outcome=ok durationMs=18
+2026-11-30T11:48:20.440Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:48:20.442Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.00e; cc_entrypoint=sdk-cli; cc_is_subagent=true;
+2026-11-30T11:48:20.442Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:20.443Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:20.443Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:20.444Z [DEBUG] [API:timing] dispatching to firstParty model=claude-haiku-5-5
+2026-11-30T11:48:20.444Z [DEBUG] [API REQUEST] /v1/messages source=agent:builtin:general-purpose
+2026-11-30T11:48:21.052Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:48:21.052Z [DEBUG] [API:timing] first byte after 608ms
+2026-11-30T11:48:23.330Z [INFO] [Stall] agent_completion agentId=ac6b8facbb1eb2cba agentType=general-purpose exitPath=completed durationMs=139550 turns=10 finalStopReason=end_turn lastChunkAgeMs=3 lastToolUseId=toolu_01BFRAUU4ibDyuNnxBaoSDHE lastToolResultSeen=toolu_01BFRAUU4ibDyuNnxBaoSDHE
+2026-11-30T11:48:23.334Z [INFO] [Stall] tool_dispatch_end tool=Agent toolUseId=toolu_019jRVaL5h1ete28GY7UcaRh outcome=ok durationMs=139557
+2026-11-30T11:48:23.350Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:48:23.350Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:48:23.350Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:48:23.350Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:48:23.352Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:48:23.355Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:48:23.355Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:23.356Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:23.356Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:23.356Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:48:23.357Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:48:23.969Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:48:23.969Z [DEBUG] [API:timing] first byte after 613ms
+2026-11-30T11:48:25.640Z [INFO] [Stall] tool_dispatch_start tool=Bash toolUseId=toolu_01LFHLUgGzFdQUgAi9ejPmCg permissionDecisionMs=12
+2026-11-30T11:48:25.648Z [DEBUG] Spawning shell without login (-l flag skipped)
+2026-11-30T11:48:28.410Z [INFO] [Stall] tool_dispatch_end tool=Bash toolUseId=toolu_01LFHLUgGzFdQUgAi9ejPmCg outcome=ok durationMs=2770
+2026-11-30T11:48:28.411Z [DEBUG] LSP Diagnostics: getLSPDiagnosticAttachments called
+2026-11-30T11:48:28.411Z [DEBUG] LSP Diagnostics: Checking registry - 0 pending
+2026-11-30T11:48:28.411Z [DEBUG] Hooks: Found 0 total hooks in registry
+2026-11-30T11:48:28.411Z [DEBUG] Hooks: checkForNewResponses returning 0 responses
+2026-11-30T11:48:28.412Z [DEBUG] autocompact: tokens=[REDACTED] level=ok effectiveWindow=180000
+2026-11-30T11:48:28.413Z [DEBUG] attribution header x-anthropic-billing-header: cc_version=2.1.278.d2f; cc_entrypoint=sdk-cli;
+2026-11-30T11:48:28.413Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:28.414Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:28.414Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:28.414Z [DEBUG] [API:timing] dispatching to firstParty model=claude-sonnet-5-5
+2026-11-30T11:48:28.415Z [DEBUG] [API REQUEST] /v1/messages source=sdk
+2026-11-30T11:48:32.357Z [DEBUG] Stream started - received first chunk
+2026-11-30T11:48:32.357Z [DEBUG] [API:timing] first byte after 3943ms
+2026-11-30T11:48:32.379Z [DEBUG] [engine] turn 1 end (turns=20 usage in=182 out=165724 cost=$9.2531 api=705695ms stop=end_turn resultLen=1227)
+2026-11-30T11:48:32.379Z [DEBUG] Fast mode unavailable: Fast mode is not available in the Agent SDK
+2026-11-30T11:48:32.398Z [DEBUG] [uds-messaging] Shutting down
+2026-11-30T11:48:32.401Z [DEBUG] LSP server manager shut down successfully
+2026-11-30T11:48:32.402Z [DEBUG] Cleaned up session snapshot: /capture/claude-config/shell-snapshots/snapshot-bash-1796038557013-ps95hf.sh
