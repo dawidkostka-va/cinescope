@@ -1,0 +1,51 @@
+.page {
+  max-width: 900px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.day-picker {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.picker {
+  width: 190px;
+  margin-left: 8px;
+}
+
+.message {
+  font-size: 18px;
+}
+
+.movie-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.movie-card {
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 16px;
+
+  h2 {
+    margin: 0 0 8px;
+  }
+}
+
+.meta {
+  display: flex;
+  gap: 16px;
+  margin: 0 0 12px;
+  color: #555;
+}
+
+.screenings {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}

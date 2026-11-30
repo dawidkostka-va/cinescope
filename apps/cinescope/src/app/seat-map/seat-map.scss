@@ -1,0 +1,140 @@
+$seat: 34px;
+$gap: 2px;
+$slot: $seat + 2 * $gap;
+
+.page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 16px 24px 32px;
+  text-align: center;
+
+  h1 {
+    margin: 8px 0 4px;
+  }
+
+  h2 {
+    margin: 0 0 16px;
+    font-weight: 400;
+  }
+}
+
+.auditorium {
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.limit {
+  text-align: center;
+  margin: 0 0 12px;
+}
+
+.screen {
+  background: #424242;
+  color: #fff;
+  letter-spacing: 6px;
+  padding: 8px 0;
+  border-radius: 4px;
+  margin-bottom: 16px;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  margin: 3px 0;
+}
+
+.row-label {
+  display: inline-block;
+  width: 32px;
+  text-align: center;
+  font-weight: 500;
+}
+
+.entrance {
+  display: inline-block;
+  width: 4 * $slot;
+  flex: none;
+}
+
+.aisle {
+  display: inline-block;
+  width: 2 * $slot;
+  flex: none;
+}
+
+.seat,
+.couch {
+  box-sizing: border-box;
+  flex: none;
+  height: $seat;
+  margin: 0 $gap;
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  font: inherit;
+  font-size: 13px;
+  color: #fff;
+  cursor: pointer;
+}
+
+.seat {
+  width: $seat;
+}
+
+.couch {
+  width: 2 * $seat + 2 * $gap;
+  border-radius: 12px;
+}
+
+.available,
+.swatch.available {
+  background-color: #2e7d32;
+}
+
+.selected,
+.swatch.selected {
+  background-color: #f9a825;
+  color: #000;
+}
+
+.unavailable,
+.swatch.unavailable {
+  background-color: #c62828;
+  cursor: default;
+}
+
+.accessible,
+.swatch.accessible {
+  background-color: #1565c0;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin-top: 16px;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.swatch {
+  display: inline-block;
+  width: 18px;
+  height: 18px;
+  border-radius: 4px;
+}
+
+.selection {
+  margin: 20px 0;
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}

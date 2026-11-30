@@ -1,0 +1,78 @@
+@if (screening(); as s) {
+  <main class="page">
+    <h1 data-testid="seat-map-title">Choose your seats</h1>
+    <h2 data-testid="seat-map-subtitle">{{ subtitle() }}</h2>
+
+    <div class="auditorium">
+      <p class="limit" data-testid="seat-limit-info">You can reserve up to 10 seats per reservation</p>
+      <div class="screen" data-testid="screen-indicator">SCREEN</div>
+
+      <div class="seat-map" data-testid="seat-map">
+        @for (row of rows; track row.row) {
+          <div class="seat-row" data-testid="seat-row" [attr.data-row]="row.row">
+            <span class="row-label" data-testid="row-label-left" [attr.data-row]="row.row">{{ row.row }}</span>
+
+            @for (part of row.parts; track $index) {
+              @switch (part.kind) {
+                @case ('entrance') {
+                  <span class="entrance"></span>
+                }
+                @case ('aisle') {
+                  <span class="aisle" data-testid="aisle" [attr.data-row]="row.row"></span>
+                }
+                @case ('cell') {
+                  @if (part.cell.row === 15) {
+                    <button
+                      type="button"
+                      class="couch"
+                      [class]="stateOf(part.cell)"
+                      data-testid="couch"
+                      [attr.data-row]="part.cell.row"
+                      [attr.data-column-start]="part.cell.colStart"
+                      [attr.data-column-end]="part.cell.colEnd"
+                      [attr.data-state]="stateOf(part.cell)"
+                      (click)="toggle(part.cell)"
+                    >{{ part.cell.colStart }}-{{ part.cell.colEnd }}</button>
+                  } @else {
+                    <button
+                      type="button"
+                      class="seat"
+                      [class]="stateOf(part.cell)"
+                      data-testid="seat"
+                      [attr.data-row]="part.cell.row"
+                      [attr.data-column]="part.cell.colStart"
+                      [attr.data-state]="stateOf(part.cell)"
+                      (click)="toggle(part.cell)"
+                    >{{ part.cell.colStart }}</button>
+                  }
+                }
+              }
+            }
+
+            <span class="row-label" data-testid="row-label-right" [attr.data-row]="row.row">{{ row.row }}</span>
+          </div>
+        }
+      </div>
+
+      <div class="legend" data-testid="legend">
+        @for (item of legend; track item.state) {
+          <span class="legend-item" data-testid="legend-item" [attr.data-state]="item.state">
+            <span class="swatch" [class]="item.state"></span>{{ item.label }}
+          </span>
+        }
+      </div>
+    </div>
+
+    <section class="selection" data-testid="selected-seats">
+      <div data-testid="selected-seats-count">Selected seats: {{ count() }}</div>
+      @for (line of selectionLines(); track line.row) {
+        <div data-testid="selected-seats-row" [attr.data-row]="line.row">{{ line.text }}</div>
+      }
+    </section>
+
+    <div class="actions">
+      <button matButton="outlined" type="button" data-testid="cancel-button" (click)="cancel()">Cancel</button>
+      <button matButton="filled" type="button" data-testid="continue-button" (click)="next()">Continue</button>
+    </div>
+  </main>
+}
