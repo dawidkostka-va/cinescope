@@ -1,0 +1,77 @@
+.summary-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 28px;
+  text-align: center;
+}
+
+.summary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.summary-item {
+  display: grid;
+  grid-template-columns: 1fr auto auto auto auto;
+  grid-template-areas:
+    'title title title title remove'
+    'datetime row seat price remove';
+  align-items: center;
+  gap: 4px 16px;
+  padding: 12px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+
+  &__title {
+    grid-area: title;
+    font-weight: 500;
+  }
+
+  &__datetime {
+    grid-area: datetime;
+    color: #555;
+  }
+
+  &__row {
+    grid-area: row;
+  }
+
+  &__seat {
+    grid-area: seat;
+  }
+
+  &__price {
+    grid-area: price;
+    font-weight: 500;
+  }
+
+  button {
+    grid-area: remove;
+  }
+}
+
+.summary-total {
+  margin: 0;
+  text-align: right;
+  font-size: 18px;
+  font-weight: 500;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+}

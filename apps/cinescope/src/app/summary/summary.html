@@ -1,0 +1,34 @@
+<main class="summary-page">
+  @if (loaded(); as current) {
+  <h1 class="page-title" data-testid="summary-title">Your tickets</h1>
+
+  <ul class="summary-list" data-testid="summary-list">
+    @for (item of items(); track item.key) {
+    <li class="summary-item" data-testid="summary-item">
+      <!-- prettier-ignore -->
+      <span class="summary-item__title" data-testid="summary-item-title">{{ current.movie.title }}</span>
+      <!-- prettier-ignore -->
+      <span class="summary-item__datetime" data-testid="summary-item-datetime">{{ current.screening.date }} {{ current.screening.time }}</span>
+      <!-- prettier-ignore -->
+      <span class="summary-item__row" data-testid="summary-item-row">{{ item.row }}</span>
+      <!-- prettier-ignore -->
+      <span class="summary-item__seat" data-testid="summary-item-seat">{{ item.seat }}</span>
+      <!-- prettier-ignore -->
+      <span class="summary-item__price" data-testid="summary-item-price">{{ item.priceLabel }}</span>
+      <!-- prettier-ignore -->
+      <button mat-stroked-button type="button" data-testid="summary-item-remove-button" (click)="remove(item)">Remove</button>
+    </li>
+    }
+  </ul>
+
+  <!-- prettier-ignore -->
+  <p class="summary-total" data-testid="summary-total">{{ total() }}</p>
+
+  <div class="actions">
+    <!-- prettier-ignore -->
+    <button mat-stroked-button type="button" data-testid="back-button" (click)="back()">Back</button>
+    <!-- prettier-ignore -->
+    <button mat-flat-button type="button" data-testid="confirm-button" (click)="confirm()">Confirm</button>
+  </div>
+  }
+</main>

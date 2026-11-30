@@ -1,0 +1,19 @@
+.confirmation-page {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  text-align: center;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 28px;
+}
+
+.confirmation-message {
+  margin: 0;
+}

@@ -1,0 +1,57 @@
+<main class="seat-selection-page">
+  @if (rows(); as auditorium) {
+  <h1 class="page-title" data-testid="seat-map-title">Choose your seats</h1>
+  <!-- prettier-ignore -->
+  <p class="show-date" data-testid="seat-map-subtitle">Show Date: {{ showDate() }}</p>
+  <!-- prettier-ignore -->
+  <p class="seat-limit" data-testid="seat-limit-info">You can reserve up to 10 seats per reservation</p>
+
+  <div class="auditorium">
+    <div class="screen" data-testid="screen-indicator">SCREEN</div>
+    <div class="seat-map" data-testid="seat-map">
+      @for (row of auditorium; track row.number) {
+      <div class="seat-row" data-testid="seat-row" [attr.data-row]="row.number">
+        <!-- prettier-ignore -->
+        <span class="row-label row-label--left" data-testid="row-label-left" [attr.data-row]="row.number">{{ row.number }}</span>
+        <!-- prettier-ignore -->
+        <span class="aisle aisle--left" data-testid="aisle" [attr.data-row]="row.number" aria-hidden="true"></span>
+        <!-- prettier-ignore -->
+        <span class="aisle aisle--right" data-testid="aisle" [attr.data-row]="row.number" aria-hidden="true"></span>
+        @for (unit of row.units; track unit.columnStart) { @if (unit.couch) {
+        <!-- prettier-ignore -->
+        <button type="button" class="couch" data-testid="couch" [attr.data-row]="unit.row" [attr.data-column-start]="unit.columnStart" [attr.data-column-end]="unit.columnEnd" [attr.data-state]="stateOf(unit)" [style.grid-column]="unit.gridColumn" (click)="onUnitClick(unit)">{{ unit.columnStart }}-{{ unit.columnEnd }}</button>
+        } @else {
+        <!-- prettier-ignore -->
+        <button type="button" class="seat" data-testid="seat" [attr.data-row]="unit.row" [attr.data-column]="unit.columnStart" [attr.data-state]="stateOf(unit)" [style.grid-column]="unit.gridColumn" (click)="onUnitClick(unit)">{{ unit.columnStart }}</button>
+        } }
+        <!-- prettier-ignore -->
+        <span class="row-label row-label--right" data-testid="row-label-right" [attr.data-row]="row.number">{{ row.number }}</span>
+      </div>
+      }
+    </div>
+  </div>
+
+  <ul class="legend" data-testid="legend">
+    @for (item of legendItems; track item.state) {
+    <!-- prettier-ignore -->
+    <li class="legend-item" data-testid="legend-item" [attr.data-state]="item.state"><span class="swatch" aria-hidden="true"></span>{{ item.label }}</li>
+    }
+  </ul>
+
+  <section class="selected-seats" data-testid="selected-seats">
+    <!-- prettier-ignore -->
+    <p class="selected-seats__count" data-testid="selected-seats-count">Selected seats: {{ selectedCount() }}</p>
+    @for (line of selectionLines(); track line.row) {
+    <!-- prettier-ignore -->
+    <p class="selected-seats__row" data-testid="selected-seats-row" [attr.data-row]="line.row">Row {{ line.row }}: {{ line.seats }}</p>
+    }
+  </section>
+
+  <div class="actions">
+    <!-- prettier-ignore -->
+    <button mat-stroked-button type="button" data-testid="cancel-button" (click)="cancel()">Cancel</button>
+    <!-- prettier-ignore -->
+    <button mat-flat-button type="button" data-testid="continue-button" [disabled]="selectedCount() === 0" (click)="openSummary()">Continue</button>
+  </div>
+  }
+</main>

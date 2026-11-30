@@ -1,0 +1,212 @@
+$seat-size: 32px;
+$seat-gap: 4px;
+$label-width: 28px;
+
+$color-available: #2e7d32;
+$color-selected: #f9a825;
+$color-unavailable: #c62828;
+$color-accessible: #1565c0;
+
+.seat-selection-page {
+  max-width: 1280px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.page-title {
+  margin: 0;
+  font-size: 28px;
+}
+
+.show-date,
+.seat-limit {
+  margin: 0;
+  color: #555;
+}
+
+.auditorium {
+  display: inline-flex;
+  flex-direction: column;
+  gap: 16px;
+  margin-top: 8px;
+}
+
+.screen {
+  width: 100%;
+  padding: 6px 0;
+  border-radius: 4px;
+  background: #e0e0e0;
+  text-align: center;
+  font-weight: 500;
+  letter-spacing: 4px;
+  color: #444;
+}
+
+.seat-map {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+// Track layout: row label | cols 1–4 | aisle | cols 5–20 | aisle | cols 21–24 | row label.
+// Cols 1–4 are left empty in rows 1–10, which is the entrance.
+.seat-row {
+  display: grid;
+  grid-template-columns:
+    $label-width
+    repeat(4, $seat-size)
+    calc(2 * #{$seat-size})
+    repeat(16, $seat-size)
+    calc(2 * #{$seat-size})
+    repeat(4, $seat-size)
+    $label-width;
+  column-gap: $seat-gap;
+  align-items: center;
+}
+
+.row-label {
+  text-align: center;
+  font-size: 13px;
+  color: #555;
+
+  &--left {
+    grid-column: 1;
+  }
+
+  &--right {
+    grid-column: 28;
+  }
+}
+
+.aisle {
+  height: $seat-size;
+
+  &--left {
+    grid-column: 6;
+  }
+
+  &--right {
+    grid-column: 23;
+  }
+}
+
+.seat,
+.couch {
+  height: $seat-size;
+  padding: 0;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font-size: 11px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.seat {
+  width: $seat-size;
+
+  &[data-state='available'] {
+    background-color: $color-available;
+  }
+
+  &[data-state='unavailable'] {
+    background-color: $color-unavailable;
+    cursor: not-allowed;
+  }
+
+  &[data-state='accessible'] {
+    background-color: $color-accessible;
+  }
+
+  &[data-state='selected'] {
+    background-color: $color-selected;
+    color: #212121;
+  }
+}
+
+.couch {
+  // Two seats and the gap between them.
+  width: 100%;
+
+  &[data-state='available'] {
+    background-color: $color-available;
+  }
+
+  &[data-state='unavailable'] {
+    background-color: $color-unavailable;
+    cursor: not-allowed;
+  }
+
+  &[data-state='selected'] {
+    background-color: $color-selected;
+    color: #212121;
+  }
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  color: #333;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.legend-item[data-state='available'] .swatch {
+  background-color: $color-available;
+}
+
+.legend-item[data-state='selected'] .swatch {
+  background-color: $color-selected;
+}
+
+.legend-item[data-state='unavailable'] .swatch {
+  background-color: $color-unavailable;
+}
+
+.legend-item[data-state='accessible'] .swatch {
+  background-color: $color-accessible;
+}
+
+.selected-seats {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+
+  p {
+    margin: 0;
+  }
+
+  &__count {
+    font-weight: 500;
+  }
+
+  &__row {
+    color: #555;
+  }
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+}

@@ -1,0 +1,87 @@
+<main class="checkout-page">
+  <!-- prettier-ignore -->
+  <h1 class="page-title" data-testid="checkout-title">Your details</h1>
+
+  <div class="checkout-form" [formGroup]="form">
+    <div class="field">
+      <mat-form-field>
+        <!-- prettier-ignore -->
+        <mat-label data-testid="first-name-label">First name *</mat-label>
+        <!-- prettier-ignore -->
+        <input matInput formControlName="firstName" data-testid="first-name-input" (blur)="left('firstName')" />
+      </mat-form-field>
+      @if (messages().firstName; as message) {
+      <!-- prettier-ignore -->
+      <p class="field-error" data-testid="first-name-error">{{ message }}</p>
+      }
+    </div>
+
+    <div class="field">
+      <mat-form-field>
+        <!-- prettier-ignore -->
+        <mat-label data-testid="last-name-label">Last name *</mat-label>
+        <!-- prettier-ignore -->
+        <input matInput formControlName="lastName" data-testid="last-name-input" (blur)="left('lastName')" />
+      </mat-form-field>
+      @if (messages().lastName; as message) {
+      <!-- prettier-ignore -->
+      <p class="field-error" data-testid="last-name-error">{{ message }}</p>
+      }
+    </div>
+
+    <div class="field">
+      <mat-form-field>
+        <!-- prettier-ignore -->
+        <mat-label data-testid="email-label">Email *</mat-label>
+        <!-- prettier-ignore -->
+        <input matInput formControlName="email" data-testid="email-input" (blur)="left('email')" />
+      </mat-form-field>
+      @if (messages().email; as message) {
+      <!-- prettier-ignore -->
+      <p class="field-error" data-testid="email-error">{{ message }}</p>
+      }
+    </div>
+
+    <div class="field">
+      <mat-form-field>
+        <!-- prettier-ignore -->
+        <mat-label data-testid="confirm-email-label">Confirm email *</mat-label>
+        <!-- prettier-ignore -->
+        <input matInput formControlName="confirmEmail" data-testid="confirm-email-input" (blur)="left('confirmEmail')" />
+      </mat-form-field>
+      @if (messages().confirmEmail; as message) {
+      <!-- prettier-ignore -->
+      <p class="field-error" data-testid="confirm-email-error">{{ message }}</p>
+      }
+    </div>
+
+    <div class="field">
+      <mat-form-field>
+        <!-- prettier-ignore -->
+        <mat-label data-testid="phone-label">Phone number</mat-label>
+        <!-- prettier-ignore -->
+        <input matInput formControlName="phone" data-testid="phone-input" (blur)="left('phone')" />
+      </mat-form-field>
+      @if (messages().phone; as message) {
+      <!-- prettier-ignore -->
+      <p class="field-error" data-testid="phone-error">{{ message }}</p>
+      }
+    </div>
+
+    <div class="field">
+      <!-- prettier-ignore -->
+      <mat-checkbox formControlName="terms" data-testid="terms-checkbox" (change)="left('terms')"><span data-testid="terms-label">I accept the terms and conditions *</span></mat-checkbox>
+      @if (messages().terms; as message) {
+      <!-- prettier-ignore -->
+      <p class="field-error" data-testid="terms-error">{{ message }}</p>
+      }
+    </div>
+  </div>
+
+  <div class="actions">
+    <!-- prettier-ignore -->
+    <button mat-stroked-button type="button" data-testid="checkout-back-button" (click)="back()">Back</button>
+    <!-- prettier-ignore -->
+    <button mat-flat-button type="button" data-testid="pay-button" [disabled]="submitting()" (click)="pay()">{{ payLabel() }}</button>
+  </div>
+</main>
