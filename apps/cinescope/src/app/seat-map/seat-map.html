@@ -1,0 +1,50 @@
+@if (details.hasValue()) {
+  <h1 data-testid="seat-map-title">Choose your seats</h1>
+  <p data-testid="seat-map-subtitle">Show Date: {{ showDate() }}</p>
+  <p class="seat-limit"><span data-testid="seat-limit-info">You can reserve up to 10 seats per reservation</span></p>
+
+  <div class="screen" data-testid="screen-indicator">SCREEN</div>
+
+  <div class="seat-map" data-testid="seat-map">
+    @for (auditoriumRow of rows(); track auditoriumRow.row) {
+      <div class="seat-row" data-testid="seat-row" [attr.data-row]="auditoriumRow.row">
+        <span class="row-label" data-testid="row-label-left" [attr.data-row]="auditoriumRow.row">{{ auditoriumRow.row }}</span>
+        @for (cell of auditoriumRow.cells; track $index) {
+          @switch (cell.kind) {
+            @case ('seat') {
+              <button type="button" class="seat" data-testid="seat" [attr.data-row]="auditoriumRow.row" [attr.data-column]="cell.column" [attr.data-state]="cell.state" (click)="onCellClick(auditoriumRow.row, cell)">{{ cell.column }}</button>
+            }
+            @case ('couch') {
+              <button type="button" class="couch" data-testid="couch" [attr.data-row]="auditoriumRow.row" [attr.data-column-start]="cell.column" [attr.data-column-end]="cell.columnEnd" [attr.data-state]="cell.state" (click)="onCellClick(auditoriumRow.row, cell)">{{ cell.column }}-{{ cell.columnEnd }}</button>
+            }
+            @case ('aisle') {
+              <span class="aisle" data-testid="aisle" [attr.data-row]="auditoriumRow.row"></span>
+            }
+            @default {
+              <span class="entrance"></span>
+            }
+          }
+        }
+        <span class="row-label" data-testid="row-label-right" [attr.data-row]="auditoriumRow.row">{{ auditoriumRow.row }}</span>
+      </div>
+    }
+  </div>
+
+  <ul class="legend" data-testid="legend">
+    @for (item of legend; track item.state) {
+      <li class="legend-item" data-testid="legend-item" [attr.data-state]="item.state"><span class="swatch" [attr.data-state]="item.state"></span>{{ item.label }}</li>
+    }
+  </ul>
+
+  <section class="selected-seats" data-testid="selected-seats">
+    <p data-testid="selected-seats-count">Selected seats: {{ selection().count }}</p>
+    @for (line of selection().lines; track line.row) {
+      <p><span data-testid="selected-seats-row" [attr.data-row]="line.row">Row {{ line.row }}: {{ line.seats }}</span></p>
+    }
+  </section>
+
+  <div class="actions">
+    <button mat-stroked-button data-testid="cancel-button" (click)="cancel()">Cancel</button>
+    <button mat-flat-button data-testid="continue-button" [disabled]="selection().count === 0" (click)="continue()">Continue</button>
+  </div>
+}

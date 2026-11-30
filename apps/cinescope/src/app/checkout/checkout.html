@@ -1,0 +1,67 @@
+<h1 data-testid="checkout-title">Your details</h1>
+
+<div class="fields" [formGroup]="form">
+  <mat-form-field hideRequiredMarker>
+    <mat-label data-testid="first-name-label">First name *</mat-label>
+    <input matInput data-testid="first-name-input" formControlName="firstName" />
+    @if (message('firstName'); as text) {
+    <mat-error data-testid="first-name-error">{{ text }}</mat-error>
+    }
+  </mat-form-field>
+
+  <mat-form-field hideRequiredMarker>
+    <mat-label data-testid="last-name-label">Last name *</mat-label>
+    <input matInput data-testid="last-name-input" formControlName="lastName" />
+    @if (message('lastName'); as text) {
+    <mat-error data-testid="last-name-error">{{ text }}</mat-error>
+    }
+  </mat-form-field>
+
+  <mat-form-field hideRequiredMarker>
+    <mat-label data-testid="email-label">Email *</mat-label>
+    <input matInput data-testid="email-input" formControlName="email" />
+    @if (message('email'); as text) {
+    <mat-error data-testid="email-error">{{ text }}</mat-error>
+    }
+  </mat-form-field>
+
+  <mat-form-field hideRequiredMarker>
+    <mat-label data-testid="confirm-email-label">Confirm email *</mat-label>
+    <input matInput data-testid="confirm-email-input" formControlName="confirmEmail" />
+    @if (message('confirmEmail'); as text) {
+    <mat-error data-testid="confirm-email-error">{{ text }}</mat-error>
+    }
+  </mat-form-field>
+
+  <mat-form-field>
+    <mat-label data-testid="phone-label">Phone number</mat-label>
+    <input matInput data-testid="phone-input" formControlName="phone" />
+    @if (message('phone'); as text) {
+    <mat-error data-testid="phone-error">{{ text }}</mat-error>
+    }
+  </mat-form-field>
+
+  <div class="terms">
+    <mat-checkbox data-testid="terms-checkbox" formControlName="terms" (change)="termsToggled()">
+      <span data-testid="terms-label">I accept the terms and conditions *</span>
+    </mat-checkbox>
+    @if (message('terms'); as text) {
+    <p class="terms-error" data-testid="terms-error">{{ text }}</p>
+    }
+  </div>
+</div>
+
+<div class="actions">
+  <button mat-stroked-button type="button" data-testid="checkout-back-button" (click)="back()">
+    Back
+  </button>
+  <button
+    mat-flat-button
+    type="button"
+    data-testid="pay-button"
+    [disabled]="paying()"
+    (click)="pay()"
+  >
+    @if (paying()) { Processing… } @else { Pay {{ total() }} }
+  </button>
+</div>

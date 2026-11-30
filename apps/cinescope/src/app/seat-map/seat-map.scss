@@ -1,0 +1,165 @@
+:host {
+  --seat: 36px;
+
+  display: block;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px 16px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 8px;
+  font-size: 28px;
+}
+
+p {
+  margin: 0;
+}
+
+.seat-limit {
+  margin: 8px 0 24px;
+  color: #555;
+}
+
+.screen {
+  max-width: 100%;
+  width: 720px;
+  margin: 0 auto 24px;
+  padding: 6px 0;
+  border-radius: 0 0 24px 24px;
+  background: #e0e0e0;
+  font-size: 14px;
+  letter-spacing: 0.3em;
+}
+
+.seat-map {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  overflow-x: auto;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.row-label {
+  flex: 0 0 var(--seat);
+  width: var(--seat);
+  color: #555;
+  font-size: 13px;
+}
+
+// Colour of each seat state; seats, couches and legend swatches all share them.
+// Hovering or focusing a seat does not change its background.
+$state-colours: (
+  'available': #2e7d32,
+  'selected': #f9a825,
+  'unavailable': #c62828,
+  'accessible': #1565c0,
+);
+
+// Widths include the 2px margin on each side, so every seat occupies exactly one column slot.
+.seat,
+.couch {
+  display: inline-flex;
+  flex: 0 0 auto;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  height: 28px;
+  margin: 0 2px;
+  padding: 0;
+  border: 0;
+  color: #fff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+
+  &[data-state='available'],
+  &[data-state='accessible'] {
+    cursor: pointer;
+  }
+
+  &[data-state='unavailable'] {
+    cursor: not-allowed;
+  }
+
+  &[data-state='selected'] {
+    color: #212121;
+  }
+}
+
+.seat,
+.couch,
+.swatch {
+  @each $state, $colour in $state-colours {
+    &[data-state='#{$state}'] {
+      background: $colour;
+    }
+  }
+}
+
+.seat {
+  width: calc(var(--seat) - 4px);
+  border-radius: 6px;
+}
+
+.couch {
+  width: calc(2 * var(--seat) - 4px);
+  border-radius: 12px 12px 4px 4px;
+}
+
+.aisle {
+  flex: 0 0 auto;
+  width: calc(2 * var(--seat));
+}
+
+.entrance {
+  flex: 0 0 auto;
+  width: calc(4 * var(--seat));
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+}
+
+.legend-item {
+  display: inline-flex;
+  align-items: center;
+}
+
+.swatch {
+  display: inline-block;
+  width: 14px;
+  height: 14px;
+  margin-right: 6px;
+  border-radius: 3px;
+}
+
+.selected-seats {
+  margin-top: 24px;
+  font-size: 14px;
+
+  p + p {
+    margin-top: 4px;
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}
