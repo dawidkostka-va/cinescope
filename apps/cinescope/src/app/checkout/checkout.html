@@ -1,0 +1,100 @@
+<main class="checkout-page">
+  <h1 data-testid="checkout-title">Your details</h1>
+
+  <div class="checkout-form">
+    <mat-form-field subscriptSizing="dynamic">
+      <mat-label data-testid="first-name-label">First name *</mat-label>
+      <input
+        matInput
+        data-testid="first-name-input"
+        [value]="values().firstName"
+        (input)="onText('firstName', $event)"
+        (blur)="touch('firstName')"
+      />
+    </mat-form-field>
+    @let firstNameError = error('firstName');
+    @if (firstNameError) {
+      <p class="field-error" data-testid="first-name-error">{{ firstNameError }}</p>
+    }
+
+    <mat-form-field subscriptSizing="dynamic">
+      <mat-label data-testid="last-name-label">Last name *</mat-label>
+      <input
+        matInput
+        data-testid="last-name-input"
+        [value]="values().lastName"
+        (input)="onText('lastName', $event)"
+        (blur)="touch('lastName')"
+      />
+    </mat-form-field>
+    @let lastNameError = error('lastName');
+    @if (lastNameError) {
+      <p class="field-error" data-testid="last-name-error">{{ lastNameError }}</p>
+    }
+
+    <mat-form-field subscriptSizing="dynamic">
+      <mat-label data-testid="email-label">Email *</mat-label>
+      <input
+        matInput
+        data-testid="email-input"
+        [value]="values().email"
+        (input)="onText('email', $event)"
+        (blur)="touch('email')"
+      />
+    </mat-form-field>
+    @let emailError = error('email');
+    @if (emailError) {
+      <p class="field-error" data-testid="email-error">{{ emailError }}</p>
+    }
+
+    <mat-form-field subscriptSizing="dynamic">
+      <mat-label data-testid="confirm-email-label">Confirm email *</mat-label>
+      <input
+        matInput
+        data-testid="confirm-email-input"
+        [value]="values().confirmEmail"
+        (input)="onText('confirmEmail', $event)"
+        (blur)="touch('confirmEmail')"
+      />
+    </mat-form-field>
+    @let confirmEmailError = error('confirmEmail');
+    @if (confirmEmailError) {
+      <p class="field-error" data-testid="confirm-email-error">{{ confirmEmailError }}</p>
+    }
+
+    <mat-form-field subscriptSizing="dynamic">
+      <mat-label data-testid="phone-label">Phone number</mat-label>
+      <input
+        matInput
+        data-testid="phone-input"
+        [value]="values().phone"
+        (input)="onText('phone', $event)"
+        (blur)="touch('phone')"
+      />
+    </mat-form-field>
+    @let phoneError = error('phone');
+    @if (phoneError) {
+      <p class="field-error" data-testid="phone-error">{{ phoneError }}</p>
+    }
+
+    <mat-checkbox data-testid="terms-checkbox" [checked]="values().terms" (change)="onTerms($event.checked)">
+      <span data-testid="terms-label">I accept the terms and conditions *</span>
+    </mat-checkbox>
+    @let termsError = error('terms');
+    @if (termsError) {
+      <p class="field-error" data-testid="terms-error">{{ termsError }}</p>
+    }
+  </div>
+
+  <div class="checkout-actions">
+    <button mat-stroked-button type="button" data-testid="checkout-back-button" (click)="back()">Back</button>
+    <button
+      mat-flat-button
+      color="primary"
+      type="button"
+      data-testid="pay-button"
+      [disabled]="submitting()"
+      (click)="pay()"
+    >{{ submitting() ? 'Processing…' : payLabel }}</button>
+  </div>
+</main>

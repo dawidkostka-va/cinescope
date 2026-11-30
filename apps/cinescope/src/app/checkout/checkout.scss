@@ -1,0 +1,35 @@
+.checkout-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 24px;
+  box-sizing: border-box;
+
+  h1 {
+    margin: 0;
+    font-size: 28px;
+  }
+}
+
+.checkout-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 420px;
+
+  mat-form-field {
+    width: 100%;
+  }
+}
+
+.field-error {
+  margin: -6px 0 0;
+  color: #b3261e;
+  font-size: 12px;
+}
+
+.checkout-actions {
+  display: flex;
+  gap: 16px;
+}

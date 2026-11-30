@@ -1,0 +1,200 @@
+// Colours of the seat states (section 5.3).
+$available: #2e7d32;
+$selected: #f9a825;
+$unavailable: #c62828;
+$accessible: #1565c0;
+
+.seat-map-page {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.seat-map-header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  text-align: center;
+
+  h1 {
+    margin: 0 0 4px;
+    font-size: 28px;
+  }
+
+  p {
+    margin: 0;
+  }
+}
+
+.auditorium {
+  display: flex;
+  flex-direction: column;
+  width: max-content;
+  gap: 16px;
+}
+
+.screen-indicator {
+  padding: 6px 0;
+  border-radius: 0 0 50% 50% / 0 0 12px 12px;
+  background: #e0e0e0;
+  text-align: center;
+  font-weight: 500;
+  letter-spacing: 0.3em;
+}
+
+// Grid of one row: row label, columns 1–4, aisle, columns 5–20, aisle, columns 21–24, row label.
+// The entrance in rows 1–10 is simply the empty tracks over columns 1–4.
+.seat-map {
+  --seat: 32px;
+  --gap: 4px;
+  --label: 28px;
+  --aisle: calc(var(--seat) * 2 + var(--gap));
+
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.seat-row {
+  display: grid;
+  grid-template-columns:
+    var(--label)
+    repeat(4, var(--seat))
+    var(--aisle)
+    repeat(16, var(--seat))
+    var(--aisle)
+    repeat(4, var(--seat))
+    var(--label);
+  column-gap: var(--gap);
+  align-items: center;
+  height: var(--seat);
+
+  > * {
+    grid-row: 1;
+  }
+}
+
+.row-label {
+  color: #616161;
+  font-size: 14px;
+  text-align: center;
+
+  &--left {
+    grid-column: 1;
+  }
+
+  &--right {
+    grid-column: 28;
+  }
+}
+
+.aisle {
+  &--left {
+    grid-column: 6;
+  }
+
+  &--right {
+    grid-column: 23;
+  }
+}
+
+.seat,
+.couch {
+  box-sizing: border-box;
+  height: var(--seat);
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 6px 6px 4px 4px;
+  color: #ffffff;
+  font: inherit;
+  font-size: 11px;
+  cursor: default;
+
+  &[data-state='available'] {
+    background-color: $available;
+  }
+
+  &[data-state='selected'] {
+    background-color: $selected;
+    color: #212121;
+  }
+
+  &[data-state='unavailable'] {
+    background-color: $unavailable;
+  }
+
+  &[data-state='accessible'] {
+    background-color: $accessible;
+  }
+}
+
+.seat {
+  width: var(--seat);
+}
+
+// A couch spans two seat tracks and the gap between them, so it is wider than two seats side by side.
+.couch {
+  width: 100%;
+  font-weight: 500;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 8px 0 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+
+  li {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .swatch {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+  }
+
+  [data-state='available'] .swatch {
+    background-color: $available;
+  }
+
+  [data-state='selected'] .swatch {
+    background-color: $selected;
+  }
+
+  [data-state='unavailable'] .swatch {
+    background-color: $unavailable;
+  }
+
+  [data-state='accessible'] .swatch {
+    background-color: $accessible;
+  }
+}
+
+.selected-seats {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  font-size: 14px;
+
+  p {
+    margin: 0;
+  }
+}
+
+.seat-map-actions {
+  display: flex;
+  gap: 16px;
+}

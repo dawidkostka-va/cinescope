@@ -1,0 +1,56 @@
+<main class="movie-list-page">
+  <section class="day-picker" data-testid="day-picker">
+    @for (day of days; track day.iso) {
+      @if (isSelected(day.iso)) {
+        <button mat-flat-button color="primary" data-testid="day-button" [attr.data-date]="day.iso" data-selected="true" (click)="selectDay(day.iso)">{{ day.label }}</button>
+      } @else {
+        <button mat-stroked-button data-testid="day-button" [attr.data-date]="day.iso" data-selected="false" (click)="selectDay(day.iso)">{{ day.label }}</button>
+      }
+    }
+    <mat-form-field class="date-field" subscriptSizing="dynamic">
+      <mat-label>Other date</mat-label>
+      <input
+        matInput
+        data-testid="date-picker"
+        [matDatepicker]="picker"
+        [min]="minDate"
+        [value]="pickedDate()"
+        (dateChange)="onDatePicked($event.value)"
+      />
+      <mat-datepicker-toggle matIconSuffix [for]="picker" />
+      <mat-datepicker #picker />
+    </mat-form-field>
+  </section>
+
+  @let current = state();
+  @if (current.status === 'loading') {
+    <div class="status" data-testid="movies-loading">
+      <mat-spinner diameter="32" />
+      <span>Loading…</span>
+    </div>
+  } @else if (current.status === 'error') {
+    <div class="status">
+      <span data-testid="movies-error">Failed to load movies</span>
+      <button mat-flat-button color="primary" data-testid="movies-retry-button" (click)="retry()">Retry</button>
+    </div>
+  } @else if (current.status === 'loaded') {
+    @if (current.cards.length === 0) {
+      <p class="status" data-testid="movies-empty">No screenings on this day</p>
+    }
+    <div class="movie-list" data-testid="movie-list">
+      @for (card of current.cards; track card.movie.id) {
+        <article class="movie-card" data-testid="movie-card" [attr.data-movie-id]="card.movie.id">
+          <h2 data-testid="movie-title">{{ card.movie.title }}</h2>
+          <p data-testid="movie-genre">{{ card.movie.genre }}</p>
+          <p data-testid="movie-runtime">{{ card.movie.runtimeMinutes }} min</p>
+          <p data-testid="movie-format">{{ card.movie.format }}</p>
+          <div class="screenings">
+            @for (screening of card.screenings; track screening.id) {
+              <button mat-stroked-button color="primary" data-testid="screening-button" [attr.data-screening-id]="screening.id" (click)="openScreening(screening.id)">{{ screening.time }}</button>
+            }
+          </div>
+        </article>
+      }
+    </div>
+  }
+</main>
