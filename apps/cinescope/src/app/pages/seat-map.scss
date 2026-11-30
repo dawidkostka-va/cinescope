@@ -1,0 +1,133 @@
+$cell: 36px;
+
+:host {
+  display: block;
+  padding: 24px;
+  text-align: center;
+}
+
+h1 {
+  margin: 0 0 8px;
+}
+
+.subtitle {
+  margin: 0 0 16px;
+}
+
+.map-wrapper {
+  width: fit-content;
+  margin: 0 auto;
+}
+
+.limit {
+  text-align: center;
+  margin: 0 0 12px;
+}
+
+.screen {
+  background: #424242;
+  color: #fff;
+  text-align: center;
+  letter-spacing: 4px;
+  padding: 8px 0;
+  margin-bottom: 16px;
+  border-radius: 4px;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  height: $cell;
+}
+
+.row-label {
+  width: 32px;
+  text-align: center;
+  font-size: 13px;
+  color: #555;
+}
+
+.entrance {
+  width: 4 * $cell;
+  height: $cell;
+}
+
+.aisle {
+  width: 2 * $cell;
+  height: $cell;
+}
+
+.seat,
+.couch {
+  box-sizing: border-box;
+  height: $cell - 4px;
+  margin: 2px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #fff;
+  font-size: 12px;
+  cursor: pointer;
+  user-select: none;
+  flex: none;
+}
+
+.seat {
+  width: $cell - 4px;
+  border-radius: 4px;
+}
+
+.couch {
+  width: 2 * $cell - 4px;
+  border-radius: 12px 12px 4px 4px;
+  border: 2px solid rgba(0, 0, 0, 0.45);
+}
+
+.available {
+  background-color: #2e7d32;
+}
+
+.selected {
+  background-color: #f9a825;
+  color: #000;
+}
+
+.unavailable {
+  background-color: #c62828;
+  cursor: not-allowed;
+}
+
+.accessible {
+  background-color: #1565c0;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 24px 0 16px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.swatch {
+  display: inline-block;
+  width: 20px;
+  height: 20px;
+  border-radius: 4px;
+}
+
+.selected-seats {
+  margin: 0 auto 16px;
+  text-align: center;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}

@@ -1,0 +1,25 @@
+@if (movie(); as m) {
+  <h1 data-testid="summary-title">Your tickets</h1>
+
+  <ul class="list" data-testid="summary-list">
+    @for (row of rows(); track row.item.row + '-' + row.item.start) {
+      <li class="item" data-testid="summary-item">
+        <span class="title" data-testid="summary-item-title">{{ m.title }}</span>
+        <span data-testid="summary-item-datetime">{{ screening()!.date }} {{ screening()!.time }}</span>
+        <span>Row <span data-testid="summary-item-row">{{ row.item.row }}</span></span>
+        <span>Seat <span data-testid="summary-item-seat">{{ row.seat }}</span></span>
+        <span class="price" data-testid="summary-item-price">{{ row.price }}</span>
+        <button matButton="outlined" data-testid="summary-item-remove-button" (click)="remove(row.item)">
+          Remove
+        </button>
+      </li>
+    }
+  </ul>
+
+  <p class="total" data-testid="summary-total">{{ total() }}</p>
+
+  <div class="actions">
+    <button matButton="outlined" data-testid="back-button" (click)="back()">Back</button>
+    <button matButton="filled" data-testid="confirm-button" (click)="confirm()">Confirm</button>
+  </div>
+}

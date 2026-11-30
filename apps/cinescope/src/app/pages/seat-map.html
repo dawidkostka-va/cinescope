@@ -1,0 +1,76 @@
+@if (movie(); as m) {
+  <h1 data-testid="seat-map-title">Choose your seats</h1>
+  <p class="subtitle" data-testid="seat-map-subtitle">{{ subtitle() }}</p>
+
+  <div class="map-wrapper">
+    <p class="limit" data-testid="seat-limit-info">You can reserve up to 10 seats per reservation</p>
+    <div class="screen" data-testid="screen-indicator">SCREEN</div>
+
+    <div class="seat-map" data-testid="seat-map">
+      @for (r of rows(); track r.row) {
+        <div class="seat-row" data-testid="seat-row" [attr.data-row]="r.row">
+          <div class="row-label" data-testid="row-label-left" [attr.data-row]="r.row">{{ r.row }}</div>
+          @for (cell of r.cells; track cell.key) {
+            @switch (cell.kind) {
+              @case ('entrance') {
+                <div class="entrance"></div>
+              }
+              @case ('aisle') {
+                <div class="aisle" data-testid="aisle" [attr.data-row]="r.row"></div>
+              }
+              @case ('seat') {
+                <div
+                  [class]="'seat ' + cell.state"
+                  data-testid="seat"
+                  [attr.data-row]="cell.row"
+                  [attr.data-column]="cell.start"
+                  [attr.data-state]="cell.state"
+                  tabindex="0"
+                  (click)="toggle(cell)"
+                  (keydown.enter)="toggle(cell)"
+                  (keydown.space)="toggle(cell); $event.preventDefault()"
+                >{{ cell.start }}</div>
+              }
+              @case ('couch') {
+                <div
+                  [class]="'couch ' + cell.state"
+                  data-testid="couch"
+                  [attr.data-row]="cell.row"
+                  [attr.data-column-start]="cell.start"
+                  [attr.data-column-end]="cell.end"
+                  [attr.data-state]="cell.state"
+                  tabindex="0"
+                  (click)="toggle(cell)"
+                  (keydown.enter)="toggle(cell)"
+                  (keydown.space)="toggle(cell); $event.preventDefault()"
+                >{{ cell.start }}-{{ cell.end }}</div>
+              }
+            }
+          }
+          <div class="row-label" data-testid="row-label-right" [attr.data-row]="r.row">{{ r.row }}</div>
+        </div>
+      }
+    </div>
+  </div>
+
+  <div class="legend" data-testid="legend">
+    @for (item of legend; track item.state) {
+      <div class="legend-item" data-testid="legend-item" [attr.data-state]="item.state">
+        <span [class]="'swatch ' + item.state"></span>
+        <span>{{ item.label }}</span>
+      </div>
+    }
+  </div>
+
+  <div class="selected-seats" data-testid="selected-seats">
+    <div data-testid="selected-seats-count">Selected seats: {{ count() }}</div>
+    @for (line of selectionLines(); track line.row) {
+      <div data-testid="selected-seats-row" [attr.data-row]="line.row">{{ line.text }}</div>
+    }
+  </div>
+
+  <div class="actions">
+    <button matButton="outlined" data-testid="cancel-button" (click)="cancel()">Cancel</button>
+    <button matButton="filled" data-testid="continue-button" (click)="next()">Continue</button>
+  </div>
+}
