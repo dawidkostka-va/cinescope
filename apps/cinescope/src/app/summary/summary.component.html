@@ -1,0 +1,27 @@
+<main class="summary-page">
+  @if (view(); as page) {
+    <h1 class="summary-title" data-testid="summary-title">Your tickets</h1>
+
+    <ul class="summary-list" data-testid="summary-list">
+      @for (line of lines(); track line.id) {
+        <li class="summary-item" data-testid="summary-item">
+          <div class="summary-details">
+            <span class="summary-item-title" data-testid="summary-item-title">{{ page.title }}</span>
+            <span class="summary-item-datetime" data-testid="summary-item-datetime">{{ page.dateTime }}</span>
+            <span class="summary-item-row" data-testid="summary-item-row">{{ line.row }}</span>
+            <span class="summary-item-seat" data-testid="summary-item-seat">{{ line.seat }}</span>
+            <span class="summary-item-price" data-testid="summary-item-price">{{ line.price }}</span>
+          </div>
+          <button matButton="outlined" type="button" data-testid="summary-item-remove-button" (click)="remove(line.item)">Remove</button>
+        </li>
+      }
+    </ul>
+
+    <p class="summary-total" data-testid="summary-total">Total: {{ total() }}</p>
+
+    <div class="actions">
+      <button matButton="outlined" type="button" data-testid="back-button" (click)="back()">Back</button>
+      <button matButton="filled" type="button" data-testid="confirm-button" (click)="confirm()">Confirm</button>
+    </div>
+  }
+</main>

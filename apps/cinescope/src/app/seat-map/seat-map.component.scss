@@ -1,0 +1,169 @@
+$seat-size: 30px;
+$gap: 4px;
+$state-colours: (
+  'available': #2E7D32,
+  'selected': #F9A825,
+  'unavailable': #C62828,
+  'accessible': #1565C0,
+);
+// Two seats side by side, including the gap between them.
+$pair-size: $seat-size * 2 + $gap;
+
+.seat-page {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.seat-page-header {
+  text-align: center;
+
+  h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+  }
+
+  .show-date {
+    margin: 0;
+    color: #555;
+  }
+}
+
+.seat-limit {
+  margin: 16px 0;
+  text-align: center;
+}
+
+// Shrinks to the width of the rows so that the screen bar matches the seats.
+.auditorium {
+  display: flex;
+  flex-direction: column;
+  width: max-content;
+  margin: 0 auto;
+}
+
+.screen {
+  margin-bottom: 16px;
+  padding: 6px 0;
+  border-radius: 4px;
+  background: #e0e0e0;
+  text-align: center;
+  font-weight: 600;
+  letter-spacing: 6px;
+}
+
+.seat-map {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+// Every row has the same sequence of items and widths, so columns line up across rows.
+.seat-row {
+  display: flex;
+  align-items: center;
+  gap: $gap;
+}
+
+.row-label {
+  flex: none;
+  width: 24px;
+  color: #555;
+  font-size: 13px;
+  text-align: center;
+}
+
+.entrance {
+  flex: none;
+  width: $seat-size * 4 + $gap * 3;
+}
+
+.aisle {
+  flex: none;
+  width: $pair-size;
+}
+
+// Seats are buttons so that they can be reached and activated from the keyboard.
+.seat,
+.couch {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  height: $seat-size;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  box-sizing: border-box;
+  color: #fff;
+  font: inherit;
+  font-size: 11px;
+  font-weight: 600;
+  user-select: none;
+  cursor: pointer;
+
+  &[aria-disabled='true'] {
+    cursor: not-allowed;
+  }
+
+  &[data-state='selected'] {
+    color: #212121;
+  }
+}
+
+.seat {
+  width: $seat-size;
+  border-radius: 6px 6px 3px 3px;
+}
+
+.couch {
+  width: $pair-size;
+  border-radius: 10px 10px 4px 4px;
+}
+
+// Background colour of each state; shared by the seats, couches and legend swatches.
+@each $state, $colour in $state-colours {
+  .seat[data-state='#{$state}'],
+  .couch[data-state='#{$state}'],
+  .legend-item[data-state='#{$state}'] .legend-swatch {
+    background-color: $colour;
+  }
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.legend-swatch {
+  width: 16px;
+  height: 16px;
+  border-radius: 3px;
+}
+
+.selected-seats {
+  margin-top: 24px;
+  text-align: center;
+
+  p {
+    margin: 0 0 4px;
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}

@@ -1,0 +1,55 @@
+.summary-page {
+  max-width: 720px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.summary-title {
+  margin: 0 0 16px;
+  font-size: 28px;
+  text-align: center;
+}
+
+.summary-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.summary-item {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 12px 16px;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+}
+
+.summary-details {
+  display: grid;
+  grid-template-columns: repeat(5, auto);
+  gap: 4px 16px;
+  align-items: baseline;
+}
+
+.summary-item-title {
+  font-weight: 600;
+}
+
+.summary-total {
+  margin: 24px 0 0;
+  font-size: 18px;
+  font-weight: 600;
+  text-align: right;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}

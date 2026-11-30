@@ -1,0 +1,56 @@
+<main class="checkout-page">
+  <h1 class="checkout-title" data-testid="checkout-title">Your details</h1>
+
+  <form class="checkout-form" [formGroup]="form" (ngSubmit)="pay()">
+    <mat-form-field>
+      <mat-label data-testid="first-name-label">First name *</mat-label>
+      <input matInput formControlName="firstName" data-testid="first-name-input" autocomplete="given-name" />
+      <mat-error data-testid="first-name-error">{{ errorOf(form.controls.firstName) }}</mat-error>
+    </mat-form-field>
+
+    <mat-form-field>
+      <mat-label data-testid="last-name-label">Last name *</mat-label>
+      <input matInput formControlName="lastName" data-testid="last-name-input" autocomplete="family-name" />
+      <mat-error data-testid="last-name-error">{{ errorOf(form.controls.lastName) }}</mat-error>
+    </mat-form-field>
+
+    <mat-form-field>
+      <mat-label data-testid="email-label">Email *</mat-label>
+      <input matInput formControlName="email" data-testid="email-input" autocomplete="email" />
+      <mat-error data-testid="email-error">{{ errorOf(form.controls.email) }}</mat-error>
+    </mat-form-field>
+
+    <mat-form-field>
+      <mat-label data-testid="confirm-email-label">Confirm email *</mat-label>
+      <input matInput formControlName="confirmEmail" data-testid="confirm-email-input" autocomplete="email" />
+      <mat-error data-testid="confirm-email-error">{{ errorOf(form.controls.confirmEmail) }}</mat-error>
+    </mat-form-field>
+
+    <mat-form-field>
+      <mat-label data-testid="phone-label">Phone number</mat-label>
+      <input matInput type="tel" formControlName="phone" data-testid="phone-input" autocomplete="tel" />
+      <mat-error data-testid="phone-error">{{ errorOf(form.controls.phone) }}</mat-error>
+    </mat-form-field>
+
+    <div class="terms">
+      <mat-checkbox
+        formControlName="terms"
+        data-testid="terms-checkbox"
+        (change)="termsToggled()"
+      ><span data-testid="terms-label">I accept the terms and conditions *</span></mat-checkbox>
+      @if (form.controls.terms.touched && form.controls.terms.invalid) {
+        <p class="terms-error" data-testid="terms-error">You must accept the terms and conditions</p>
+      }
+    </div>
+
+    <div class="actions">
+      <button matButton="outlined" type="button" data-testid="checkout-back-button" (click)="back()">Back</button>
+      <button
+        matButton="filled"
+        type="submit"
+        data-testid="pay-button"
+        [disabled]="submitting()"
+      >{{ payLabel() }}</button>
+    </div>
+  </form>
+</main>
