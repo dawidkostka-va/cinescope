@@ -1,0 +1,168 @@
+:host {
+  display: block;
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  box-sizing: border-box;
+}
+
+.header {
+  margin-bottom: 24px;
+
+  h1 {
+    margin: 0 0 8px;
+    font: var(--mat-sys-headline-medium);
+  }
+
+  p {
+    margin: 0;
+    color: var(--mat-sys-on-surface-variant);
+  }
+}
+
+// Every cell is 38px wide (a seat is 34px plus 2px margin on each side), so a
+// column lines up at the same horizontal position in every row.
+.auditorium {
+  width: max-content;
+  margin: 0 auto;
+}
+
+.seat-limit {
+  margin: 0 0 16px;
+  text-align: center;
+}
+
+.screen {
+  margin-bottom: 16px;
+  padding: 6px 0;
+  text-align: center;
+  letter-spacing: 0.3em;
+  background-color: var(--mat-sys-surface-container-high);
+  border-radius: 4px;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.row-label {
+  flex: none;
+  width: 32px;
+  text-align: center;
+  color: var(--mat-sys-on-surface-variant);
+}
+
+// 2 cells: 76px wide. Rows 1–10 start with the empty entrance (4 cells).
+.aisle {
+  flex: none;
+  width: 76px;
+}
+
+.entrance {
+  flex: none;
+  width: 152px;
+}
+
+// State colours (section 5.3); the same values paint the legend swatches.
+$available: #2e7d32;
+$selected: #f9a825;
+$unavailable: #c62828;
+$accessible: #1565c0;
+
+.seat,
+.couch {
+  flex: none;
+  box-sizing: border-box;
+  height: 34px;
+  margin: 2px;
+  padding: 0;
+  border: 0;
+  border-radius: 6px;
+  color: #ffffff;
+  font: 12px Roboto, 'Helvetica Neue', sans-serif;
+  cursor: pointer;
+
+  &[data-state='available'] {
+    background-color: $available;
+  }
+
+  &[data-state='selected'] {
+    background-color: $selected;
+    color: #212121;
+  }
+
+  &[data-state='unavailable'] {
+    background-color: $unavailable;
+    cursor: not-allowed;
+  }
+
+  &[data-state='accessible'] {
+    background-color: $accessible;
+  }
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  .swatch {
+    width: 16px;
+    height: 16px;
+    border-radius: 4px;
+  }
+
+  &[data-state='available'] .swatch {
+    background-color: $available;
+  }
+
+  &[data-state='selected'] .swatch {
+    background-color: $selected;
+  }
+
+  &[data-state='unavailable'] .swatch {
+    background-color: $unavailable;
+  }
+
+  &[data-state='accessible'] .swatch {
+    background-color: $accessible;
+  }
+}
+
+.selected-seats {
+  margin-top: 24px;
+  text-align: center;
+
+  p {
+    margin: 0 0 4px;
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}
+
+.seat {
+  width: 34px;
+}
+
+// Two seats wide: 76px outer width.
+.couch {
+  width: 72px;
+  font-weight: 500;
+}
