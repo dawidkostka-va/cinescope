@@ -1,0 +1,126 @@
+:host {
+  --seat-size: 32px;
+  --seat-gap: 4px;
+}
+
+h1,
+h2 {
+  text-align: center;
+  margin: 0 0 8px;
+}
+
+.auditorium {
+  width: fit-content;
+  margin: 16px auto;
+}
+
+.limit {
+  text-align: center;
+}
+
+.screen {
+  background: #424242;
+  color: #fff;
+  text-align: center;
+  padding: 8px;
+  margin: 0 40px 24px;
+  border-radius: 4px;
+  letter-spacing: 4px;
+}
+
+.seat-map {
+  display: flex;
+  flex-direction: column;
+  gap: var(--seat-gap);
+}
+
+.seat-row {
+  display: grid;
+  grid-template-columns: 40px repeat(4, var(--seat-size)) 72px repeat(16, var(--seat-size)) 72px repeat(4, var(--seat-size)) 40px;
+  column-gap: var(--seat-gap);
+  grid-auto-rows: var(--seat-size);
+  align-items: center;
+}
+
+.row-label {
+  text-align: center;
+  grid-row: 1;
+}
+
+.seat,
+.couch,
+.swatch {
+  grid-row: 1;
+  box-sizing: border-box;
+  height: var(--seat-size);
+  border-radius: 4px;
+  color: #fff;
+  font-size: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  user-select: none;
+}
+
+.couch {
+  border-radius: 12px;
+  font-weight: 500;
+}
+
+.aisle {
+  grid-row: 1;
+}
+
+.seat[data-state='available'],
+.couch[data-state='available'],
+.swatch[data-state='available'] {
+  background-color: #2e7d32;
+}
+
+.seat[data-state='selected'],
+.couch[data-state='selected'],
+.swatch[data-state='selected'] {
+  background-color: #f9a825;
+  color: #212121;
+}
+
+.seat[data-state='unavailable'],
+.couch[data-state='unavailable'],
+.swatch[data-state='unavailable'] {
+  background-color: #c62828;
+  cursor: not-allowed;
+}
+
+.seat[data-state='accessible'],
+.couch[data-state='accessible'],
+.swatch[data-state='accessible'] {
+  background-color: #1565c0;
+}
+
+.legend {
+  display: flex;
+  justify-content: center;
+  gap: 24px;
+  margin: 24px 0;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.swatch {
+  width: 20px;
+  height: 20px;
+  cursor: default;
+}
+
+.selected-seats {
+  text-align: center;
+}
+
+.actions {
+  justify-content: center;
+}

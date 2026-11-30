@@ -1,0 +1,19 @@
+.summary-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.summary-item {
+  display: grid;
+  grid-template-columns: 2fr 1.5fr 0.5fr 1fr 1fr auto;
+  align-items: center;
+  gap: 16px;
+  padding: 8px 0;
+  border-bottom: 1px solid #e0e0e0;
+}
+
+.total {
+  font-weight: 500;
+  font-size: 18px;
+}

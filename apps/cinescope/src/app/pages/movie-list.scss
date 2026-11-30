@@ -1,0 +1,35 @@
+.day-picker {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-bottom: 24px;
+}
+
+.date-field {
+  width: 180px;
+}
+
+.movie-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+mat-card-content {
+  display: flex;
+  gap: 24px;
+}
+
+mat-card-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding: 8px 16px 16px;
+}
+
+.message {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
