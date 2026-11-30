@@ -1,0 +1,45 @@
+<h1 class="title" data-testid="checkout-title">Your details</h1>
+
+<form class="details" [formGroup]="form">
+  <mat-form-field subscriptSizing="dynamic">
+    <mat-label data-testid="first-name-label">First name *</mat-label>
+    <input matInput type="text" formControlName="firstName" data-testid="first-name-input" />
+    <mat-error>@if (messageOf(form.controls.firstName); as message) {<span data-testid="first-name-error">{{ message }}</span>}</mat-error>
+  </mat-form-field>
+
+  <mat-form-field subscriptSizing="dynamic">
+    <mat-label data-testid="last-name-label">Last name *</mat-label>
+    <input matInput type="text" formControlName="lastName" data-testid="last-name-input" />
+    <mat-error>@if (messageOf(form.controls.lastName); as message) {<span data-testid="last-name-error">{{ message }}</span>}</mat-error>
+  </mat-form-field>
+
+  <mat-form-field subscriptSizing="dynamic">
+    <mat-label data-testid="email-label">Email *</mat-label>
+    <input matInput type="text" formControlName="email" data-testid="email-input" />
+    <mat-error>@if (messageOf(form.controls.email); as message) {<span data-testid="email-error">{{ message }}</span>}</mat-error>
+  </mat-form-field>
+
+  <mat-form-field subscriptSizing="dynamic">
+    <mat-label data-testid="confirm-email-label">Confirm email *</mat-label>
+    <input matInput type="text" formControlName="confirmEmail" data-testid="confirm-email-input" />
+    <mat-error>@if (messageOf(form.controls.confirmEmail); as message) {<span data-testid="confirm-email-error">{{ message }}</span>}</mat-error>
+  </mat-form-field>
+
+  <mat-form-field subscriptSizing="dynamic">
+    <mat-label data-testid="phone-label">Phone number</mat-label>
+    <input matInput type="text" formControlName="phone" data-testid="phone-input" />
+    <mat-error>@if (messageOf(form.controls.phone); as message) {<span data-testid="phone-error">{{ message }}</span>}</mat-error>
+  </mat-form-field>
+
+  <div class="terms">
+    <mat-checkbox formControlName="terms" data-testid="terms-checkbox" (change)="form.controls.terms.markAsTouched()"><span data-testid="terms-label">I accept the terms and conditions *</span></mat-checkbox>
+    @if (messageOf(form.controls.terms); as message) {
+      <p class="terms-error" data-testid="terms-error">{{ message }}</p>
+    }
+  </div>
+</form>
+
+<div class="actions">
+  <button mat-stroked-button type="button" data-testid="checkout-back-button" (click)="back()">Back</button>
+  <button mat-flat-button type="button" data-testid="pay-button" [disabled]="submitting()" (click)="pay()">@if (submitting()) {Processing…} @else {Pay {{ formatPrice(total) }}}</button>
+</div>

@@ -1,0 +1,172 @@
+// One seat column is 36px wide including its margins, so every block lines up across rows.
+$cell: 36px;
+$seat-gap: 3px;
+
+// Background colour of each state (section 5.3). Used by seats, couches and legend swatches.
+$state-colours: (
+  'available': #2E7D32,
+  'selected': #F9A825,
+  'unavailable': #C62828,
+  'accessible': #1565C0,
+);
+
+:host {
+  display: block;
+  box-sizing: border-box;
+  padding: 24px;
+}
+
+.page-header {
+  text-align: center;
+
+  h1 {
+    margin: 0 0 8px;
+    font-size: 24px;
+    font-weight: 500;
+  }
+
+  p {
+    margin: 0;
+    color: rgba(0, 0, 0, 0.6);
+  }
+}
+
+// Width follows the widest row, so the centred text and the SCREEN bar match the auditorium.
+.auditorium {
+  width: max-content;
+  margin: 0 auto;
+}
+
+.seat-limit {
+  margin: 16px 0;
+  text-align: center;
+}
+
+.screen {
+  margin-bottom: 24px;
+  padding: 6px 0;
+  border-radius: 4px;
+  background: #d0d0d0;
+  text-align: center;
+  font-weight: 500;
+  letter-spacing: 0.2em;
+}
+
+.seat-map {
+  display: flex;
+  flex-direction: column;
+}
+
+.seat-row {
+  display: flex;
+  align-items: center;
+  height: $cell;
+
+  > * {
+    flex: none;
+  }
+}
+
+.row-label {
+  display: block;
+  width: $cell;
+  text-align: center;
+  color: rgba(0, 0, 0, 0.6);
+  font-size: 13px;
+}
+
+.entrance {
+  width: $cell * 4;
+}
+
+.aisle {
+  width: $cell * 2;
+}
+
+.seat,
+.couch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: $cell - 2 * $seat-gap;
+  margin: $seat-gap;
+  box-sizing: border-box;
+  padding: 0;
+  border: 0;
+  border-radius: 6px 6px 3px 3px;
+  color: #fff;
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+
+  @each $state, $colour in $state-colours {
+    &[data-state='#{$state}'] {
+      background-color: $colour;
+    }
+  }
+
+  // Dark text on the yellow of a selected seat keeps the number readable.
+  &[data-state='selected'] {
+    color: rgba(0, 0, 0, 0.87);
+  }
+
+  &[data-state='unavailable'] {
+    cursor: not-allowed;
+  }
+}
+
+.seat {
+  width: $cell - 2 * $seat-gap;
+}
+
+// A couch covers two columns and is drawn as one element.
+.couch {
+  width: $cell * 2 - 2 * $seat-gap;
+  border-radius: 12px 12px 4px 4px;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+
+  .swatch {
+    width: 16px;
+    height: 16px;
+    border-radius: 3px;
+  }
+
+  @each $state, $colour in $state-colours {
+    &[data-state='#{$state}'] > .swatch {
+      background-color: $colour;
+    }
+  }
+}
+
+.selected-seats {
+  margin-top: 24px;
+  text-align: center;
+
+  p {
+    margin: 4px 0;
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}

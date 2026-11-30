@@ -1,0 +1,41 @@
+:host {
+  display: block;
+  box-sizing: border-box;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.title {
+  margin: 0 0 24px;
+  text-align: center;
+  font-size: 24px;
+  font-weight: 500;
+}
+
+.details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+mat-form-field {
+  width: 100%;
+}
+
+.terms {
+  margin-top: 8px;
+}
+
+.terms-error {
+  margin: 4px 0 0;
+  font-size: 12px;
+  color: #b3261e;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}
