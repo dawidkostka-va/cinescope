@@ -1,0 +1,103 @@
+<main class="seat-page">
+  <h1 data-testid="seat-map-title">Choose your seats</h1>
+
+  @if (showDate(); as date) {
+    <p class="show-date" data-testid="seat-map-subtitle">Show Date: {{ date }}</p>
+  }
+
+  <p class="seat-limit" data-testid="seat-limit-info">You can reserve up to 10 seats per reservation</p>
+
+  @if (auditorium(); as rows) {
+    <div class="auditorium">
+      <div class="screen" data-testid="screen-indicator">SCREEN</div>
+
+      <div class="seat-map" data-testid="seat-map">
+        @for (row of rows; track row.number) {
+          <div class="seat-row" data-testid="seat-row" [attr.data-row]="row.number">
+            <span
+              class="row-label"
+              data-testid="row-label-left"
+              [attr.data-row]="row.number"
+              [style.grid-column]="tracks.leftLabel"
+            >{{ row.number }}</span>
+
+            <span
+              class="aisle"
+              data-testid="aisle"
+              [attr.data-row]="row.number"
+              [style.grid-column]="tracks.leftAisle"
+            ></span>
+            <span
+              class="aisle"
+              data-testid="aisle"
+              [attr.data-row]="row.number"
+              [style.grid-column]="tracks.rightAisle"
+            ></span>
+
+            @for (seat of row.seats; track seat.column) {
+              <button
+                type="button"
+                class="seat"
+                data-testid="seat"
+                [attr.data-row]="seat.row"
+                [attr.data-column]="seat.column"
+                [attr.data-state]="seatState(seat)"
+                [disabled]="seat.state === 'unavailable'"
+                [style.grid-column]="seat.track"
+                (click)="toggleSeat(seat)"
+              >{{ seat.column }}</button>
+            }
+
+            @for (couch of row.couches; track couch.columnStart) {
+              <button
+                type="button"
+                class="couch"
+                data-testid="couch"
+                [attr.data-row]="couch.row"
+                [attr.data-column-start]="couch.columnStart"
+                [attr.data-column-end]="couch.columnEnd"
+                [attr.data-state]="couchState(couch)"
+                [disabled]="couch.state === 'unavailable'"
+                [style.grid-column]="couch.track + ' / span 2'"
+                (click)="toggleCouch(couch)"
+              >{{ couch.columnStart }}-{{ couch.columnEnd }}</button>
+            }
+
+            <span
+              class="row-label"
+              data-testid="row-label-right"
+              [attr.data-row]="row.number"
+              [style.grid-column]="tracks.rightLabel"
+            >{{ row.number }}</span>
+          </div>
+        }
+      </div>
+    </div>
+  }
+
+  <ul class="legend" data-testid="legend">
+    @for (item of legendItems; track item.state) {
+      <li class="legend-item" data-testid="legend-item" [attr.data-state]="item.state">
+        <span class="swatch"></span>{{ item.label }}
+      </li>
+    }
+  </ul>
+
+  <section class="selected-seats" data-testid="selected-seats">
+    <p data-testid="selected-seats-count">Selected seats: {{ selectedCount() }}</p>
+    @for (line of selectedRows(); track line.row) {
+      <p data-testid="selected-seats-row" [attr.data-row]="line.row">Row {{ line.row }}: {{ line.seats }}</p>
+    }
+  </section>
+
+  <div class="actions">
+    <button mat-stroked-button type="button" data-testid="cancel-button" (click)="cancel()">Cancel</button>
+    <button
+      mat-flat-button
+      type="button"
+      data-testid="continue-button"
+      [disabled]="selectedCount() === 0"
+      (click)="goToSummary()"
+    >Continue</button>
+  </div>
+</main>

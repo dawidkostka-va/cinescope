@@ -1,0 +1,158 @@
+$seat: 32px;
+$gap: 4px;
+$aisle: 2 * $seat + $gap;
+$label: 28px;
+
+.seat-page {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+
+  h1 {
+    margin: 0;
+    font-size: 28px;
+  }
+}
+
+.show-date,
+.seat-limit {
+  margin: 0;
+  color: #555;
+}
+
+.auditorium {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 16px;
+  width: fit-content;
+}
+
+.screen {
+  padding: 6px 0;
+  border-radius: 4px;
+  background: #e0e0e0;
+  text-align: center;
+  font-size: 13px;
+  letter-spacing: 6px;
+  color: #444;
+}
+
+.seat-map {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+// Every row uses the same 28 grid tracks, so a column sits at the same position in every row.
+.seat-row {
+  display: grid;
+  grid-template-columns: $label repeat(4, $seat) $aisle repeat(16, $seat) $aisle repeat(4, $seat) $label;
+  column-gap: $gap;
+  align-items: center;
+}
+
+.row-label {
+  font-size: 13px;
+  color: #555;
+  text-align: center;
+}
+
+.aisle {
+  height: 100%;
+}
+
+.seat,
+.couch {
+  height: $seat;
+  border: none;
+  border-radius: 6px;
+  color: #fff;
+  font: inherit;
+  font-size: 12px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.seat {
+  width: $seat;
+}
+
+// A couch is two seats wide, with the gap between them.
+.couch {
+  border-radius: 14px;
+  font-weight: 500;
+}
+
+// Colour of each state (section 5.3); the legend swatches use the same colours.
+$state-colors: (
+  'available': #2E7D32,
+  'selected': #F9A825,
+  'unavailable': #C62828,
+  'accessible': #1565C0,
+);
+
+@each $state, $color in $state-colors {
+  .seat[data-state='#{$state}'],
+  .couch[data-state='#{$state}'] {
+    background-color: $color;
+  }
+
+  .legend-item[data-state='#{$state}'] .swatch {
+    background-color: $color;
+  }
+}
+
+.seat[data-state='selected'],
+.couch[data-state='selected'] {
+  color: #212121;
+}
+
+.seat[data-state='unavailable'],
+.couch[data-state='unavailable'] {
+  cursor: not-allowed;
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 14px;
+  color: #444;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.swatch {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.selected-seats {
+  text-align: center;
+  font-size: 14px;
+  color: #444;
+
+  p {
+    margin: 0;
+  }
+}
+
+.actions {
+  display: flex;
+  gap: 16px;
+}
