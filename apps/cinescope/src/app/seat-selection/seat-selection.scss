@@ -1,0 +1,145 @@
+.seat-page {
+  padding: 24px 16px;
+  text-align: center;
+
+  h1 {
+    margin: 0 0 8px;
+    font-size: 28px;
+    font-weight: 500;
+  }
+}
+
+.show-date {
+  margin: 0 0 4px;
+  font-size: 18px;
+}
+
+.seat-limit {
+  margin: 0 0 24px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+// Every row shares this grid, so column N sits at the same horizontal position in every row.
+// Tracks: label, columns 1-4, aisle, columns 5-20, aisle, columns 21-24, label.
+.auditorium {
+  --seat: 30px;
+  --gap: 4px;
+  --aisle: calc(2 * var(--seat) + var(--gap));
+
+  width: max-content;
+  margin: 0 auto;
+}
+
+.screen {
+  margin-bottom: 16px;
+  padding: 6px 0;
+  border-radius: 4px;
+  background: #424242;
+  color: #fff;
+  letter-spacing: 0.4em;
+  text-align: center;
+}
+
+.seat-map {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.seat-row {
+  display: grid;
+  grid-template-columns:
+    40px repeat(4, var(--seat)) var(--aisle) repeat(16, var(--seat)) var(--aisle) repeat(4, var(--seat))
+    40px;
+  column-gap: var(--gap);
+  align-items: center;
+}
+
+.row-label {
+  font-size: 13px;
+  color: rgba(0, 0, 0, 0.6);
+}
+
+// Seats and couches are buttons; the reset keeps them looking like the plain boxes of the map.
+.seat,
+.couch {
+  width: 100%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-family: inherit;
+  height: var(--seat);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 6px 6px 3px 3px;
+  color: #fff;
+  font-size: 11px;
+  user-select: none;
+}
+
+.couch {
+  border-radius: 12px 12px 4px 4px;
+  font-size: 12px;
+}
+
+// Colours from the specification, section 5.3, shared by the seats, the couches and the legend swatches.
+// There are no hover or focus rules, so those do not change the colour.
+.seat,
+.couch,
+.swatch {
+  &[data-state='available'] {
+    background-color: #2e7d32;
+  }
+
+  &[data-state='selected'] {
+    background-color: #f9a825;
+    color: #212121;
+  }
+
+  &[data-state='unavailable'] {
+    background-color: #c62828;
+  }
+
+  &[data-state='accessible'] {
+    background-color: #1565c0;
+  }
+}
+
+.legend {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 24px 0 0;
+  padding: 0;
+  list-style: none;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.swatch {
+  display: inline-block;
+  width: 16px;
+  height: 16px;
+  border-radius: 4px;
+}
+
+.selected-seats {
+  margin-top: 24px;
+
+  p {
+    margin: 0 0 4px;
+  }
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}

@@ -1,0 +1,39 @@
+.checkout-page {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px 16px;
+
+  h1 {
+    margin: 0 0 24px;
+    font-size: 28px;
+    font-weight: 500;
+    text-align: center;
+  }
+}
+
+.fields {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+
+  mat-form-field {
+    width: 100%;
+  }
+}
+
+.field-error {
+  margin: 0;
+  color: var(--mat-sys-error);
+  font-size: 12px;
+}
+
+.terms {
+  margin-top: 8px;
+}
+
+.actions {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 24px;
+}
